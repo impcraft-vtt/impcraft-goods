@@ -12,6 +12,7 @@ Waren und Vorräte für **Foundry VTT V14** und **dnd5e 6.1+**: Speisen, Geträn
 | Bogenmacher (Deutsch) / Bowyer (English) | je 5 Bögen, Armbrüste, Pfeile, Bolzen, Köcher |
 | Buchhandlung (Deutsch) / Bookseller (English) | 9 Fachbücher, 5 Lesebücher, 5 Karten, 5 Schreibwaren |
 | Alchemist (Deutsch) / Alchemist (English) | 7 Wurfphiolen, 6 Elixiere und Öle, 6 Alltagschemie, 6 Laborbedarf |
+| Waffen- und Rüstungshändler (Deutsch) / Arms and Armor (English) | 9 Klingen, 6 Äxte/Hämmer/Speere, 7 Rüstungen, 3 Schilde |
 
 Jedes Kompendium gibt es einmal pro Sprache. Nimm einfach das, das zu deiner Runde passt.
 
