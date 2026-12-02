@@ -5,6 +5,10 @@
       "AutoApply": {
         "Name": "Apply effects directly",
         "Hint": "Whoever eats or drinks an Impcraft goods item receives its effect immediately. When off, apply the effect from the chat card as usual in dnd5e."
+      },
+      "Animations": {
+        "Name": "Animations (JB2A)",
+        "Hint": "Plays matching JB2A animations for throwing vials, healing goods, elixirs, silver oil, bows and crossbows. Requires Sequencer and JB2A (Free or Patreon); without them nothing happens."
       }
     },
     "Warnings": {

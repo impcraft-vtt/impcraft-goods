@@ -33,6 +33,10 @@ Alle Effekte rechnet Foundry selbst aus (Boni, Abzüge, weniger Schaden). Es gib
 - **Silberöl:** Verzauberungs-Aktivität; die Waffe auf die Chat-Karte ziehen, sie gilt dann 1 Stunde lang als versilbert.
 - **Kleidung:** wirkt, solange sie angezogen ist. Pro Platz (Körper, Mantel, Kopf, Hände, Gürtel, Füße) kann nur ein Stück getragen werden; zieht man ein zweites an, wird das erste ausgezogen.
 
+## Animationen (optional)
+
+Ist **Sequencer** zusammen mit **JB2A** (Patreon oder Free) aktiv, spielt das Modul passende Animationen ab: fliegende Phiolen mit Spritzer, Explosion, Eis oder Giftdampf, Heilwirkung bei Heilwaren, Schimmer bei Elixieren und Silberöl, Pfeile und Bolzen (Brandmunition als Feuerpfeil). Patreon-Animationen werden bevorzugt, sonst nimmt das Modul eine ähnliche aus JB2A Free. Ohne diese Module passiert nichts. Abschaltbar in den Moduleinstellungen.
+
 ## Rast-Module
 
 Speisen, Getränke und Tees nutzen die eingebauten dnd5e-Eigenschaften **durstlöschend** (`hydrating`) und **nährend** (`nutritious`). Rest Recovery for 5e erkennt sie darüber ohne weitere Einstellungen.

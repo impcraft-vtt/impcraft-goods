@@ -278,7 +278,8 @@
           "de": "Heilt 1W4 Trefferpunkte.",
           "en": "Restores 1d4 Hit Points."
         }
-      }
+      },
+      "anim": "heal"
     },
     {
       "key": "aloe-brandbalsam",
@@ -466,7 +467,8 @@
           "de": "Heilt 1W8 Trefferpunkte.",
           "en": "Restores 1d8 Hit Points."
         }
-      }
+      },
+      "anim": "heal"
     },
     {
       "key": "bitterwurz-tinktur",
@@ -787,7 +789,8 @@
           "de": "Heilt 1W4 Trefferpunkte.",
           "en": "Restores 1d4 Hit Points."
         }
-      }
+      },
+      "anim": "heal"
     },
     {
       "key": "fieberwickel",
@@ -915,7 +918,8 @@
           "de": "Heilt 1W6 Trefferpunkte.",
           "en": "Restores 1d6 Hit Points."
         }
-      }
+      },
+      "anim": "heal"
     },
     {
       "key": "mueckenbann-buendel",

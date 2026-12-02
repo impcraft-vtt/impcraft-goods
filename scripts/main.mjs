@@ -1,3 +1,4 @@
+import { registerAnimations } from "./animations.mjs";
 /**
  * Impcraft · Waren
  * Applies the effects of Impcraft goods (e.g. a strong beer) directly to the
@@ -15,6 +16,15 @@ Hooks.once("init", () => {
     type: Boolean,
     default: true
   });
+  game.settings.register(MODULE_ID, "animations", {
+    name: "IMPCRAFT-GOODS.Settings.Animations.Name",
+    hint: "IMPCRAFT-GOODS.Settings.Animations.Hint",
+    scope: "world",
+    config: true,
+    type: Boolean,
+    default: true
+  });
+  registerAnimations();
   // dnd5e lists only "ret" for ammunition; allow silvered arrows and bolts.
   CONFIG.DND5E.validProperties.consumable?.ammo?.add?.("sil");
 });

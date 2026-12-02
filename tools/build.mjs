@@ -231,7 +231,8 @@ function buildItem(item, lang, folderId) {
         quality: item.quality,
         vessel: item.vessel ?? null,
         slot: item.slot ?? null,
-        alcohol: item.alcohol ?? null
+        alcohol: item.alcohol ?? null,
+        anim: item.anim ?? null
       }
     }
   };

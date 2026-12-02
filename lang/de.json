@@ -5,6 +5,10 @@
       "AutoApply": {
         "Name": "Effekte direkt anwenden",
         "Hint": "Wer eine Speise oder ein Getränk aus Impcraft · Waren verzehrt, erhält dessen Effekt sofort. Ausgeschaltet muss der Effekt wie bei dnd5e üblich über „Anwenden“ im Chat vergeben werden."
+      },
+      "Animations": {
+        "Name": "Animationen (JB2A)",
+        "Hint": "Spielt bei Wurfphiolen, Heilwaren, Elixieren, Silberöl sowie Bögen und Armbrüsten passende JB2A-Animationen ab. Benötigt Sequencer und JB2A (Free oder Patreon); fehlt eines davon, passiert nichts."
       }
     },
     "Warnings": {

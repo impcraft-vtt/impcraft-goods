@@ -210,7 +210,8 @@
       "description": {
         "de": "Vom Dorfbogner aus Eschenholz gebogen, mit Lederwicklung am Griff und Hanfsehne. Hat schon so manchen Hasen und so manchen Wilderer satt gemacht.",
         "en": "Bent from ash wood by the village bowyer, with a leather-wrapped grip and a hemp string. It has fed many a hare-hunter and many a poacher."
-      }
+      },
+      "anim": "arrow"
     },
     {
       "key": "halblings-zierbogen",
@@ -390,7 +391,8 @@
       "description": {
         "de": "Von Halblingsschnitzern aus honigfarbenem Holz gefertigt, mit Blumenranken entlang der Wurfarme und einem grünen Band am Griff. Klein, hübsch und tödlicher, als er aussieht.",
         "en": "Made by halfling carvers from honey-coloured wood, with flower vines along the limbs and a green ribbon at the grip. Small, pretty and deadlier than it looks."
-      }
+      },
+      "anim": "arrow"
     },
     {
       "key": "eibenlangbogen",
@@ -571,7 +573,8 @@
       "description": {
         "de": "Von Bognern aus einem einzigen Eibenstamm gespalten, helles Splintholz außen, dunkles Kernholz innen. Schlicht, ehrlich und mit einer Zugkraft, die Anfänger zittern lässt.",
         "en": "Split by bowyers from a single yew trunk, pale sapwood outside, dark heartwood within. Plain, honest, and with a draw weight that makes beginners tremble."
-      }
+      },
+      "anim": "arrow"
     },
     {
       "key": "kompositbogen",
@@ -755,7 +758,8 @@
       "feature": {
         "de": "Reichweite 100/400 statt 80/320.",
         "en": "Range 100/400 instead of 80/320."
-      }
+      },
+      "anim": "arrow"
     },
     {
       "key": "meisterlangbogen",
@@ -940,7 +944,8 @@
       "feature": {
         "de": "+1 Schaden (kein Trefferbonus, nicht magisch).",
         "en": "+1 damage (no attack bonus, not magical)."
-      }
+      },
+      "anim": "arrow"
     },
     {
       "key": "bauernarmbrust",
@@ -1121,7 +1126,8 @@
       "description": {
         "de": "Vom Dorfschmied und Schreiner gemeinsam zusammengebaut, mit einfachem Holzschaft und eisernem Bogen. Für Wildschweine und Wegelagerer gleichermaßen.",
         "en": "Put together by the village smith and carpenter, with a plain wooden stock and an iron prod. For boars and highwaymen alike."
-      }
+      },
+      "anim": "bolt"
     },
     {
       "key": "eschenarmbrust",
@@ -1306,7 +1312,8 @@
       "feature": {
         "de": "Halbes Gewicht.",
         "en": "Half the weight."
-      }
+      },
+      "anim": "bolt"
     },
     {
       "key": "gnomische-handarmbrust",
@@ -1491,7 +1498,8 @@
       "feature": {
         "de": "Reichweite 40/160 statt 30/120.",
         "en": "Range 40/160 instead of 30/120."
-      }
+      },
+      "anim": "bolt"
     },
     {
       "key": "zwergische-stahlarmbrust",
@@ -1673,7 +1681,8 @@
       "description": {
         "de": "Von zwergischen Waffenschmieden aus geschwärztem Stahl mit goldenen Runen geschmiedet, mit Kurbelwinde und Eichenschaft samt Amboss-Wappen. Ein Prunkstück, das trotzdem jeden Tag trifft.",
         "en": "Forged by dwarven weaponsmiths from blackened steel with golden runes, with a windlass and an oak stock bearing an anvil crest. A showpiece that still hits every day."
-      }
+      },
+      "anim": "bolt"
     },
     {
       "key": "meisterarmbrust",
@@ -1859,7 +1868,8 @@
       "feature": {
         "de": "+1 Schaden (kein Trefferbonus, nicht magisch).",
         "en": "+1 damage (no attack bonus, not magical)."
-      }
+      },
+      "anim": "bolt"
     },
     {
       "key": "jagdpfeile",
@@ -2187,7 +2197,8 @@
       "feature": {
         "de": "+1 Feuerschaden.",
         "en": "+1 fire damage."
-      }
+      },
+      "anim": "fire-arrow"
     },
     {
       "key": "bolzen",
@@ -2515,7 +2526,8 @@
       "feature": {
         "de": "+1 Feuerschaden.",
         "en": "+1 fire damage."
-      }
+      },
+      "anim": "fire-bolt"
     },
     {
       "key": "lederkoecher",

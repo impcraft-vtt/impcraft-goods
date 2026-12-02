@@ -177,7 +177,8 @@
       "feature": {
         "de": "Wurf bis 6 m, Geschicklichkeitsrettungswurf (SG 8 + Geschicklichkeitsmodifikator + Übungsbonus). Bei Misserfolg 2W6 Säureschaden.",
         "en": "Thrown up to 20 ft, Dexterity saving throw (DC 8 + Dexterity modifier + proficiency bonus). On a failure, 2d6 acid damage."
-      }
+      },
+      "anim": "acid"
     },
     {
       "key": "alchemistenfeuer",
@@ -346,7 +347,8 @@
       "feature": {
         "de": "Wurf bis 6 m, Geschicklichkeitsrettungswurf (SG 8 + Geschicklichkeitsmodifikator + Übungsbonus). Bei Misserfolg 1W4 Feuerschaden, und das Ziel brennt.",
         "en": "Thrown up to 20 ft, Dexterity saving throw (DC 8 + Dexterity modifier + proficiency bonus). On a failure, 1d4 fire damage and the target starts burning."
-      }
+      },
+      "anim": "fire"
     },
     {
       "key": "frostphiole",
@@ -536,7 +538,8 @@
       "feature": {
         "de": "Wurf bis 6 m, Konstitutionsrettungswurf (SG 8 + Geschicklichkeitsmodifikator + Übungsbonus). Bei Misserfolg 2W6 Kälteschaden und 1 Runde lang 3 m weniger Bewegung, bei Erfolg der halbe Schaden.",
         "en": "Thrown up to 20 ft, Constitution saving throw (DC 8 + Dexterity modifier + proficiency bonus). On a failure, 2d6 cold damage and speed reduced by 10 feet for 1 round; on a success, half damage."
-      }
+      },
+      "anim": "frost"
     },
     {
       "key": "donnerkugel",
@@ -704,7 +707,8 @@
       "feature": {
         "de": "Wurf bis 6 m, Stärkerettungswurf (SG 8 + Geschicklichkeitsmodifikator + Übungsbonus). Bei Misserfolg 2W6 Schallschaden und das Ziel liegt am Boden, bei Erfolg der halbe Schaden.",
         "en": "Thrown up to 20 ft, Strength saving throw (DC 8 + Dexterity modifier + proficiency bonus). On a failure, 2d6 thunder damage and the target is knocked prone; on a success, half damage."
-      }
+      },
+      "anim": "thunder"
     },
     {
       "key": "blendpulver",
@@ -860,7 +864,8 @@
       "feature": {
         "de": "Wurf bis 6 m, Konstitutionsrettungswurf (SG 8 + Geschicklichkeitsmodifikator + Übungsbonus). Bei Misserfolg 1 Runde lang blind.",
         "en": "Thrown up to 20 ft, Constitution saving throw (DC 8 + Dexterity modifier + proficiency bonus). On a failure, blinded for 1 round."
-      }
+      },
+      "anim": "flash"
     },
     {
       "key": "klebschaum",
@@ -1016,7 +1021,8 @@
       "feature": {
         "de": "Wurf bis 6 m, Geschicklichkeitsrettungswurf (SG 8 + Geschicklichkeitsmodifikator + Übungsbonus). Bei Misserfolg 1 Runde lang festgesetzt.",
         "en": "Thrown up to 20 ft, Dexterity saving throw (DC 8 + Dexterity modifier + proficiency bonus). On a failure, restrained for 1 round."
-      }
+      },
+      "anim": "sticky"
     },
     {
       "key": "stinkbombe",
@@ -1172,7 +1178,8 @@
       "feature": {
         "de": "Wurf bis 6 m, Konstitutionsrettungswurf (SG 8 + Geschicklichkeitsmodifikator + Übungsbonus). Bei Misserfolg 1 Runde lang vergiftet.",
         "en": "Thrown up to 20 ft, Constitution saving throw (DC 8 + Dexterity modifier + proficiency bonus). On a failure, poisoned for 1 round."
-      }
+      },
+      "anim": "stink"
     },
     {
       "key": "katzenaugentropfen",
@@ -1213,7 +1220,8 @@
             "value": "60"
           }
         ]
-      }
+      },
+      "anim": "elixir"
     },
     {
       "key": "gegengift",
@@ -1254,7 +1262,8 @@
             "value": "1"
           }
         ]
-      }
+      },
+      "anim": "elixir"
     },
     {
       "key": "feuerschutzsalbe",
@@ -1295,7 +1304,8 @@
             "value": "-2"
           }
         ]
-      }
+      },
+      "anim": "elixir"
     },
     {
       "key": "frostschutzsalbe",
@@ -1336,7 +1346,8 @@
             "value": "-2"
           }
         ]
-      }
+      },
+      "anim": "elixir"
     },
     {
       "key": "riechsalz",
@@ -1376,7 +1387,8 @@
           "de": "Eine Kreatur in Reichweite erhält 1 Trefferpunkt zurück und kommt so wieder zu sich.",
           "en": "A creature within reach regains 1 hit point and comes to."
         }
-      }
+      },
+      "anim": "heal"
     },
     {
       "key": "silberoel",
@@ -1524,7 +1536,8 @@
       "feature": {
         "de": "1 Minute zum Auftragen. Danach gilt die Waffe 1 Stunde lang als versilbert. Im Chat die Waffe auf die Karte ziehen.",
         "en": "Takes 1 minute to apply. The weapon then counts as silvered for 1 hour. Drag the weapon onto the chat card."
-      }
+      },
+      "anim": "silver"
     },
     {
       "key": "lampenoel",
