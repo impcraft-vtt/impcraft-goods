@@ -1,0 +1,183 @@
+// Build script for impcraft-goods.
+// Reads src/*.json (bilingual source) and compiles one LevelDB compendium per language.
+// Usage: node tools/build.mjs
+import { readFile, writeFile, rm, mkdir, readdir } from "node:fs/promises";
+import { createHash } from "node:crypto";
+import path from "node:path";
+import { compilePack } from "@foundryvtt/foundryvtt-cli";
+
+const MODULE_ID = "impcraft-goods";
+const LANGS = ["de", "en"];
+const ROOT = path.resolve(import.meta.dirname, "..");
+
+const QUALITY = {
+  poor: { de: "ärmlich", en: "poor" },
+  modest: { de: "bescheiden", en: "modest" },
+  comfortable: { de: "komfortabel", en: "comfortable" },
+  wealthy: { de: "wohlhabend", en: "wealthy" },
+  aristocratic: { de: "aristokratisch", en: "aristocratic" }
+};
+const T = {
+  quality: { de: "Qualität", en: "Quality" },
+  effect: { de: "Effekt", en: "Effect" },
+  drink: { de: "Trinken", en: "Drink" },
+  eat: { de: "Essen", en: "Eat" }
+};
+
+/** Stable 16-char Foundry id derived from a seed, so UUIDs survive rebuilds. */
+function stableId(...parts) {
+  const alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789";
+  const hash = createHash("sha256").update(parts.join("|")).digest();
+  let id = "";
+  for (let i = 0; i < 16; i++) id += alphabet[hash[i] % alphabet.length];
+  return id;
+}
+
+const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+function buildDescription(item, lang) {
+  let html = `<p>${esc(item.description[lang])}</p>`;
+  if (item.effect) {
+    html += `<p><strong>${T.effect[lang]}: ${esc(item.effect.name[lang])}.</strong> ${esc(item.effect.text[lang])}</p>`;
+  }
+  html += `<p class="${MODULE_ID}-quality"><em>${T.quality[lang]}: ${QUALITY[item.quality][lang]}</em></p>`;
+  return html;
+}
+
+function buildEffect(item, lang, itemId) {
+  const e = item.effect;
+  const id = stableId(MODULE_ID, item.key, "effect");
+  return {
+    _id: id,
+    _key: `!items.effects!${itemId}.${id}`,
+    name: e.name[lang],
+    img: `modules/${MODULE_ID}/assets/icons/${item.pack}/${item.img}`,
+    type: "base",
+    system: {
+      changes: e.changes.map(c => ({ key: c.key, type: c.type, value: c.value, phase: "initial", priority: null })),
+      magical: false,
+      rider: { statuses: [] }
+    },
+    transfer: false,
+    disabled: false,
+    start: null,
+    duration: { value: e.hours, units: "hours", expiry: "turnStart", expired: false },
+    description: `<p>${esc(e.text[lang])}</p>`,
+    tint: "#ffffff",
+    statuses: [],
+    showIcon: 1,
+    origin: null,
+    folder: null,
+    sort: 0,
+    flags: { [MODULE_ID]: { key: item.key } }
+  };
+}
+
+function buildItem(item, lang, folderId) {
+  const id = stableId(MODULE_ID, item.key, lang);
+  const activityId = stableId(MODULE_ID, item.key, "activity");
+  const isDrink = item.properties.includes("hydrating") && !item.properties.includes("nutritious");
+  const effects = item.effect ? [buildEffect(item, lang, id)] : [];
+  return {
+    _id: id,
+    _key: `!items!${id}`,
+    name: item.name[lang],
+    type: "consumable",
+    img: `modules/${MODULE_ID}/assets/icons/${item.pack}/${item.img}`,
+    system: {
+      description: { value: buildDescription(item, lang), chat: "" },
+      source: { custom: "Impcraft Goods", book: "", page: "", license: "", rules: "2024" },
+      identifier: item.key,
+      quantity: 1,
+      weight: { value: item.weight, units: "lb" },
+      price: { value: item.price.value, denomination: item.price.denomination },
+      attunement: "",
+      equipped: false,
+      rarity: "",
+      identified: true,
+      uses: { max: "1", spent: 0, recovery: [], autoDestroy: true },
+      type: { value: "food", subtype: "" },
+      unidentified: { description: "" },
+      container: null,
+      properties: item.properties,
+      magicalBonus: null,
+      activities: {
+        [activityId]: {
+          _id: activityId,
+          type: "utility",
+          name: isDrink ? T.drink[lang] : T.eat[lang],
+          img: "",
+          sort: 0,
+          activation: { type: "action", value: 1, condition: "", override: false },
+          consumption: {
+            targets: [{ type: "itemUses", value: "1", target: "", scaling: {} }],
+            scaling: { allowed: false, max: "" },
+            spellSlot: true
+          },
+          description: { chatFlavor: "" },
+          duration: item.effect
+            ? { concentration: false, value: String(item.effect.hours), units: "hour", special: "", override: false }
+            : { concentration: false, value: "", units: "", special: "", override: false },
+          effects: effects.map(e => ({ _id: e._id })),
+          range: { units: "self", special: "", override: false },
+          target: {
+            template: { count: "", contiguous: false, type: "", size: "", width: "", height: "", units: "" },
+            affects: { count: "", type: "self", choice: false, special: "" },
+            prompt: false,
+            override: false
+          },
+          roll: { formula: "", name: "", prompt: false, visible: false },
+          uses: { spent: 0, recovery: [], max: "" },
+          visibility: { level: { min: null, max: null }, identifier: "" }
+        }
+      }
+    },
+    effects,
+    folder: folderId,
+    sort: 0,
+    ownership: { default: 0 },
+    flags: {
+      [MODULE_ID]: {
+        key: item.key,
+        pack: item.pack,
+        category: item.folder,
+        quality: item.quality,
+        vessel: item.vessel,
+        alcohol: item.alcohol ?? null
+      }
+    }
+  };
+}
+
+async function buildPack(sourceFile) {
+  const src = JSON.parse(await readFile(sourceFile, "utf8"));
+  for (const lang of LANGS) {
+    const packName = `${src.pack}-${lang}`;
+    const tmp = path.join(ROOT, ".build", packName);
+    await rm(tmp, { recursive: true, force: true });
+    await mkdir(tmp, { recursive: true });
+
+    const folderIds = {};
+    for (const [key, f] of Object.entries(src.folders)) {
+      const id = stableId(MODULE_ID, src.pack, "folder", key, lang);
+      folderIds[key] = id;
+      await writeFile(path.join(tmp, `folder_${key}.json`), JSON.stringify({
+        _id: id, _key: `!folders!${id}`, name: f[lang], type: "Item", folder: null,
+        sorting: "a", sort: f.sort, color: null, description: "", flags: {}
+      }, null, 2));
+    }
+    for (const item of src.items) {
+      item.pack = src.pack;
+      const doc = buildItem(item, lang, folderIds[item.folder]);
+      await writeFile(path.join(tmp, `${item.key}.json`), JSON.stringify(doc, null, 2));
+    }
+    const dest = path.join(ROOT, "packs", packName);
+    await rm(dest, { recursive: true, force: true });
+    await compilePack(tmp, dest, { log: false });
+    console.log(`built ${packName}: ${src.items.length} items`);
+  }
+}
+
+const files = (await readdir(path.join(ROOT, "src"))).filter(f => f.endsWith(".json"));
+for (const f of files) await buildPack(path.join(ROOT, "src", f));
+await rm(path.join(ROOT, ".build"), { recursive: true, force: true });

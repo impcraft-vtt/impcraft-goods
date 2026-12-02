@@ -1,0 +1,48 @@
+{
+  "id": "impcraft-goods",
+  "title": "Impcraft Goods",
+  "description": "Waren und Vorräte für dnd5e: Speisen, Getränke und mehr für Tavernen und Händler, auf Deutsch und Englisch. / Goods and provisions for dnd5e: food, drink and more for taverns and merchants, in German and English.",
+  "version": "0.1.0",
+  "authors": [{ "name": "Impcraft" }],
+  "url": "https://github.com/impcraft-vtt/impcraft-goods",
+  "manifest": "https://github.com/impcraft-vtt/impcraft-goods/releases/latest/download/module.json",
+  "download": "https://github.com/impcraft-vtt/impcraft-goods/releases/download/v0.1.0/impcraft-goods.zip",
+  "compatibility": { "minimum": "14", "verified": "14" },
+  "relationships": {
+    "systems": [
+      { "id": "dnd5e", "type": "system", "compatibility": { "minimum": "6.1.0" } }
+    ]
+  },
+  "languages": [
+    { "lang": "de", "name": "Deutsch", "path": "lang/de.json" },
+    { "lang": "en", "name": "English", "path": "lang/en.json" }
+  ],
+  "packs": [
+    {
+      "name": "tavern-de",
+      "label": "Taverne (Deutsch)",
+      "path": "packs/tavern-de",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" },
+      "flags": {}
+    },
+    {
+      "name": "tavern-en",
+      "label": "Tavern (English)",
+      "path": "packs/tavern-en",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" },
+      "flags": {}
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Impcraft Goods",
+      "sorting": "a",
+      "color": "#1b2a4a",
+      "packs": ["tavern-de", "tavern-en"]
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "pack": "tavern",
+  "label": { "de": "Taverne", "en": "Tavern" },
+  "folders": {
+    "juices": { "de": "Säfte", "en": "Juices", "sort": 100 },
+    "beers": { "de": "Biere", "en": "Beers", "sort": 200 }
+  },
+  "items": [
+    {
+      "key": "obstgartengold",
+      "folder": "juices",
+      "img": "obstgartengold.webp",
+      "quality": "modest",
+      "vessel": "clay",
+      "price": { "value": 3, "denomination": "cp" },
+      "weight": 1,
+      "properties": ["hydrating"],
+      "alcohol": null,
+      "name": { "de": "Obstgartengold", "en": "Orchard Gold" },
+      "description": {
+        "de": "Von Halblingsfamilien im Herbst aus Fallobst und späten Äpfeln gepresst und mit kaltem Quellwasser verdünnt. Süß, ein wenig trüb, mit einem Hauch Zimt, weil Großmutter das schon immer so gemacht hat.",
+        "en": "Pressed each autumn by halfling families from windfalls and late apples, then thinned with cold spring water. Sweet, slightly cloudy, with a pinch of cinnamon, because Grandmother always did it that way."
+      }
+    },
+    {
+      "key": "birnenhauch",
+      "folder": "juices",
+      "img": "birnenhauch.webp",
+      "quality": "modest",
+      "vessel": "pewter",
+      "price": { "value": 3, "denomination": "cp" },
+      "weight": 1,
+      "properties": ["hydrating"],
+      "alcohol": null,
+      "name": { "de": "Birnenhauch", "en": "Pear Whisper" },
+      "description": {
+        "de": "Von Klosterbrüdern kalt gepresst und eine Nacht im Gewölbekeller geklärt. Mild, samtig, mit einem leisen Nachklang von Honig.",
+        "en": "Cold-pressed by monks and left to settle overnight in the vaulted cellar. Mild, velvety, with a faint finish of honey."
+      }
+    },
+    {
+      "key": "rebenrot",
+      "folder": "juices",
+      "img": "rebenrot.webp",
+      "quality": "modest",
+      "vessel": "clay",
+      "price": { "value": 4, "denomination": "cp" },
+      "weight": 1,
+      "properties": ["hydrating"],
+      "alcohol": null,
+      "name": { "de": "Rebenrot", "en": "Vinered" },
+      "description": {
+        "de": "Von Winzern abgezapft, bevor die Maische zu gären beginnt. Dunkel, kräftig und fruchtig, mit so viel Gerbstoff, dass man fast meint, Wein im Becher zu haben.",
+        "en": "Drawn off by vintners before the mash begins to ferment. Dark, bold and fruity, with enough tannin to pass for wine."
+      }
+    },
+    {
+      "key": "holunderschwarz",
+      "folder": "juices",
+      "img": "holunderschwarz.webp",
+      "quality": "poor",
+      "vessel": "wood",
+      "price": { "value": 2, "denomination": "cp" },
+      "weight": 1,
+      "properties": ["hydrating"],
+      "alcohol": null,
+      "name": { "de": "Holunderschwarz", "en": "Elderblack" },
+      "description": {
+        "de": "Von einem Kräuterweib samt Stängeln im rußigen Kessel eingekocht, durch einen alten Strumpf geseiht und aus dem Fass verkauft. Bitter, dick wie Tinte und billig genug für jeden Tagelöhner. Gegen Husten soll es helfen, sagt sie zumindest.",
+        "en": "Boiled down, stalks and all, by a herb-wife in a sooty cauldron, strained through an old stocking and sold from the barrel. Bitter, thick as ink and cheap enough for any day labourer. Good for a cough, or so she claims."
+      }
+    },
+    {
+      "key": "beerenwirbel",
+      "folder": "juices",
+      "img": "beerenwirbel.webp",
+      "quality": "modest",
+      "vessel": "clay",
+      "price": { "value": 5, "denomination": "cp" },
+      "weight": 1,
+      "properties": ["hydrating"],
+      "alcohol": null,
+      "name": { "de": "Gnomischer Beerenwirbel", "en": "Gnomish Berry Swirl" },
+      "description": {
+        "de": "Von gnomischen Tüftlern in einer klappernden Kurbelpresse gepresst, die drei Trichter, sieben Zahnräder und eine Glocke hat, die aus unerfindlichen Gründen läutet. Süß-säuerlich, schaumig, und die Zunge bleibt eine Stunde lang blauviolett.",
+        "en": "Pressed by gnomish tinkerers in a rattling crank press with three funnels, seven gears and a bell that rings for no apparent reason. Sweet-tart, frothy, and it stains the tongue blue-violet for an hour."
+      }
+    },
+    {
+      "key": "sonnenkuesten-limonade",
+      "folder": "juices",
+      "img": "limonade.webp",
+      "quality": "comfortable",
+      "vessel": "glass",
+      "price": { "value": 1, "denomination": "sp" },
+      "weight": 1,
+      "properties": ["hydrating"],
+      "alcohol": null,
+      "name": { "de": "Sonnenküsten-Limonade", "en": "Sunshore Lemonade" },
+      "description": {
+        "de": "Aus Zitronen, die südliche Händler in Salz eingelegt übers Meer bringen, mit Wildblütenhonig, frischer Minze und eiskaltem Quellwasser verrührt. Spritzig und hell, mit dem Duft von warmen Häfen und fernen Gärten.",
+        "en": "Made from lemons shipped across the sea in salt by southern merchants, stirred with wildflower honey, fresh mint and ice-cold spring water. Bright and zesty, with the scent of warm harbours and distant gardens."
+      }
+    },
+    {
+      "key": "sanddornfeuer",
+      "folder": "juices",
+      "img": "sanddornfeuer.webp",
+      "quality": "comfortable",
+      "vessel": "glass",
+      "price": { "value": 6, "denomination": "cp" },
+      "weight": 1,
+      "properties": ["hydrating"],
+      "alcohol": null,
+      "name": { "de": "Sanddornfeuer", "en": "Thornberry Blaze" },
+      "description": {
+        "de": "Von Fischerfrauen der Nordküste mit Lederhandschuhen zwischen den Dornen geerntet und mit Ingwerwurzel und Tannenhonig aufgekocht. Warm serviert, säuerlich-scharf und so belebend, dass die Wärme bis in die Zehen kriecht.",
+        "en": "Picked from among the thorns by fishwives of the northern coast, wearing leather gloves, and simmered with ginger root and fir honey. Served warm, tart and fiery, so invigorating the warmth creeps down to your toes."
+      },
+      "effect": {
+        "name": { "de": "Durchwärmt", "en": "Warmed" },
+        "text": {
+          "de": "8 Stunden lang Vorteil bei Rettungswürfen gegen extreme Kälte.",
+          "en": "Advantage on saving throws against extreme cold for 8 hours."
+        },
+        "hours": 8,
+        "changes": []
+      }
+    },
+    {
+      "key": "mondtau",
+      "folder": "juices",
+      "img": "mondtau.webp",
+      "quality": "aristocratic",
+      "vessel": "crystal",
+      "price": { "value": 5, "denomination": "sp" },
+      "weight": 1,
+      "properties": ["hydrating"],
+      "alcohol": null,
+      "name": { "de": "Mondtau", "en": "Moondew" },
+      "description": {
+        "de": "Von elfischen Kellermeistern aus Silberwindenblüten angesetzt, die nur in Vollmondnächten vor dem ersten Tau gepflückt werden. Die Blüten ziehen in Bergquellwasser, bis es zu schimmern beginnt. Duft nach Jasmin und kühlem Regen, zart und kaum süß, mit einer Frische, die lange auf der Zunge bleibt. Wer ihn trinkt, sieht die Welt für eine Weile klarer.",
+        "en": "Steeped by elven cellarers from silverbind blossoms, picked only on full-moon nights before the first dew. The blossoms rest in mountain spring water until it begins to shimmer. Scented of jasmine and cool rain, delicate and barely sweet, with a freshness that lingers on the tongue. For a while, those who drink it see the world more clearly."
+      },
+      "effect": {
+        "name": { "de": "Klarer Geist", "en": "Clear Mind" },
+        "text": {
+          "de": "1 Stunde lang +1 auf Weisheitswürfe (Wahrnehmung).",
+          "en": "+1 to Wisdom (Perception) checks for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          { "key": "system.skills.prc.roll.bonus", "type": "add", "value": "+1" }
+        ]
+      }
+    },
+    {
+      "key": "spuelbraeu",
+      "folder": "beers",
+      "img": "spuelbraeu.webp",
+      "quality": "poor",
+      "vessel": "wood",
+      "price": { "value": 2, "denomination": "cp" },
+      "weight": 1,
+      "properties": ["hydrating"],
+      "alcohol": "light",
+      "name": { "de": "Spülbräu", "en": "Dishwater Ale" },
+      "description": {
+        "de": "Vom Wirt selbst im Hinterhof aus dem dritten Aufguss derselben Maische gebraut und mit reichlich Brunnenwasser gestreckt. Dünn, schal, mit einem Nachgeschmack nach nassem Holz. Aber es ist Bier, und es ist billig.",
+        "en": "Brewed by the innkeeper out back from the third rinse of the same mash and stretched with plenty of well water. Thin, flat, with an aftertaste of wet wood. But it's beer, and it's cheap."
+      }
+    },
+    {
+      "key": "pfluegerhell",
+      "folder": "beers",
+      "img": "pfluegerhell.webp",
+      "quality": "modest",
+      "vessel": "wood",
+      "price": { "value": 4, "denomination": "cp" },
+      "weight": 1,
+      "properties": ["hydrating"],
+      "alcohol": "medium",
+      "name": { "de": "Pflügerhell", "en": "Ploughman's Pale" },
+      "description": {
+        "de": "Vom Dorfbrauer aus Gerste der umliegenden Felder gebraut und in Eichenfässern gereift. Goldgelb, süffig, mit kräftiger Schaumkrone. Das Bier, das man sich nach einem langen Tag hinter dem Pflug verdient hat.",
+        "en": "Brewed by the village brewer from barley grown in the surrounding fields and aged in oak casks. Golden, easy-drinking, with a hearty head of foam. The beer you've earned after a long day behind the plough."
+      }
+    },
+    {
+      "key": "honigtoepfchen",
+      "folder": "beers",
+      "img": "honigtoepfchen.webp",
+      "quality": "modest",
+      "vessel": "clay",
+      "price": { "value": 5, "denomination": "cp" },
+      "weight": 1,
+      "properties": ["hydrating"],
+      "alcohol": "medium",
+      "name": { "de": "Honigtöpfchen", "en": "Honeypot Ale" },
+      "description": {
+        "de": "Von Halblingsbrauern mit Kleehonig aus den eigenen Bienenstöcken gebraut und in bauchigen Tonbechern ausgeschenkt. Weich, blumig, mit einer Süße, die gefährlich schnell den zweiten Becher bestellt.",
+        "en": "Brewed by halfling brewers with clover honey from their own hives and served in round-bellied clay mugs. Soft, floral, with a sweetness that orders the second mug dangerously fast."
+      }
+    },
+    {
+      "key": "moorgrut",
+      "folder": "beers",
+      "img": "moorgrut.webp",
+      "quality": "poor",
+      "vessel": "wood",
+      "price": { "value": 3, "denomination": "cp" },
+      "weight": 1,
+      "properties": ["hydrating"],
+      "alcohol": "medium",
+      "name": { "de": "Moorgrut", "en": "Bog Gruit" },
+      "description": {
+        "de": "Von Moorbauern statt mit Hopfen mit Gagel, Schafgarbe und allem gewürzt, was sonst am Grabenrand wächst. Trüb, grünlich, bitter wie ein schlechter Tag. Wer ihn verträgt, schwört darauf, und wer nicht, schwört auch, nur anders.",
+        "en": "Spiced by bog farmers with bog myrtle, yarrow and whatever else grows along the ditch instead of hops. Murky, greenish, bitter as a bad day. Those who can stomach it swear by it, and those who can't swear too, just differently."
+      }
+    },
+    {
+      "key": "moenchsglocke",
+      "folder": "beers",
+      "img": "moenchsglocke.webp",
+      "quality": "comfortable",
+      "vessel": "stoneware",
+      "price": { "value": 6, "denomination": "cp" },
+      "weight": 1,
+      "properties": ["hydrating"],
+      "alcohol": "medium",
+      "name": { "de": "Mönchsglocke", "en": "Monk's Bell" },
+      "description": {
+        "de": "Von Klosterbrüdern nach einem Rezept gebraut, das älter ist als ihr Kloster. Dunkelrot, malzig und mit Koriander und Wacholder gewürzt. Riecht nach Brotkruste und Weihrauch und wärmt von innen wie ein Abendgebet.",
+        "en": "Brewed by monks to a recipe older than their abbey. Dark ruby, malty and spiced with coriander and juniper. Smells of bread crust and incense and warms from within like an evening prayer."
+      }
+    },
+    {
+      "key": "laubgold",
+      "folder": "beers",
+      "img": "laubgold.webp",
+      "quality": "comfortable",
+      "vessel": "pewter",
+      "price": { "value": 1, "denomination": "sp" },
+      "weight": 1,
+      "properties": ["hydrating"],
+      "alcohol": "light",
+      "name": { "de": "Laubgold", "en": "Leafgold" },
+      "description": {
+        "de": "Von elfischen Brauern mit Holunderblüten und Waldquellwasser angesetzt und monatelang in kühlen Höhlen gereift. Hell, perlend und leicht, mit einem Duft von Sommerwiese und einem Hauch Zitrone. Elfen nennen es ein Bier, alle anderen nennen es ein Wunder.",
+        "en": "Brewed by elven brewers with elderflower and forest spring water, then aged for months in cool caves. Pale, sparkling and light, with the scent of a summer meadow and a hint of lemon. Elves call it beer; everyone else calls it a miracle."
+      }
+    },
+    {
+      "key": "ambossschwarz",
+      "folder": "beers",
+      "img": "ambossschwarz.webp",
+      "quality": "comfortable",
+      "vessel": "stone",
+      "price": { "value": 8, "denomination": "cp" },
+      "weight": 1,
+      "properties": ["hydrating"],
+      "alcohol": "strong",
+      "name": { "de": "Ambossschwarz", "en": "Anvil Stout" },
+      "description": {
+        "de": "Von zwergischen Braumeistern aus über Glut gedarrtem Malz gebraut und in Steinkrügen mit Eisendeckel ausgeschenkt. Pechschwarz, dicht wie Grubenwasser, mit Noten von Röstkaffee, Rauch und dunklem Brot. Ein Krug davon, und man fühlt sich wie aus Granit gehauen.",
+        "en": "Brewed by dwarven brewmasters from malt kilned over embers and served in stone tankards with iron lids. Pitch-black, dense as mine water, with notes of roasted coffee, smoke and dark bread. One tankard and you feel carved from granite."
+      },
+      "effect": {
+        "name": { "de": "Standhaft", "en": "Steadfast" },
+        "text": {
+          "de": "1 Stunde lang Vorteil bei Rettungswürfen gegen den Zustand Verängstigt, aber −1 auf Geschicklichkeitswürfe.",
+          "en": "Advantage on saving throws against being frightened for 1 hour, but −1 to Dexterity checks."
+        },
+        "hours": 1,
+        "changes": [
+          { "key": "system.abilities.dex.check.roll.bonus", "type": "add", "value": "-1" }
+        ]
+      }
+    },
+    {
+      "key": "ogerfass",
+      "folder": "beers",
+      "img": "ogerfass.webp",
+      "quality": "modest",
+      "vessel": "wood",
+      "price": { "value": 6, "denomination": "cp" },
+      "weight": 2,
+      "properties": ["hydrating"],
+      "alcohol": "strong",
+      "name": { "de": "Ogerfass", "en": "Ogre's Keg" },
+      "description": {
+        "de": "Von Halborks in Fässern gebraut, die groß genug für einen Oger wären, und mit Kräutern gewürzt, deren Namen niemand wissen will. Rotbraun, stark, schäumend und mit einem Schlag wie ein Hammer. Die Bissspuren am Krugrand stammen angeblich von einem zufriedenen Gast.",
+        "en": "Brewed by half-orcs in barrels big enough for an ogre and spiced with herbs nobody wants to know the names of. Reddish, strong, foaming, and it hits like a hammer. The teeth marks on the rim reportedly belong to a satisfied guest."
+      },
+      "effect": {
+        "name": { "de": "Großmäulig", "en": "Loudmouth" },
+        "text": {
+          "de": "1 Stunde lang +1 auf Charismawürfe (Einschüchtern), aber −1 auf Weisheitswürfe (Wahrnehmung).",
+          "en": "+1 to Charisma (Intimidation) checks for 1 hour, but −1 to Wisdom (Perception) checks."
+        },
+        "hours": 1,
+        "changes": [
+          { "key": "system.skills.itm.roll.bonus", "type": "add", "value": "+1" },
+          { "key": "system.skills.prc.roll.bonus", "type": "add", "value": "-1" }
+        ]
+      }
+    }
+  ]
+}
