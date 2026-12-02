@@ -54,7 +54,7 @@
           "versatile": {
             "number": null,
             "denomination": 0,
-            "bonus": "",
+            "bonus": "1",
             "types": [],
             "custom": {
               "enabled": false,
@@ -240,7 +240,7 @@
           "versatile": {
             "number": null,
             "denomination": 0,
-            "bonus": "",
+            "bonus": "1",
             "types": [],
             "custom": {
               "enabled": false,
@@ -796,7 +796,7 @@
           "versatile": {
             "number": 1,
             "denomination": 10,
-            "bonus": "",
+            "bonus": "1",
             "types": [
               "piercing"
             ],
