@@ -33,6 +33,11 @@ Hooks.on("dnd5e.postUseActivity", (activity, usageConfig, results) => {
   if ( !game.settings.get(MODULE_ID, "autoApplyEffects") ) return;
   const item = activity?.item;
   if ( !item?.flags?.[MODULE_ID]?.key ) return;
+  // Self-targeted healing (e.g. travel rations with temporary hit points): roll and apply directly.
+  if ( (activity.type === "heal") && (activity.target?.affects?.type === "self") ) {
+    applySelfHealing(activity).catch(err => console.error(`${MODULE_ID} | Could not apply healing`, err));
+    return;
+  }
   // Only self-targeted uses (drinking, reading). Thrown vials, oils and healing
   // keep dnd5e's normal chat flow so the effect lands on the chosen target.
   if ( activity.type !== "utility" ) return;
@@ -45,6 +50,18 @@ Hooks.on("dnd5e.postUseActivity", (activity, usageConfig, results) => {
     ui.notifications.warn(game.i18n.localize("IMPCRAFT-GOODS.Warnings.ApplyFailed"));
   });
 });
+
+/**
+ * Roll a self-targeted heal activity and apply the result to its own actor.
+ * @param {Activity} activity
+ */
+async function applySelfHealing(activity) {
+  const actor = activity.actor;
+  if ( !actor?.isOwner ) return;
+  const rolls = await activity.rollDamage({}, { configure: false }, {});
+  if ( !rolls?.length ) return;
+  await actor.applyDamage(rolls.map(r => ({ value: r.total, type: r.options.type, properties: new Set() })), {});
+}
 
 /**
  * Apply the given effects to the consuming actor, reusing dnd5e's own
