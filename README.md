@@ -35,7 +35,7 @@ Alle Effekte rechnet Foundry selbst aus (Boni, Abzüge, weniger Schaden). Es gib
 
 ## Animationen (optional)
 
-Ist **Sequencer** zusammen mit **JB2A** (Patreon oder Free) aktiv, spielt das Modul passende Animationen ab: fliegende Phiolen mit Spritzer, Explosion, Eis oder Giftdampf, Heilwirkung bei Heilwaren, Schimmer bei Elixieren und Silberöl, Pfeile und Bolzen (Brandmunition als Feuerpfeil). Patreon-Animationen werden bevorzugt, sonst nimmt das Modul eine ähnliche aus JB2A Free. Ohne diese Module passiert nichts. Abschaltbar in den Moduleinstellungen.
+Ist **Sequencer** zusammen mit **JB2A** (Patreon oder Free) aktiv, spielt das Modul passende Animationen ab: fliegende Phiolen mit Spritzer, Explosion, Eis oder Giftdampf, Heilwirkung bei Heilwaren, Schimmer bei Elixieren und Silberöl, Pfeile und Bolzen (Brandmunition als Feuerpfeil). Patreon-Animationen werden bevorzugt, sonst nimmt das Modul eine ähnliche aus JB2A Free. Ohne diese Module passiert nichts. Ist DAS · Animations oder Automated Animations aktiv, überlässt das Modul diesen die Waffenangriffe, damit Pfeile nicht doppelt fliegen. Abschaltbar in den Moduleinstellungen.
 
 ## Rast-Module
 

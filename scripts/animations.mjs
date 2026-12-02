@@ -85,7 +85,10 @@ export function registerAnimations() {
   });
 
   // Bows and crossbows: the ammunition's animation wins over the weapon's.
+  // Modules that already animate weapon attacks take precedence, so arrows don't fly twice.
+  const WEAPON_ANIMATORS = ["darsh-animations", "autoanimations"];
   Hooks.on("dnd5e.rollAttack", (rolls, data) => {
+    if ( WEAPON_ANIMATORS.some(id => game.modules.get(id)?.active) ) return;
     const activity = data?.subject;
     const item = activity?.item;
     if ( !item ) return;

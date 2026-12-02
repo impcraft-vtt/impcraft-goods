@@ -8,7 +8,7 @@
       },
       "Animations": {
         "Name": "Animations (JB2A)",
-        "Hint": "Plays matching JB2A animations for throwing vials, healing goods, elixirs, silver oil, bows and crossbows. Requires Sequencer and JB2A (Free or Patreon); without them nothing happens."
+        "Hint": "Plays matching JB2A animations for throwing vials, healing goods, elixirs, silver oil, bows and crossbows. Requires Sequencer and JB2A (Free or Patreon). If DAS · Animations or Automated Animations is active, they handle weapon attacks."
       }
     },
     "Warnings": {

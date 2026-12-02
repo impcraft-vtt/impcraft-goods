@@ -8,7 +8,7 @@
       },
       "Animations": {
         "Name": "Animationen (JB2A)",
-        "Hint": "Spielt bei Wurfphiolen, Heilwaren, Elixieren, Silberöl sowie Bögen und Armbrüsten passende JB2A-Animationen ab. Benötigt Sequencer und JB2A (Free oder Patreon); fehlt eines davon, passiert nichts."
+        "Hint": "Spielt bei Wurfphiolen, Heilwaren, Elixieren, Silberöl sowie Bögen und Armbrüsten passende JB2A-Animationen ab. Benötigt Sequencer und JB2A (Free oder Patreon). Bei aktivem DAS · Animations oder Automated Animations übernehmen diese die Waffenangriffe."
       }
     },
     "Warnings": {
