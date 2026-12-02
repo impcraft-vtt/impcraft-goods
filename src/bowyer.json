@@ -1,0 +1,2640 @@
+{
+  "pack": "bowyer",
+  "label": {
+    "de": "Bogenmacher",
+    "en": "Bowyer"
+  },
+  "folders": {
+    "bows": {
+      "de": "Bögen",
+      "en": "Bows",
+      "sort": 100
+    },
+    "crossbows": {
+      "de": "Armbrüste",
+      "en": "Crossbows",
+      "sort": 200
+    },
+    "arrows": {
+      "de": "Pfeile",
+      "en": "Arrows",
+      "sort": 300
+    },
+    "bolts": {
+      "de": "Bolzen",
+      "en": "Bolts",
+      "sort": 400
+    },
+    "quivers": {
+      "de": "Köcher",
+      "en": "Quivers",
+      "sort": 500
+    }
+  },
+  "items": [
+    {
+      "key": "jagdbogen",
+      "folder": "bows",
+      "img": "jagdbogen.webp",
+      "quality": "modest",
+      "price": {
+        "value": 25,
+        "denomination": "gp"
+      },
+      "weight": 2,
+      "docType": "weapon",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "cover": null,
+        "range": {
+          "value": 80,
+          "long": 320,
+          "units": "ft",
+          "reach": null
+        },
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "spent": 0
+        },
+        "damage": {
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "base": {
+            "number": 1,
+            "denomination": 6,
+            "bonus": "",
+            "types": [
+              "piercing"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "armor": {
+          "value": 10
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "properties": [
+          "amm",
+          "two"
+        ],
+        "proficient": null,
+        "type": {
+          "value": "simpleR",
+          "baseItem": "shortbow"
+        },
+        "crewed": false,
+        "magicalBonus": null,
+        "attuned": false,
+        "ammunition": {
+          "type": "arrow"
+        },
+        "mastery": "vex",
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {
+        "dnd5eactivity000": {
+          "_id": "dnd5eactivity000",
+          "type": "attack",
+          "activation": {
+            "type": "action",
+            "value": 1,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "description": {
+            "chatFlavor": ""
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "",
+            "special": "",
+            "override": false
+          },
+          "effects": [],
+          "range": {
+            "value": "80",
+            "units": "ft",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": ""
+            },
+            "affects": {
+              "count": "",
+              "type": "",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "attack": {
+            "ability": "",
+            "bonus": "",
+            "critical": {
+              "threshold": null
+            },
+            "flat": false,
+            "type": {
+              "value": "ranged",
+              "classification": "weapon"
+            }
+          },
+          "damage": {
+            "critical": {
+              "bonus": ""
+            },
+            "includeBase": true,
+            "parts": []
+          },
+          "uses": {
+            "spent": 0,
+            "recovery": []
+          },
+          "sort": 0
+        }
+      },
+      "name": {
+        "de": "Jagdbogen",
+        "en": "Hunting Bow"
+      },
+      "description": {
+        "de": "Vom Dorfbogner aus Eschenholz gebogen, mit Lederwicklung am Griff und Hanfsehne. Hat schon so manchen Hasen und so manchen Wilderer satt gemacht.",
+        "en": "Bent from ash wood by the village bowyer, with a leather-wrapped grip and a hemp string. It has fed many a hare-hunter and many a poacher."
+      }
+    },
+    {
+      "key": "halblings-zierbogen",
+      "folder": "bows",
+      "img": "halblings-zierbogen.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 45,
+        "denomination": "gp"
+      },
+      "weight": 2,
+      "docType": "weapon",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "cover": null,
+        "range": {
+          "value": 80,
+          "long": 320,
+          "units": "ft",
+          "reach": null
+        },
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "spent": 0
+        },
+        "damage": {
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "base": {
+            "number": 1,
+            "denomination": 6,
+            "bonus": "",
+            "types": [
+              "piercing"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "armor": {
+          "value": 10
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "properties": [
+          "amm",
+          "two"
+        ],
+        "proficient": null,
+        "type": {
+          "value": "simpleR",
+          "baseItem": "shortbow"
+        },
+        "crewed": false,
+        "magicalBonus": null,
+        "attuned": false,
+        "ammunition": {
+          "type": "arrow"
+        },
+        "mastery": "vex",
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {
+        "dnd5eactivity000": {
+          "_id": "dnd5eactivity000",
+          "type": "attack",
+          "activation": {
+            "type": "action",
+            "value": 1,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "description": {
+            "chatFlavor": ""
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "",
+            "special": "",
+            "override": false
+          },
+          "effects": [],
+          "range": {
+            "value": "80",
+            "units": "ft",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": ""
+            },
+            "affects": {
+              "count": "",
+              "type": "",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "attack": {
+            "ability": "",
+            "bonus": "",
+            "critical": {
+              "threshold": null
+            },
+            "flat": false,
+            "type": {
+              "value": "ranged",
+              "classification": "weapon"
+            }
+          },
+          "damage": {
+            "critical": {
+              "bonus": ""
+            },
+            "includeBase": true,
+            "parts": []
+          },
+          "uses": {
+            "spent": 0,
+            "recovery": []
+          },
+          "sort": 0
+        }
+      },
+      "name": {
+        "de": "Halblings-Zierbogen",
+        "en": "Halfling Flourish Bow"
+      },
+      "description": {
+        "de": "Von Halblingsschnitzern aus honigfarbenem Holz gefertigt, mit Blumenranken entlang der Wurfarme und einem grünen Band am Griff. Klein, hübsch und tödlicher, als er aussieht.",
+        "en": "Made by halfling carvers from honey-coloured wood, with flower vines along the limbs and a green ribbon at the grip. Small, pretty and deadlier than it looks."
+      }
+    },
+    {
+      "key": "eibenlangbogen",
+      "folder": "bows",
+      "img": "eibenlangbogen.webp",
+      "quality": "modest",
+      "price": {
+        "value": 50,
+        "denomination": "gp"
+      },
+      "weight": 2,
+      "docType": "weapon",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "cover": null,
+        "range": {
+          "value": 150,
+          "long": 600,
+          "units": "ft",
+          "reach": null
+        },
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "spent": 0
+        },
+        "damage": {
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "base": {
+            "number": 1,
+            "denomination": 8,
+            "bonus": "",
+            "types": [
+              "piercing"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "armor": {
+          "value": 10
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "properties": [
+          "amm",
+          "hvy",
+          "two"
+        ],
+        "proficient": null,
+        "type": {
+          "value": "martialR",
+          "baseItem": "longbow"
+        },
+        "crewed": false,
+        "magicalBonus": null,
+        "attuned": false,
+        "ammunition": {
+          "type": "arrow"
+        },
+        "mastery": "slow",
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {
+        "dnd5eactivity000": {
+          "_id": "dnd5eactivity000",
+          "type": "attack",
+          "activation": {
+            "type": "action",
+            "value": 1,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "description": {
+            "chatFlavor": ""
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "",
+            "special": "",
+            "override": false
+          },
+          "effects": [],
+          "range": {
+            "value": "150",
+            "units": "ft",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": ""
+            },
+            "affects": {
+              "count": "",
+              "type": "",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "attack": {
+            "ability": "",
+            "bonus": "",
+            "critical": {
+              "threshold": null
+            },
+            "flat": false,
+            "type": {
+              "value": "ranged",
+              "classification": "weapon"
+            }
+          },
+          "damage": {
+            "critical": {
+              "bonus": ""
+            },
+            "includeBase": true,
+            "parts": []
+          },
+          "uses": {
+            "spent": 0,
+            "recovery": []
+          },
+          "sort": 0
+        }
+      },
+      "name": {
+        "de": "Eibenlangbogen",
+        "en": "Yew Longbow"
+      },
+      "description": {
+        "de": "Von Bognern aus einem einzigen Eibenstamm gespalten, helles Splintholz außen, dunkles Kernholz innen. Schlicht, ehrlich und mit einer Zugkraft, die Anfänger zittern lässt.",
+        "en": "Split by bowyers from a single yew trunk, pale sapwood outside, dark heartwood within. Plain, honest, and with a draw weight that makes beginners tremble."
+      }
+    },
+    {
+      "key": "kompositbogen",
+      "folder": "bows",
+      "img": "kompositbogen.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 100,
+        "denomination": "gp"
+      },
+      "weight": 2,
+      "docType": "weapon",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "cover": null,
+        "range": {
+          "value": 100,
+          "long": 400,
+          "units": "ft",
+          "reach": null
+        },
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "spent": 0
+        },
+        "damage": {
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "base": {
+            "number": 1,
+            "denomination": 6,
+            "bonus": "",
+            "types": [
+              "piercing"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "armor": {
+          "value": 10
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "properties": [
+          "amm",
+          "two"
+        ],
+        "proficient": null,
+        "type": {
+          "value": "simpleR",
+          "baseItem": "shortbow"
+        },
+        "crewed": false,
+        "magicalBonus": null,
+        "attuned": false,
+        "ammunition": {
+          "type": "arrow"
+        },
+        "mastery": "vex",
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {
+        "dnd5eactivity000": {
+          "_id": "dnd5eactivity000",
+          "type": "attack",
+          "activation": {
+            "type": "action",
+            "value": 1,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "description": {
+            "chatFlavor": ""
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "",
+            "special": "",
+            "override": false
+          },
+          "effects": [],
+          "range": {
+            "value": "100",
+            "units": "ft",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": ""
+            },
+            "affects": {
+              "count": "",
+              "type": "",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "attack": {
+            "ability": "",
+            "bonus": "",
+            "critical": {
+              "threshold": null
+            },
+            "flat": false,
+            "type": {
+              "value": "ranged",
+              "classification": "weapon"
+            }
+          },
+          "damage": {
+            "critical": {
+              "bonus": ""
+            },
+            "includeBase": true,
+            "parts": []
+          },
+          "uses": {
+            "spent": 0,
+            "recovery": []
+          },
+          "sort": 0
+        }
+      },
+      "name": {
+        "de": "Elfischer Kompositbogen",
+        "en": "Elven Composite Bow"
+      },
+      "description": {
+        "de": "Von elfischen Bognern aus Holz, Horn und Sehne geschichtet und mit Silber eingelegt, die Enden geschwungen wie Blätter. Klein genug für den Wald, kräftig genug für die offene Ebene.",
+        "en": "Layered by elven bowyers from wood, horn and sinew and inlaid with silver, its tips curved like leaves. Small enough for the forest, strong enough for the open plain."
+      },
+      "feature": {
+        "de": "Reichweite 100/400 statt 80/320.",
+        "en": "Range 100/400 instead of 80/320."
+      }
+    },
+    {
+      "key": "meisterlangbogen",
+      "folder": "bows",
+      "img": "meisterlangbogen.webp",
+      "quality": "aristocratic",
+      "price": {
+        "value": 300,
+        "denomination": "gp"
+      },
+      "weight": 2,
+      "docType": "weapon",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "cover": null,
+        "range": {
+          "value": 150,
+          "long": 600,
+          "units": "ft",
+          "reach": null
+        },
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "spent": 0
+        },
+        "damage": {
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "base": {
+            "number": 1,
+            "denomination": 8,
+            "bonus": "1",
+            "types": [
+              "piercing"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "armor": {
+          "value": 10
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "properties": [
+          "amm",
+          "hvy",
+          "two"
+        ],
+        "proficient": null,
+        "type": {
+          "value": "martialR",
+          "baseItem": "longbow"
+        },
+        "crewed": false,
+        "magicalBonus": null,
+        "attuned": false,
+        "ammunition": {
+          "type": "arrow"
+        },
+        "mastery": "slow",
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {
+        "dnd5eactivity000": {
+          "_id": "dnd5eactivity000",
+          "type": "attack",
+          "activation": {
+            "type": "action",
+            "value": 1,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "description": {
+            "chatFlavor": ""
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "",
+            "special": "",
+            "override": false
+          },
+          "effects": [],
+          "range": {
+            "value": "150",
+            "units": "ft",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": ""
+            },
+            "affects": {
+              "count": "",
+              "type": "",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "attack": {
+            "ability": "",
+            "bonus": "",
+            "critical": {
+              "threshold": null
+            },
+            "flat": false,
+            "type": {
+              "value": "ranged",
+              "classification": "weapon"
+            }
+          },
+          "damage": {
+            "critical": {
+              "bonus": ""
+            },
+            "includeBase": true,
+            "parts": []
+          },
+          "uses": {
+            "spent": 0,
+            "recovery": []
+          },
+          "sort": 0
+        }
+      },
+      "name": {
+        "de": "Meisterlangbogen „Sturmsehne“",
+        "en": "Masterwork Longbow “Stormstring”"
+      },
+      "description": {
+        "de": "Von einem Bognermeister in einem ganzen Winter gefertigt, aus dunklem, poliertem Holz mit Golddrahtwicklung und eingravierten Sturmwolken. Kein Zauber steckt darin, nur das Können eines Lebens.",
+        "en": "Crafted by a master bowyer over an entire winter from dark, polished wood with gold-wire wrapping and engraved storm clouds. There is no magic in it, only the skill of a lifetime."
+      },
+      "feature": {
+        "de": "+1 Schaden (kein Trefferbonus, nicht magisch).",
+        "en": "+1 damage (no attack bonus, not magical)."
+      }
+    },
+    {
+      "key": "bauernarmbrust",
+      "folder": "crossbows",
+      "img": "bauernarmbrust.webp",
+      "quality": "modest",
+      "price": {
+        "value": 25,
+        "denomination": "gp"
+      },
+      "weight": 5,
+      "docType": "weapon",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "cover": null,
+        "range": {
+          "value": 80,
+          "long": 320,
+          "units": "ft",
+          "reach": null
+        },
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "spent": 0
+        },
+        "damage": {
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "base": {
+            "number": 1,
+            "denomination": 8,
+            "bonus": "",
+            "types": [
+              "piercing"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "armor": {
+          "value": 10
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "properties": [
+          "amm",
+          "lod",
+          "two"
+        ],
+        "proficient": null,
+        "type": {
+          "value": "simpleR",
+          "baseItem": "lightcrossbow"
+        },
+        "crewed": false,
+        "magicalBonus": null,
+        "attuned": false,
+        "ammunition": {
+          "type": "crossbowBolt"
+        },
+        "mastery": "slow",
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {
+        "dnd5eactivity000": {
+          "_id": "dnd5eactivity000",
+          "type": "attack",
+          "activation": {
+            "type": "action",
+            "value": 1,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "description": {
+            "chatFlavor": ""
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "",
+            "special": "",
+            "override": false
+          },
+          "effects": [],
+          "range": {
+            "value": "80",
+            "units": "ft",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": ""
+            },
+            "affects": {
+              "count": "",
+              "type": "",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "attack": {
+            "ability": "",
+            "bonus": "",
+            "critical": {
+              "threshold": null
+            },
+            "flat": false,
+            "type": {
+              "value": "ranged",
+              "classification": "weapon"
+            }
+          },
+          "damage": {
+            "critical": {
+              "bonus": ""
+            },
+            "includeBase": true,
+            "parts": []
+          },
+          "uses": {
+            "spent": 0,
+            "recovery": []
+          },
+          "sort": 0
+        }
+      },
+      "name": {
+        "de": "Bauernarmbrust",
+        "en": "Farmer's Crossbow"
+      },
+      "description": {
+        "de": "Vom Dorfschmied und Schreiner gemeinsam zusammengebaut, mit einfachem Holzschaft und eisernem Bogen. Für Wildschweine und Wegelagerer gleichermaßen.",
+        "en": "Put together by the village smith and carpenter, with a plain wooden stock and an iron prod. For boars and highwaymen alike."
+      }
+    },
+    {
+      "key": "eschenarmbrust",
+      "folder": "crossbows",
+      "img": "eschenarmbrust.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 45,
+        "denomination": "gp"
+      },
+      "weight": 2.5,
+      "docType": "weapon",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "cover": null,
+        "range": {
+          "value": 80,
+          "long": 320,
+          "units": "ft",
+          "reach": null
+        },
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "spent": 0
+        },
+        "damage": {
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "base": {
+            "number": 1,
+            "denomination": 8,
+            "bonus": "",
+            "types": [
+              "piercing"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "armor": {
+          "value": 10
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "properties": [
+          "amm",
+          "lod",
+          "two"
+        ],
+        "proficient": null,
+        "type": {
+          "value": "simpleR",
+          "baseItem": "lightcrossbow"
+        },
+        "crewed": false,
+        "magicalBonus": null,
+        "attuned": false,
+        "ammunition": {
+          "type": "crossbowBolt"
+        },
+        "mastery": "slow",
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {
+        "dnd5eactivity000": {
+          "_id": "dnd5eactivity000",
+          "type": "attack",
+          "activation": {
+            "type": "action",
+            "value": 1,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "description": {
+            "chatFlavor": ""
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "",
+            "special": "",
+            "override": false
+          },
+          "effects": [],
+          "range": {
+            "value": "80",
+            "units": "ft",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": ""
+            },
+            "affects": {
+              "count": "",
+              "type": "",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "attack": {
+            "ability": "",
+            "bonus": "",
+            "critical": {
+              "threshold": null
+            },
+            "flat": false,
+            "type": {
+              "value": "ranged",
+              "classification": "weapon"
+            }
+          },
+          "damage": {
+            "critical": {
+              "bonus": ""
+            },
+            "includeBase": true,
+            "parts": []
+          },
+          "uses": {
+            "spent": 0,
+            "recovery": []
+          },
+          "sort": 0
+        }
+      },
+      "name": {
+        "de": "Eschenarmbrust",
+        "en": "Ashwood Crossbow"
+      },
+      "description": {
+        "de": "Von Waldbognern aus heller Esche mit offenem, ausgesägtem Schaft gefertigt. Wiegt halb so viel wie üblich, ohne an Wucht zu verlieren.",
+        "en": "Made by forest bowyers from pale ash with an open, cut-out stock. Weighs half as much as usual without losing any punch."
+      },
+      "feature": {
+        "de": "Halbes Gewicht.",
+        "en": "Half the weight."
+      }
+    },
+    {
+      "key": "gnomische-handarmbrust",
+      "folder": "crossbows",
+      "img": "gnomische-handarmbrust.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 120,
+        "denomination": "gp"
+      },
+      "weight": 3,
+      "docType": "weapon",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "cover": null,
+        "range": {
+          "value": 40,
+          "long": 160,
+          "units": "ft",
+          "reach": null
+        },
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "spent": 0
+        },
+        "damage": {
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "base": {
+            "number": 1,
+            "denomination": 6,
+            "bonus": "",
+            "types": [
+              "piercing"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "armor": {
+          "value": 10
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "properties": [
+          "amm",
+          "lgt",
+          "lod"
+        ],
+        "proficient": null,
+        "type": {
+          "value": "martialR",
+          "baseItem": "handcrossbow"
+        },
+        "crewed": false,
+        "magicalBonus": null,
+        "attuned": false,
+        "ammunition": {
+          "type": "crossbowBolt"
+        },
+        "mastery": "vex",
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {
+        "dnd5eactivity000": {
+          "_id": "dnd5eactivity000",
+          "type": "attack",
+          "activation": {
+            "type": "action",
+            "value": 1,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "description": {
+            "chatFlavor": ""
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "",
+            "special": "",
+            "override": false
+          },
+          "effects": [],
+          "range": {
+            "value": "40",
+            "units": "ft",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": ""
+            },
+            "affects": {
+              "count": "",
+              "type": "",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "attack": {
+            "ability": "",
+            "bonus": "",
+            "critical": {
+              "threshold": null
+            },
+            "flat": false,
+            "type": {
+              "value": "ranged",
+              "classification": "weapon"
+            }
+          },
+          "damage": {
+            "critical": {
+              "bonus": ""
+            },
+            "includeBase": true,
+            "parts": []
+          },
+          "uses": {
+            "spent": 0,
+            "recovery": []
+          },
+          "sort": 0
+        }
+      },
+      "name": {
+        "de": "Gnomische Handarmbrust",
+        "en": "Gnomish Hand Crossbow"
+      },
+      "description": {
+        "de": "Von gnomischen Tüftlern mit Messingzahnrädern, Kurbelspanner und einem winzigen Fernrohr versehen, das tatsächlich funktioniert. Klickt beim Spannen wie eine Taschenuhr.",
+        "en": "Fitted by gnomish tinkerers with brass gears, a crank cocking lever and a tiny spyglass that actually works. Clicks like a pocket watch when cocked."
+      },
+      "feature": {
+        "de": "Reichweite 40/160 statt 30/120.",
+        "en": "Range 40/160 instead of 30/120."
+      }
+    },
+    {
+      "key": "zwergische-stahlarmbrust",
+      "folder": "crossbows",
+      "img": "zwergische-stahlarmbrust.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 120,
+        "denomination": "gp"
+      },
+      "weight": 18,
+      "docType": "weapon",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "cover": null,
+        "range": {
+          "value": 100,
+          "long": 400,
+          "units": "ft",
+          "reach": null
+        },
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "spent": 0
+        },
+        "damage": {
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "base": {
+            "number": 1,
+            "denomination": 10,
+            "bonus": "",
+            "types": [
+              "piercing"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "armor": {
+          "value": 10
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "properties": [
+          "amm",
+          "hvy",
+          "lod",
+          "two"
+        ],
+        "proficient": null,
+        "type": {
+          "value": "martialR",
+          "baseItem": "heavycrossbow"
+        },
+        "crewed": false,
+        "magicalBonus": null,
+        "attuned": false,
+        "ammunition": {
+          "type": "crossbowBolt"
+        },
+        "mastery": "push",
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {
+        "dnd5eactivity000": {
+          "_id": "dnd5eactivity000",
+          "type": "attack",
+          "activation": {
+            "type": "action",
+            "value": 1,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "description": {
+            "chatFlavor": ""
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "",
+            "special": "",
+            "override": false
+          },
+          "effects": [],
+          "range": {
+            "value": "100",
+            "units": "ft",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": ""
+            },
+            "affects": {
+              "count": "",
+              "type": "",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "attack": {
+            "ability": "",
+            "bonus": "",
+            "critical": {
+              "threshold": null
+            },
+            "flat": false,
+            "type": {
+              "value": "ranged",
+              "classification": "weapon"
+            }
+          },
+          "damage": {
+            "critical": {
+              "bonus": ""
+            },
+            "includeBase": true,
+            "parts": []
+          },
+          "uses": {
+            "spent": 0,
+            "recovery": []
+          },
+          "sort": 0
+        }
+      },
+      "name": {
+        "de": "Zwergische Stahlarmbrust",
+        "en": "Dwarven Steel Crossbow"
+      },
+      "description": {
+        "de": "Von zwergischen Waffenschmieden aus geschwärztem Stahl mit goldenen Runen geschmiedet, mit Kurbelwinde und Eichenschaft samt Amboss-Wappen. Ein Prunkstück, das trotzdem jeden Tag trifft.",
+        "en": "Forged by dwarven weaponsmiths from blackened steel with golden runes, with a windlass and an oak stock bearing an anvil crest. A showpiece that still hits every day."
+      }
+    },
+    {
+      "key": "meisterarmbrust",
+      "folder": "crossbows",
+      "img": "meisterarmbrust.webp",
+      "quality": "aristocratic",
+      "price": {
+        "value": 350,
+        "denomination": "gp"
+      },
+      "weight": 18,
+      "docType": "weapon",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "cover": null,
+        "range": {
+          "value": 100,
+          "long": 400,
+          "units": "ft",
+          "reach": null
+        },
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "spent": 0
+        },
+        "damage": {
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "base": {
+            "number": 1,
+            "denomination": 10,
+            "bonus": "1",
+            "types": [
+              "piercing"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "armor": {
+          "value": 10
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "properties": [
+          "amm",
+          "hvy",
+          "lod",
+          "two"
+        ],
+        "proficient": null,
+        "type": {
+          "value": "martialR",
+          "baseItem": "heavycrossbow"
+        },
+        "crewed": false,
+        "magicalBonus": null,
+        "attuned": false,
+        "ammunition": {
+          "type": "crossbowBolt"
+        },
+        "mastery": "push",
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {
+        "dnd5eactivity000": {
+          "_id": "dnd5eactivity000",
+          "type": "attack",
+          "activation": {
+            "type": "action",
+            "value": 1,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "description": {
+            "chatFlavor": ""
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "",
+            "special": "",
+            "override": false
+          },
+          "effects": [],
+          "range": {
+            "value": "100",
+            "units": "ft",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": ""
+            },
+            "affects": {
+              "count": "",
+              "type": "",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "attack": {
+            "ability": "",
+            "bonus": "",
+            "critical": {
+              "threshold": null
+            },
+            "flat": false,
+            "type": {
+              "value": "ranged",
+              "classification": "weapon"
+            }
+          },
+          "damage": {
+            "critical": {
+              "bonus": ""
+            },
+            "includeBase": true,
+            "parts": []
+          },
+          "uses": {
+            "spent": 0,
+            "recovery": []
+          },
+          "sort": 0
+        }
+      },
+      "name": {
+        "de": "Meisterarmbrust „Donnerkeil“",
+        "en": "Masterwork Crossbow “Thunderbolt”"
+      },
+      "description": {
+        "de": "Von einem Armbrustmeister aus dunklem Nussbaum und poliertem Stahl gebaut, mit silbernen Gewitterwolken graviert und einem Abzug, der auf einen Hauch reagiert.",
+        "en": "Built by a master crossbow maker from dark walnut and polished steel, engraved with silver thunderclouds, with a trigger that answers to a breath."
+      },
+      "feature": {
+        "de": "+1 Schaden (kein Trefferbonus, nicht magisch).",
+        "en": "+1 damage (no attack bonus, not magical)."
+      }
+    },
+    {
+      "key": "jagdpfeile",
+      "folder": "arrows",
+      "img": "jagdpfeile.webp",
+      "quality": "modest",
+      "price": {
+        "value": 5,
+        "denomination": "cp"
+      },
+      "weight": 0.05,
+      "quantity": 20,
+      "docType": "consumable",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "autoDestroy": false,
+          "spent": 0
+        },
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": 0,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "replace": false
+        },
+        "type": {
+          "value": "ammo",
+          "subtype": "arrow"
+        },
+        "properties": [],
+        "magicalBonus": null,
+        "attuned": false,
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {},
+      "name": {
+        "de": "Jagdpfeile",
+        "en": "Hunting Arrows"
+      },
+      "description": {
+        "de": "Vom Pfeilmacher mit grauen Gänsefedern befiedert und mit geschmiedeten Eisenspitzen versehen. Gerade, gleichmäßig, zuverlässig.",
+        "en": "Fletched with grey goose feathers by the fletcher and tipped with forged iron points. Straight, even, reliable."
+      }
+    },
+    {
+      "key": "pfeifpfeile",
+      "folder": "arrows",
+      "img": "pfeifpfeile.webp",
+      "quality": "modest",
+      "price": {
+        "value": 1,
+        "denomination": "sp"
+      },
+      "weight": 0.05,
+      "quantity": 10,
+      "docType": "consumable",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "autoDestroy": false,
+          "spent": 0
+        },
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": 0,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "replace": false
+        },
+        "type": {
+          "value": "ammo",
+          "subtype": "arrow"
+        },
+        "properties": [],
+        "magicalBonus": null,
+        "attuned": false,
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {},
+      "name": {
+        "de": "Pfeifpfeile",
+        "en": "Whistling Arrows"
+      },
+      "description": {
+        "de": "Von Jägern mit hohlen, durchbohrten Knochenköpfen versehen, die im Flug schrill pfeifen. Für Signale über weite Täler, nicht für die Jagd.",
+        "en": "Fitted by hunters with hollow, pierced bone heads that whistle shrilly in flight. For signals across wide valleys, not for the hunt."
+      }
+    },
+    {
+      "key": "stumpfpfeile",
+      "folder": "arrows",
+      "img": "stumpfpfeile.webp",
+      "quality": "modest",
+      "price": {
+        "value": 5,
+        "denomination": "cp"
+      },
+      "weight": 0.05,
+      "quantity": 20,
+      "docType": "consumable",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "autoDestroy": false,
+          "spent": 0
+        },
+        "damage": {
+          "base": {
+            "number": 1,
+            "denomination": 6,
+            "bonus": "",
+            "types": [
+              "bludgeoning"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "replace": true
+        },
+        "type": {
+          "value": "ammo",
+          "subtype": "arrow"
+        },
+        "properties": [],
+        "magicalBonus": null,
+        "attuned": false,
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {},
+      "name": {
+        "de": "Stumpfpfeile",
+        "en": "Blunt Arrows"
+      },
+      "description": {
+        "de": "Vom Pfeilmacher mit runden Holzknäufen statt Spitzen versehen. Für Vögel, Übungsschießen und Leute, die man lebend braucht.",
+        "en": "Fitted by the fletcher with round wooden knobs instead of points. For birds, target practice and people you need alive."
+      },
+      "feature": {
+        "de": "Verursacht 1W6 Wuchtschaden statt des Waffenschadens.",
+        "en": "Deals 1d6 bludgeoning damage instead of the weapon's damage."
+      }
+    },
+    {
+      "key": "silberspitzen-pfeile",
+      "folder": "arrows",
+      "img": "silberspitzen-pfeile.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 1,
+        "denomination": "gp"
+      },
+      "weight": 0.05,
+      "quantity": 10,
+      "docType": "consumable",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "autoDestroy": false,
+          "spent": 0
+        },
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": 0,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "replace": false
+        },
+        "type": {
+          "value": "ammo",
+          "subtype": "arrow"
+        },
+        "properties": [
+          "sil"
+        ],
+        "magicalBonus": null,
+        "attuned": false,
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {},
+      "name": {
+        "de": "Silberspitzen-Pfeile",
+        "en": "Silver-Tipped Arrows"
+      },
+      "description": {
+        "de": "Von Silberschmieden mit polierten Spitzen aus reinem Silber versehen und mit weißen Federn befiedert. Für Nächte, in denen der Mond zu hell scheint.",
+        "en": "Tipped by silversmiths with polished points of pure silver and fletched with white feathers. For nights when the moon shines too bright."
+      },
+      "feature": {
+        "de": "Versilbert.",
+        "en": "Silvered."
+      }
+    },
+    {
+      "key": "brandpfeile",
+      "folder": "arrows",
+      "img": "brandpfeile.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 1,
+        "denomination": "gp"
+      },
+      "weight": 0.05,
+      "quantity": 5,
+      "docType": "consumable",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "autoDestroy": false,
+          "spent": 0
+        },
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": 0,
+            "bonus": "1",
+            "types": [
+              "fire"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "replace": false
+        },
+        "type": {
+          "value": "ammo",
+          "subtype": "arrow"
+        },
+        "properties": [],
+        "magicalBonus": null,
+        "attuned": false,
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {},
+      "name": {
+        "de": "Brandpfeile",
+        "en": "Fire Arrows"
+      },
+      "description": {
+        "de": "Vom Pfeilmacher mit ölgetränkten Lappen umwickelt, die man vor dem Schuss entzündet. Riechen nach Pech und Ärger.",
+        "en": "Wrapped by the fletcher in oil-soaked rags that are lit before the shot. They smell of pitch and trouble."
+      },
+      "feature": {
+        "de": "+1 Feuerschaden.",
+        "en": "+1 fire damage."
+      }
+    },
+    {
+      "key": "bolzen",
+      "folder": "bolts",
+      "img": "bolzen.webp",
+      "quality": "modest",
+      "price": {
+        "value": 5,
+        "denomination": "cp"
+      },
+      "weight": 0.075,
+      "quantity": 20,
+      "docType": "consumable",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "autoDestroy": false,
+          "spent": 0
+        },
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": 0,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "replace": false
+        },
+        "type": {
+          "value": "ammo",
+          "subtype": "crossbowBolt"
+        },
+        "properties": [],
+        "magicalBonus": null,
+        "attuned": false,
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {},
+      "name": {
+        "de": "Bolzen",
+        "en": "Crossbow Bolts"
+      },
+      "description": {
+        "de": "Vom Bolzenmacher mit steifen Ledersteuern und Vierkantspitzen gefertigt. Kurz, schwer, wirkungsvoll.",
+        "en": "Made by the boltmaker with stiff leather vanes and square points. Short, heavy, effective."
+      }
+    },
+    {
+      "key": "eisenbolzen",
+      "folder": "bolts",
+      "img": "eisenbolzen.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 15,
+        "denomination": "cp"
+      },
+      "weight": 0.075,
+      "quantity": 20,
+      "docType": "consumable",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "autoDestroy": false,
+          "spent": 0
+        },
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": 0,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "replace": false
+        },
+        "type": {
+          "value": "ammo",
+          "subtype": "crossbowBolt"
+        },
+        "properties": [],
+        "magicalBonus": null,
+        "attuned": false,
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {},
+      "name": {
+        "de": "Zwergische Eisenbolzen",
+        "en": "Dwarven Iron Bolts"
+      },
+      "description": {
+        "de": "Von zwergischen Schmieden ganz aus Eisen geschmiedet, mit Runenstempel an der Spitze. Schwerer, schöner, aber im Ziel nicht anders als gewöhnliche Bolzen.",
+        "en": "Forged entirely of iron by dwarven smiths, with a rune stamp at the tip. Heavier, handsomer, but no different from ordinary bolts once they hit."
+      }
+    },
+    {
+      "key": "stumpfbolzen",
+      "folder": "bolts",
+      "img": "stumpfbolzen.webp",
+      "quality": "modest",
+      "price": {
+        "value": 5,
+        "denomination": "cp"
+      },
+      "weight": 0.075,
+      "quantity": 20,
+      "docType": "consumable",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "autoDestroy": false,
+          "spent": 0
+        },
+        "damage": {
+          "base": {
+            "number": 1,
+            "denomination": 8,
+            "bonus": "",
+            "types": [
+              "bludgeoning"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "replace": true
+        },
+        "type": {
+          "value": "ammo",
+          "subtype": "crossbowBolt"
+        },
+        "properties": [],
+        "magicalBonus": null,
+        "attuned": false,
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {},
+      "name": {
+        "de": "Stumpfbolzen",
+        "en": "Blunt Bolts"
+      },
+      "description": {
+        "de": "Mit eisernen Kugelköpfen statt Spitzen. Für Ziele, die man noch befragen will.",
+        "en": "With iron ball heads instead of points. For targets you still want to question."
+      },
+      "feature": {
+        "de": "Verursacht 1W8 Wuchtschaden statt des Waffenschadens.",
+        "en": "Deals 1d8 bludgeoning damage instead of the weapon's damage."
+      }
+    },
+    {
+      "key": "silberbolzen",
+      "folder": "bolts",
+      "img": "silberbolzen.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 1,
+        "denomination": "gp"
+      },
+      "weight": 0.075,
+      "quantity": 10,
+      "docType": "consumable",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "autoDestroy": false,
+          "spent": 0
+        },
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": 0,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "replace": false
+        },
+        "type": {
+          "value": "ammo",
+          "subtype": "crossbowBolt"
+        },
+        "properties": [
+          "sil"
+        ],
+        "magicalBonus": null,
+        "attuned": false,
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {},
+      "name": {
+        "de": "Silberbolzen",
+        "en": "Silver Bolts"
+      },
+      "description": {
+        "de": "Mit polierten Silberspitzen und weißen Steuern, im Bündel mit blauem Band.",
+        "en": "With polished silver points and white vanes, bundled with a blue ribbon."
+      },
+      "feature": {
+        "de": "Versilbert.",
+        "en": "Silvered."
+      }
+    },
+    {
+      "key": "brandbolzen",
+      "folder": "bolts",
+      "img": "brandbolzen.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 1,
+        "denomination": "gp"
+      },
+      "weight": 0.075,
+      "quantity": 5,
+      "docType": "consumable",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "autoDestroy": false,
+          "spent": 0
+        },
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": 0,
+            "bonus": "1",
+            "types": [
+              "fire"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "replace": false
+        },
+        "type": {
+          "value": "ammo",
+          "subtype": "crossbowBolt"
+        },
+        "properties": [],
+        "magicalBonus": null,
+        "attuned": false,
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {},
+      "name": {
+        "de": "Brandbolzen",
+        "en": "Fire Bolts"
+      },
+      "description": {
+        "de": "Mit ölgetränktem Lappen um den Kopf, vor dem Schuss zu entzünden.",
+        "en": "With an oil-soaked rag wrapped around the head, to be lit before the shot."
+      },
+      "feature": {
+        "de": "+1 Feuerschaden.",
+        "en": "+1 fire damage."
+      }
+    },
+    {
+      "key": "lederkoecher",
+      "folder": "quivers",
+      "img": "lederkoecher.webp",
+      "quality": "modest",
+      "price": {
+        "value": 1,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "itemType": "container",
+      "capacity": {
+        "count": 20
+      },
+      "name": {
+        "de": "Lederköcher",
+        "en": "Leather Quiver"
+      },
+      "description": {
+        "de": "Vom Sattler aus einem Stück Rindsleder genäht, mit Schulterriemen. Der Köcher, den jeder Jäger hat.",
+        "en": "Sewn by the saddler from a single piece of cowhide, with a shoulder strap. The quiver every hunter owns."
+      }
+    },
+    {
+      "key": "verzierter-koecher",
+      "folder": "quivers",
+      "img": "verzierter-koecher.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 10,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "itemType": "container",
+      "capacity": {
+        "count": 20
+      },
+      "name": {
+        "de": "Verzierter Köcher",
+        "en": "Tooled Quiver"
+      },
+      "description": {
+        "de": "Vom Lederschnitzer mit Jagdszenen geprägt, mit Messingbeschlägen und Quasten. Für Bogenschützen, die gesehen werden wollen.",
+        "en": "Tooled with hunting scenes by the leather carver, with brass fittings and tassels. For archers who want to be seen."
+      }
+    },
+    {
+      "key": "doppelkoecher",
+      "folder": "quivers",
+      "img": "doppelkoecher.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 3,
+        "denomination": "gp"
+      },
+      "weight": 2,
+      "itemType": "container",
+      "capacity": {
+        "count": 40
+      },
+      "name": {
+        "de": "Großer Doppelköcher",
+        "en": "Large Double Quiver"
+      },
+      "description": {
+        "de": "Von Sattlern mit zwei Kammern und breiten Gurten genäht, für lange Feldzüge.",
+        "en": "Sewn by saddlers with two compartments and broad straps, for long campaigns."
+      },
+      "feature": {
+        "de": "Fasst 40 statt 20 Pfeile.",
+        "en": "Holds 40 arrows instead of 20."
+      }
+    },
+    {
+      "key": "bolzentasche",
+      "folder": "quivers",
+      "img": "bolzentasche.webp",
+      "quality": "modest",
+      "price": {
+        "value": 1,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "itemType": "container",
+      "capacity": {
+        "count": 20
+      },
+      "name": {
+        "de": "Bolzentasche",
+        "en": "Bolt Case"
+      },
+      "description": {
+        "de": "Steife Ledertasche mit Schnallenklappe und Gürtelschlaufe, damit die Bolzen nicht klappern.",
+        "en": "A stiff leather case with a buckled flap and belt loop, so the bolts don't rattle."
+      }
+    },
+    {
+      "key": "blattkoecher",
+      "folder": "quivers",
+      "img": "blattkoecher.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 20,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "itemType": "container",
+      "capacity": {
+        "count": 20
+      },
+      "name": {
+        "de": "Elfischer Blattköcher",
+        "en": "Elven Leaf Quiver"
+      },
+      "description": {
+        "de": "Von elfischen Lederkünstlern aus grünen, überlappenden Lederblättern geformt, mit Silberschließen. Raschelt im Wald wie Laub.",
+        "en": "Shaped by elven leatherworkers from overlapping green leather leaves, with silver clasps. It rustles in the forest like foliage."
+      }
+    }
+  ]
+}

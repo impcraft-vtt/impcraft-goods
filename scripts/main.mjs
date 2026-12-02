@@ -15,6 +15,8 @@ Hooks.once("init", () => {
     type: Boolean,
     default: true
   });
+  // dnd5e lists only "ret" for ammunition; allow silvered arrows and bolts.
+  CONFIG.DND5E.validProperties.consumable?.ammo?.add?.("sil");
 });
 
 Hooks.on("dnd5e.postUseActivity", (activity, usageConfig, results) => {

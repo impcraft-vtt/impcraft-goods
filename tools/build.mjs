@@ -20,7 +20,8 @@ const QUALITY = {
 const T = {
   quality: { de: "Qualität", en: "Quality" },
   effect: { de: "Effekt", en: "Effect" },
-  heal: { de: "Heilung", en: "Healing" }
+  heal: { de: "Heilung", en: "Healing" },
+  feature: { de: "Besonderheit", en: "Feature" }
 };
 
 /** Names of the use activity, chosen per item via `activity.verb`. */
@@ -52,6 +53,7 @@ function buildDescription(item, lang) {
   } else if (item.note) {
     html += `<p><strong>${T.effect[lang]}: ${esc(item.note.name[lang])}.</strong> ${esc(item.note.text[lang])}</p>`;
   }
+  if (item.feature) html += `<p><strong>${T.feature[lang]}:</strong> ${esc(item.feature[lang])}</p>`;
   html += `<p class="${MODULE_ID}-quality"><em>${T.quality[lang]}: ${QUALITY[item.quality][lang]}</em></p>`;
   return html;
 }
@@ -138,12 +140,13 @@ function buildItem(item, lang, folderId) {
   const isLoot = item.itemType === "loot";
   const isEquipment = item.itemType === "equipment";
   const isContainer = item.itemType === "container";
+  const isRaw = !!item.docType;
   const effects = item.effect ? [buildEffect(item, lang, id)] : [];
   const system = {
     description: { value: buildDescription(item, lang), chat: "" },
     source: { custom: "Impcraft Goods", book: "", page: "", license: "", rules: "2024" },
     identifier: item.key,
-    quantity: 1,
+    quantity: item.quantity ?? 1,
     weight: { value: item.weight, units: "lb" },
     price: { value: item.price.value, denomination: item.price.denomination },
     rarity: "",
@@ -152,7 +155,11 @@ function buildItem(item, lang, folderId) {
     container: null,
     properties: item.properties ?? []
   };
-  if (isLoot) {
+  if (isRaw) {
+    // Weapon/ammo built on top of the dnd5e base item data (copied in src).
+    Object.assign(system, structuredClone(item.system), { activities: structuredClone(item.activities ?? {}) });
+    system.source = { custom: "Impcraft Goods", book: "", page: "", license: "", rules: "2024" };
+  } else if (isLoot) {
     system.type = { value: item.lootType ?? "gear", subtype: "" };
   } else if (isEquipment) {
     Object.assign(system, {
@@ -184,7 +191,7 @@ function buildItem(item, lang, folderId) {
     _id: id,
     _key: `!items!${id}`,
     name: item.name[lang],
-    type: isLoot ? "loot" : isEquipment ? "equipment" : isContainer ? "container" : "consumable",
+    type: isRaw ? item.docType : isLoot ? "loot" : isEquipment ? "equipment" : isContainer ? "container" : "consumable",
     img: `modules/${MODULE_ID}/assets/icons/${item.pack}/${item.img}`,
     system,
     effects,
