@@ -21,7 +21,8 @@ const T = {
   quality: { de: "Qualität", en: "Quality" },
   effect: { de: "Effekt", en: "Effect" },
   heal: { de: "Heilung", en: "Healing" },
-  feature: { de: "Besonderheit", en: "Feature" }
+  feature: { de: "Besonderheit", en: "Feature" },
+  commission: { de: "Auftragsarbeit: wird für den Käufer gefertigt.", en: "Commission: made to order for the buyer." }
 };
 
 /** Names of the use activity, chosen per item via `activity.verb`. */
@@ -57,6 +58,7 @@ function buildDescription(item, lang) {
     html += `<p><strong>${T.effect[lang]}: ${esc(item.note.name[lang])}.</strong> ${esc(item.note.text[lang])}</p>`;
   }
   if (item.feature) html += `<p><strong>${T.feature[lang]}:</strong> ${esc(item.feature[lang])}</p>`;
+  if (item.commission) html += `<p><em>${T.commission[lang]}</em></p>`;
   html += `<p class="${MODULE_ID}-quality"><em>${T.quality[lang]}: ${QUALITY[item.quality][lang]}</em></p>`;
   return html;
 }
@@ -233,7 +235,8 @@ function buildItem(item, lang, folderId) {
         vessel: item.vessel ?? null,
         slot: item.slot ?? null,
         alcohol: item.alcohol ?? null,
-        anim: item.anim ?? null
+        anim: item.anim ?? null,
+        commission: item.commission ?? false
       }
     }
   };

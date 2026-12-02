@@ -14,6 +14,7 @@ Waren und Vorräte für **Foundry VTT V14** und **dnd5e 6.1+**: Speisen, Geträn
 | Alchemist (Deutsch) / Alchemist (English) | 7 Wurfphiolen, 6 Elixiere und Öle, 6 Alltagschemie, 6 Laborbedarf |
 | Waffen- und Rüstungshändler (Deutsch) / Arms and Armor (English) | 9 Klingen, 6 Äxte/Hämmer/Speere, 7 Rüstungen, 3 Schilde |
 | Gemischtwaren (Deutsch) / General Store (English) | Ergänzungen zur dnd5e-Ausrüstung: 3 Proviant, 4 Reiseausrüstung, 2 Alltag, 4 Kurioses |
+| Schmiede (Deutsch) / Smithy (English) | Auftragsarbeiten: 7 Waffen, 5 Rüstungen und Schilde, 2 Meisterwerkzeuge (Flag `commission`) |
 
 Jedes Kompendium gibt es einmal pro Sprache. Nimm einfach das, das zu deiner Runde passt.
 

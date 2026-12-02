@@ -1,0 +1,1931 @@
+{
+  "pack": "smithy",
+  "label": {
+    "de": "Schmiede",
+    "en": "Smithy"
+  },
+  "folders": {
+    "weapons": {
+      "de": "Waffen",
+      "en": "Weapons",
+      "sort": 100
+    },
+    "armor": {
+      "de": "Rüstungen und Schilde",
+      "en": "Armor and Shields",
+      "sort": 200
+    },
+    "tools": {
+      "de": "Werkzeug",
+      "en": "Tools",
+      "sort": 300
+    }
+  },
+  "items": [
+    {
+      "key": "grenzwaechter",
+      "folder": "weapons",
+      "img": "grenzwaechter.webp",
+      "quality": "aristocratic",
+      "price": {
+        "value": 600,
+        "denomination": "gp"
+      },
+      "weight": 3,
+      "docType": "weapon",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "cover": null,
+        "range": {
+          "value": null,
+          "long": null,
+          "units": "ft",
+          "reach": null
+        },
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "spent": 0
+        },
+        "damage": {
+          "versatile": {
+            "number": null,
+            "denomination": 0,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "base": {
+            "number": 1,
+            "denomination": 8,
+            "bonus": "1",
+            "types": [
+              "slashing"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "armor": {
+          "value": 10
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "properties": [
+          "ver"
+        ],
+        "proficient": null,
+        "type": {
+          "value": "martialM",
+          "baseItem": "longsword"
+        },
+        "crewed": false,
+        "magicalBonus": null,
+        "attuned": false,
+        "ammunition": {},
+        "mastery": "sap",
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {
+        "dnd5eactivity000": {
+          "_id": "dnd5eactivity000",
+          "type": "attack",
+          "activation": {
+            "type": "action",
+            "value": 1,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "description": {
+            "chatFlavor": ""
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "",
+            "special": "",
+            "override": false
+          },
+          "effects": [],
+          "range": {
+            "value": "5",
+            "units": "ft",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": ""
+            },
+            "affects": {
+              "count": "",
+              "type": "",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "attack": {
+            "ability": "",
+            "bonus": "",
+            "critical": {
+              "threshold": null
+            },
+            "flat": false,
+            "type": {
+              "value": "melee",
+              "classification": "weapon"
+            }
+          },
+          "damage": {
+            "critical": {
+              "bonus": ""
+            },
+            "includeBase": true,
+            "parts": []
+          },
+          "uses": {
+            "spent": 0,
+            "recovery": []
+          },
+          "sort": 0,
+          "name": {
+            "de": "Angriff",
+            "en": "Attack"
+          }
+        }
+      },
+      "commission": true,
+      "name": {
+        "de": "Langschwert „Grenzwächter“",
+        "en": "Longsword “Borderwarden”"
+      },
+      "description": {
+        "de": "Vom Meisterschmied der Grenzmark für jene geschmiedet, die zwischen Heimat und Wildnis stehen. Auf der Klinge prangt das Wappen der Mark, im Knauf ist der Name des Trägers eingeschlagen.",
+        "en": "Forged by the master smith of the border march for those who stand between home and wilderness. The march's arms gleam on the blade, and the bearer's name is stamped into the pommel."
+      },
+      "feature": {
+        "de": "+1 Schaden (kein Trefferbonus, nicht magisch).",
+        "en": "+1 damage (no attack bonus, not magical)."
+      }
+    },
+    {
+      "key": "eberzahn",
+      "folder": "weapons",
+      "img": "eberzahn.webp",
+      "quality": "aristocratic",
+      "price": {
+        "value": 650,
+        "denomination": "gp"
+      },
+      "weight": 4,
+      "docType": "weapon",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "cover": null,
+        "range": {
+          "value": null,
+          "long": null,
+          "units": "ft",
+          "reach": null
+        },
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "spent": 0
+        },
+        "damage": {
+          "versatile": {
+            "number": null,
+            "denomination": 0,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "base": {
+            "number": 1,
+            "denomination": 8,
+            "bonus": "1",
+            "types": [
+              "slashing"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "armor": {
+          "value": 10
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "properties": [
+          "ver"
+        ],
+        "proficient": null,
+        "type": {
+          "value": "martialM",
+          "baseItem": "battleaxe"
+        },
+        "crewed": false,
+        "magicalBonus": null,
+        "attuned": false,
+        "ammunition": {},
+        "mastery": "cleave",
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {
+        "dnd5eactivity000": {
+          "_id": "dnd5eactivity000",
+          "type": "attack",
+          "activation": {
+            "type": "action",
+            "value": 1,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "description": {
+            "chatFlavor": ""
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "",
+            "special": "",
+            "override": false
+          },
+          "effects": [],
+          "range": {
+            "value": "5",
+            "units": "ft",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": ""
+            },
+            "affects": {
+              "count": "",
+              "type": "",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "attack": {
+            "ability": "",
+            "bonus": "",
+            "critical": {
+              "threshold": null
+            },
+            "flat": false,
+            "type": {
+              "value": "melee",
+              "classification": "weapon"
+            }
+          },
+          "damage": {
+            "critical": {
+              "bonus": ""
+            },
+            "includeBase": true,
+            "parts": []
+          },
+          "uses": {
+            "spent": 0,
+            "recovery": []
+          },
+          "sort": 0,
+          "name": {
+            "de": "Angriff",
+            "en": "Attack"
+          }
+        }
+      },
+      "commission": true,
+      "name": {
+        "de": "Streitaxt „Eberzahn“",
+        "en": "Battleaxe “Boar's Tusk”"
+      },
+      "description": {
+        "de": "Vom Schmied mit einem Blatt geformt, das sich wie ein Eberhauer krümmt, der Stiel mit Eberleder umwickelt. Sie fährt durch einen Gegner und trifft den nächsten gleich mit.",
+        "en": "Shaped by the smith with a blade curved like a boar's tusk, its haft wrapped in boar hide. It cleaves through one foe and catches the next."
+      },
+      "feature": {
+        "de": "+1 Schaden (kein Trefferbonus, nicht magisch), Meisterschaft „Spalten“ statt „Umstoßen“.",
+        "en": "+1 damage (no attack bonus, not magical), Mastery Cleave instead of Topple."
+      }
+    },
+    {
+      "key": "flinkzahn",
+      "folder": "weapons",
+      "img": "flinkzahn.webp",
+      "quality": "aristocratic",
+      "price": {
+        "value": 650,
+        "denomination": "gp"
+      },
+      "weight": 1.0,
+      "docType": "weapon",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "cover": null,
+        "range": {
+          "value": null,
+          "long": null,
+          "units": "ft",
+          "reach": null
+        },
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "spent": 0
+        },
+        "damage": {
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "base": {
+            "number": 1,
+            "denomination": 8,
+            "bonus": "1",
+            "types": [
+              "piercing"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "armor": {
+          "value": 10
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "properties": [
+          "fin"
+        ],
+        "proficient": null,
+        "type": {
+          "value": "martialM",
+          "baseItem": "rapier"
+        },
+        "crewed": false,
+        "magicalBonus": null,
+        "attuned": false,
+        "ammunition": {},
+        "mastery": "vex",
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {
+        "dnd5eactivity000": {
+          "_id": "dnd5eactivity000",
+          "type": "attack",
+          "activation": {
+            "type": "action",
+            "value": 1,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "description": {
+            "chatFlavor": ""
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "",
+            "special": "",
+            "override": false
+          },
+          "effects": [],
+          "range": {
+            "value": "5",
+            "units": "ft",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": ""
+            },
+            "affects": {
+              "count": "",
+              "type": "",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "attack": {
+            "ability": "",
+            "bonus": "",
+            "critical": {
+              "threshold": null
+            },
+            "flat": false,
+            "type": {
+              "value": "melee",
+              "classification": "weapon"
+            }
+          },
+          "damage": {
+            "critical": {
+              "bonus": ""
+            },
+            "includeBase": true,
+            "parts": []
+          },
+          "uses": {
+            "spent": 0,
+            "recovery": []
+          },
+          "sort": 0,
+          "name": {
+            "de": "Angriff",
+            "en": "Attack"
+          }
+        }
+      },
+      "commission": true,
+      "name": {
+        "de": "Rapier „Flinkzahn“",
+        "en": "Rapier “Quickfang”"
+      },
+      "description": {
+        "de": "Vom Klingenschmied hauchdünn ausgeschliffen und mit hohlem Korb versehen, damit es halb so viel wiegt. Für Fechter, die schneller sein wollen als ihr Schatten.",
+        "en": "Ground wafer-thin by the bladesmith and given a hollow guard so it weighs half as much. For fencers who want to be quicker than their shadow."
+      },
+      "feature": {
+        "de": "+1 Schaden (kein Trefferbonus, nicht magisch), halbes Gewicht.",
+        "en": "+1 damage (no attack bonus, not magical), half the weight."
+      }
+    },
+    {
+      "key": "morgenrot",
+      "folder": "weapons",
+      "img": "morgenrot.webp",
+      "quality": "aristocratic",
+      "price": {
+        "value": 600,
+        "denomination": "gp"
+      },
+      "weight": 4,
+      "docType": "weapon",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "cover": null,
+        "range": {
+          "value": null,
+          "long": null,
+          "units": "ft",
+          "reach": null
+        },
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "spent": 0
+        },
+        "damage": {
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "base": {
+            "number": 1,
+            "denomination": 8,
+            "bonus": "1",
+            "types": [
+              "piercing"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "armor": {
+          "value": 10
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "properties": [],
+        "proficient": null,
+        "type": {
+          "value": "martialM",
+          "baseItem": "morningstar"
+        },
+        "crewed": false,
+        "magicalBonus": null,
+        "attuned": false,
+        "ammunition": {},
+        "mastery": "sap",
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {
+        "dnd5eactivity000": {
+          "_id": "dnd5eactivity000",
+          "type": "attack",
+          "activation": {
+            "type": "action",
+            "value": 1,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "description": {
+            "chatFlavor": ""
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "",
+            "special": "",
+            "override": false
+          },
+          "effects": [],
+          "range": {
+            "value": "5",
+            "units": "ft",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": ""
+            },
+            "affects": {
+              "count": "",
+              "type": "",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "attack": {
+            "ability": "",
+            "bonus": "",
+            "critical": {
+              "threshold": null
+            },
+            "flat": false,
+            "type": {
+              "value": "melee",
+              "classification": "weapon"
+            }
+          },
+          "damage": {
+            "critical": {
+              "bonus": ""
+            },
+            "includeBase": true,
+            "parts": []
+          },
+          "uses": {
+            "spent": 0,
+            "recovery": []
+          },
+          "sort": 0,
+          "name": {
+            "de": "Angriff",
+            "en": "Attack"
+          }
+        }
+      },
+      "commission": true,
+      "name": {
+        "de": "Morgenstern „Morgenrot“",
+        "en": "Morningstar “Dawnbreak”"
+      },
+      "description": {
+        "de": "Vom Schmied mit goldgeätzten Strahlen auf dem Kopf geschmiedet, als ginge die Sonne darüber auf. Wer ihn kommen sieht, sieht seinen letzten Morgen.",
+        "en": "Forged by the smith with gold-etched rays on its head, as if the sun were rising over it. Whoever sees it coming sees their last dawn."
+      },
+      "feature": {
+        "de": "+1 Schaden (kein Trefferbonus, nicht magisch), mit Goldätzung.",
+        "en": "+1 damage (no attack bonus, not magical), with gold etching."
+      }
+    },
+    {
+      "key": "rabenschnabel",
+      "folder": "weapons",
+      "img": "rabenschnabel.webp",
+      "quality": "aristocratic",
+      "price": {
+        "value": 650,
+        "denomination": "gp"
+      },
+      "weight": 2,
+      "docType": "weapon",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "cover": null,
+        "range": {
+          "value": null,
+          "long": null,
+          "units": "ft",
+          "reach": null
+        },
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "spent": 0
+        },
+        "damage": {
+          "versatile": {
+            "number": 1,
+            "denomination": 10,
+            "bonus": "",
+            "types": [
+              "piercing"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "base": {
+            "number": 1,
+            "denomination": 8,
+            "bonus": "1",
+            "types": [
+              "piercing"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "armor": {
+          "value": 10
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "properties": [
+          "ver"
+        ],
+        "proficient": null,
+        "type": {
+          "value": "martialM",
+          "baseItem": "warpick"
+        },
+        "crewed": false,
+        "magicalBonus": null,
+        "attuned": false,
+        "ammunition": {},
+        "mastery": "topple",
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {
+        "dnd5eactivity000": {
+          "_id": "dnd5eactivity000",
+          "type": "attack",
+          "activation": {
+            "type": "action",
+            "value": 1,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "description": {
+            "chatFlavor": ""
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "",
+            "special": "",
+            "override": false
+          },
+          "effects": [],
+          "range": {
+            "value": "5",
+            "units": "ft",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": ""
+            },
+            "affects": {
+              "count": "",
+              "type": "",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "attack": {
+            "ability": "",
+            "bonus": "",
+            "critical": {
+              "threshold": null
+            },
+            "flat": false,
+            "type": {
+              "value": "melee",
+              "classification": "weapon"
+            }
+          },
+          "damage": {
+            "critical": {
+              "bonus": ""
+            },
+            "includeBase": true,
+            "parts": []
+          },
+          "uses": {
+            "spent": 0,
+            "recovery": []
+          },
+          "sort": 0,
+          "name": {
+            "de": "Angriff",
+            "en": "Attack"
+          }
+        }
+      },
+      "commission": true,
+      "name": {
+        "de": "Kriegspicke „Rabenschnabel“",
+        "en": "War Pick “Ravenbeak”"
+      },
+      "description": {
+        "de": "Vom Schmied mit schwarz gebrannter, gebogener Spitze wie ein Rabenschnabel versehen. Hakt hinter Schilde und holt Gegner von den Beinen.",
+        "en": "Given a black-burnished, curved point like a raven's beak by the smith. It hooks behind shields and takes foes off their feet."
+      },
+      "feature": {
+        "de": "+1 Schaden (kein Trefferbonus, nicht magisch), Meisterschaft „Umstoßen“ statt „Auslaugen“.",
+        "en": "+1 damage (no attack bonus, not magical), Mastery Topple instead of Sap."
+      }
+    },
+    {
+      "key": "wolfsbiss",
+      "folder": "weapons",
+      "img": "wolfsbiss.webp",
+      "quality": "aristocratic",
+      "price": {
+        "value": 500,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "docType": "weapon",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "cover": null,
+        "range": {
+          "value": 30,
+          "long": 90,
+          "units": "ft",
+          "reach": null
+        },
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "spent": 0
+        },
+        "damage": {
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "base": {
+            "number": 1,
+            "denomination": 4,
+            "bonus": "1",
+            "types": [
+              "piercing"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "armor": {
+          "value": 10
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "properties": [
+          "fin",
+          "lgt",
+          "thr"
+        ],
+        "proficient": null,
+        "type": {
+          "value": "simpleM",
+          "baseItem": "dagger"
+        },
+        "crewed": false,
+        "magicalBonus": null,
+        "attuned": false,
+        "ammunition": {},
+        "mastery": "nick",
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {
+        "dnd5eactivity000": {
+          "_id": "dnd5eactivity000",
+          "type": "attack",
+          "activation": {
+            "type": "action",
+            "value": 1,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "description": {
+            "chatFlavor": ""
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "",
+            "special": "",
+            "override": false
+          },
+          "effects": [],
+          "range": {
+            "value": "30",
+            "units": "ft",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": ""
+            },
+            "affects": {
+              "count": "",
+              "type": "",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "attack": {
+            "ability": "",
+            "bonus": "",
+            "critical": {
+              "threshold": null
+            },
+            "flat": false,
+            "type": {
+              "value": "melee",
+              "classification": "weapon"
+            }
+          },
+          "damage": {
+            "critical": {
+              "bonus": ""
+            },
+            "includeBase": true,
+            "parts": []
+          },
+          "uses": {
+            "spent": 0,
+            "recovery": []
+          },
+          "sort": 0,
+          "name": {
+            "de": "Angriff",
+            "en": "Attack"
+          }
+        }
+      },
+      "commission": true,
+      "name": {
+        "de": "Dolch „Wolfsbiss“",
+        "en": "Dagger “Wolfbite”"
+      },
+      "description": {
+        "de": "Vom Schmied perfekt ausgewogen, mit Griff aus Wolfszahn und eingelegtem Silberdraht. Er fliegt weiter und trifft tiefer als jeder andere Dolch.",
+        "en": "Balanced to perfection by the smith, with a wolf-tooth grip and inlaid silver wire. It flies farther and bites deeper than any other dagger."
+      },
+      "feature": {
+        "de": "+1 Schaden (kein Trefferbonus, nicht magisch), Wurfweite 30/90 statt 20/60 Fuß.",
+        "en": "+1 damage (no attack bonus, not magical), thrown range 30/90 instead of 20/60 feet."
+      }
+    },
+    {
+      "key": "erntemond",
+      "folder": "weapons",
+      "img": "erntemond.webp",
+      "quality": "aristocratic",
+      "price": {
+        "value": 700,
+        "denomination": "gp"
+      },
+      "weight": 3.0,
+      "docType": "weapon",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "cover": null,
+        "range": {
+          "value": null,
+          "long": null,
+          "units": "ft",
+          "reach": null
+        },
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "spent": 0
+        },
+        "damage": {
+          "versatile": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": [],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          },
+          "base": {
+            "number": 1,
+            "denomination": 10,
+            "bonus": "1",
+            "types": [
+              "slashing"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            }
+          }
+        },
+        "armor": {
+          "value": 10
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "properties": [
+          "hvy",
+          "rch",
+          "two"
+        ],
+        "proficient": null,
+        "type": {
+          "value": "martialM",
+          "baseItem": "glaive"
+        },
+        "crewed": false,
+        "magicalBonus": null,
+        "attuned": false,
+        "ammunition": {},
+        "mastery": "graze",
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {
+        "dnd5eactivity000": {
+          "_id": "dnd5eactivity000",
+          "type": "attack",
+          "activation": {
+            "type": "action",
+            "value": 1,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "description": {
+            "chatFlavor": ""
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "",
+            "special": "",
+            "override": false
+          },
+          "effects": [],
+          "range": {
+            "value": "10",
+            "units": "ft",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": ""
+            },
+            "affects": {
+              "count": "",
+              "type": "",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "attack": {
+            "ability": "",
+            "bonus": "",
+            "critical": {
+              "threshold": null
+            },
+            "flat": false,
+            "type": {
+              "value": "melee",
+              "classification": "weapon"
+            }
+          },
+          "damage": {
+            "critical": {
+              "bonus": ""
+            },
+            "includeBase": true,
+            "parts": []
+          },
+          "uses": {
+            "spent": 0,
+            "recovery": []
+          },
+          "sort": 0,
+          "name": {
+            "de": "Angriff",
+            "en": "Attack"
+          }
+        }
+      },
+      "commission": true,
+      "name": {
+        "de": "Glefe „Erntemond“",
+        "en": "Glaive “Harvest Moon”"
+      },
+      "description": {
+        "de": "Vom Schmied mit sichelförmigem Blatt und Schaft aus leichtem Eschenholz gefertigt, halb so schwer wie gewöhnlich. Mäht durch die Reihen wie die Sense durchs Korn.",
+        "en": "Made by the smith with a crescent blade and a light ash shaft, half as heavy as usual. It mows through the ranks like a scythe through grain."
+      },
+      "feature": {
+        "de": "+1 Schaden (kein Trefferbonus, nicht magisch), halbes Gewicht.",
+        "en": "+1 damage (no attack bonus, not magical), half the weight."
+      }
+    },
+    {
+      "key": "eiserne-wacht",
+      "folder": "armor",
+      "img": "eiserne-wacht.webp",
+      "quality": "aristocratic",
+      "price": {
+        "value": 3000,
+        "denomination": "gp"
+      },
+      "weight": 65,
+      "docType": "equipment",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "cover": null,
+        "crewed": false,
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "armor": {
+          "value": 18,
+          "dex": 0,
+          "magicalBonus": null
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "value": null,
+          "conditions": ""
+        },
+        "strength": null,
+        "proficient": null,
+        "type": {
+          "value": "heavy",
+          "baseItem": "plate"
+        },
+        "properties": [],
+        "attuned": false,
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {},
+      "commission": true,
+      "name": {
+        "de": "Ritterrüstung „Eiserne Wacht“",
+        "en": "Plate Armor “Iron Vigil”"
+      },
+      "description": {
+        "de": "Vom Meisterschmied Platte für Platte auf den Träger angepasst, die Gelenke gefettet und mit Filz unterlegt. Sie lässt sich von jedem tragen und gleitet lautlos wie ein Schatten.",
+        "en": "Fitted plate by plate to its wearer by the master smith, the joints greased and lined with felt. Anyone can wear it, and it moves as silently as a shadow."
+      },
+      "feature": {
+        "de": "Keine Mindeststärke, kein Nachteil auf Heimlichkeit.",
+        "en": "No Strength requirement, no disadvantage on Stealth."
+      }
+    },
+    {
+      "key": "flussgarde",
+      "folder": "armor",
+      "img": "flussgarde.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 400,
+        "denomination": "gp"
+      },
+      "weight": 22.5,
+      "docType": "equipment",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "cover": null,
+        "crewed": false,
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "armor": {
+          "value": 14,
+          "dex": 2,
+          "magicalBonus": null
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "value": null,
+          "conditions": ""
+        },
+        "strength": null,
+        "proficient": null,
+        "type": {
+          "value": "medium",
+          "baseItem": "scalemail"
+        },
+        "properties": [],
+        "attuned": false,
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {},
+      "commission": true,
+      "name": {
+        "de": "Schuppenpanzer „Flussgarde“",
+        "en": "Scale Mail “Riverguard”"
+      },
+      "description": {
+        "de": "Vom Schmied aus dünnen, polierten Stahlschuppen gefertigt, die wie Fischhaut übereinander gleiten. Halb so schwer und so leise wie Wasser.",
+        "en": "Made by the smith from thin, polished steel scales that slide over each other like fish skin. Half as heavy and as quiet as water."
+      },
+      "feature": {
+        "de": "Kein Nachteil auf Heimlichkeit, halbes Gewicht.",
+        "en": "No disadvantage on Stealth, half the weight."
+      }
+    },
+    {
+      "key": "loewenherz",
+      "folder": "armor",
+      "img": "loewenherz.webp",
+      "quality": "aristocratic",
+      "price": {
+        "value": 800,
+        "denomination": "gp"
+      },
+      "weight": 10.0,
+      "docType": "equipment",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "cover": null,
+        "crewed": false,
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "armor": {
+          "value": 14,
+          "dex": 2,
+          "magicalBonus": null
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "value": null,
+          "conditions": ""
+        },
+        "strength": null,
+        "proficient": null,
+        "type": {
+          "value": "medium",
+          "baseItem": "breastplate"
+        },
+        "properties": [],
+        "attuned": false,
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {},
+      "commission": true,
+      "name": {
+        "de": "Brustplatte „Löwenherz“",
+        "en": "Breastplate “Lionheart”"
+      },
+      "description": {
+        "de": "Vom Schmied aus dünn getriebenem Stahl geformt, mit brüllendem Löwenkopf auf der Brust. Wiegt halb so viel wie eine gewöhnliche Brustplatte.",
+        "en": "Shaped by the smith from thinly beaten steel, with a roaring lion's head on the chest. It weighs half as much as an ordinary breastplate."
+      },
+      "feature": {
+        "de": "Halbes Gewicht.",
+        "en": "Half the weight."
+      }
+    },
+    {
+      "key": "namensring",
+      "folder": "armor",
+      "img": "namensring.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 250,
+        "denomination": "gp"
+      },
+      "weight": 55,
+      "docType": "equipment",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "cover": null,
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "armor": {
+          "value": 16,
+          "dex": 0,
+          "magicalBonus": null
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "value": null,
+          "conditions": ""
+        },
+        "strength": 13,
+        "proficient": null,
+        "type": {
+          "value": "heavy",
+          "baseItem": "chainmail"
+        },
+        "crewed": false,
+        "properties": [
+          "stealthDisadvantage"
+        ],
+        "attuned": false,
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {},
+      "commission": true,
+      "name": {
+        "de": "Kettenrüstung „Namensring“",
+        "en": "Chain Mail “Namering”"
+      },
+      "description": {
+        "de": "Vom Schmied mit dem Namen des Trägers in hellen Ringen ins Geflecht eingearbeitet. Wer sie trägt, wird nie verwechselt, weder im Leben noch danach.",
+        "en": "Woven by the smith with the wearer's name in bright rings worked into the mail. Whoever wears it is never mistaken for another, in life or after."
+      },
+      "feature": {
+        "de": "Nur fürs Auge: dein Name im Geflecht.",
+        "en": "Purely cosmetic: your name in the mail."
+      }
+    },
+    {
+      "key": "stadtschild",
+      "folder": "armor",
+      "img": "stadtschild.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 100,
+        "denomination": "gp"
+      },
+      "weight": 3.0,
+      "docType": "equipment",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "cover": null,
+        "crewed": false,
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "armor": {
+          "value": 2,
+          "dex": null,
+          "magicalBonus": null
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "speed": {
+          "value": null,
+          "conditions": ""
+        },
+        "strength": null,
+        "proficient": null,
+        "type": {
+          "value": "shield",
+          "baseItem": "shield"
+        },
+        "properties": [],
+        "attuned": false,
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {},
+      "commission": true,
+      "name": {
+        "de": "Stadtschild nach Wunsch",
+        "en": "Custom Heraldic Shield"
+      },
+      "description": {
+        "de": "Vom Schmied aus Lindenholz mit Stahlrand gebaut und mit dem Wappen deiner Wahl bemalt. Halb so schwer wie ein Eichenschild.",
+        "en": "Built by the smith from linden wood with a steel rim and painted with the arms of your choice. Half as heavy as an oak shield."
+      },
+      "feature": {
+        "de": "Halbes Gewicht, Wappen nach Wunsch.",
+        "en": "Half the weight, arms of your choice."
+      }
+    },
+    {
+      "key": "meister-diebeswerkzeug",
+      "folder": "tools",
+      "img": "meister-diebeswerkzeug.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 200,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "docType": "tool",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "ability": "dex",
+        "chatFlavor": "",
+        "proficient": null,
+        "bonus": "1",
+        "type": {
+          "value": "",
+          "baseItem": "thief"
+        },
+        "properties": [],
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "spent": 0
+        },
+        "attuned": false,
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {
+        "MXNHvMD2eYzzZmqy": {
+          "type": "check",
+          "activation": {
+            "type": "",
+            "value": null,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "description": {
+            "chatFlavor": "",
+            "value": ""
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "inst",
+            "special": "",
+            "override": false
+          },
+          "effects": [],
+          "range": {
+            "units": "self",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": "ft",
+              "stationary": false
+            },
+            "affects": {
+              "count": "",
+              "type": "",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "check": {
+            "ability": "dex",
+            "dc": {
+              "calculation": "",
+              "formula": ""
+            },
+            "associated": [],
+            "visible": true,
+            "bonus": ""
+          },
+          "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+          },
+          "sort": 100000,
+          "img": "",
+          "behaviors": [],
+          "flags": {},
+          "visibility": {
+            "level": {
+              "min": null,
+              "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false,
+            "identifier": ""
+          },
+          "_id": "MXNHvMD2eYzzZmqy",
+          "name": "Use Tools"
+        }
+      },
+      "commission": true,
+      "name": {
+        "de": "Meister-Diebeswerkzeug",
+        "en": "Master Thieves' Tools"
+      },
+      "description": {
+        "de": "Vom Feinschmied aus gehärtetem Federstahl geschliffen, jeder Dietrich auf die Hand des Käufers abgestimmt, in einer Rolle aus weichem Leder.",
+        "en": "Ground from tempered spring steel by the finesmith, every pick matched to the buyer's hand, in a roll of soft leather."
+      },
+      "feature": {
+        "de": "+1 auf Würfe mit Diebeswerkzeug.",
+        "en": "+1 to checks with thieves' tools."
+      }
+    },
+    {
+      "key": "meister-schmiedewerkzeug",
+      "folder": "tools",
+      "img": "meister-schmiedewerkzeug.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 150,
+        "denomination": "gp"
+      },
+      "weight": 8,
+      "docType": "tool",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "ability": "str",
+        "chatFlavor": "",
+        "proficient": null,
+        "bonus": "1",
+        "type": {
+          "value": "art",
+          "baseItem": "smith"
+        },
+        "properties": [],
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "spent": 0
+        },
+        "attuned": false,
+        "source": {
+          "rules": "2024"
+        }
+      },
+      "activities": {
+        "sUFM0XDYznvSxnFL": {
+          "type": "check",
+          "activation": {
+            "type": "",
+            "value": null,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "description": {
+            "chatFlavor": "",
+            "value": ""
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "inst",
+            "special": "",
+            "override": false
+          },
+          "effects": [],
+          "range": {
+            "units": "self",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": "ft",
+              "stationary": false
+            },
+            "affects": {
+              "count": "",
+              "type": "",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "check": {
+            "ability": "str",
+            "dc": {
+              "calculation": "",
+              "formula": ""
+            },
+            "associated": [],
+            "visible": true,
+            "bonus": ""
+          },
+          "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+          },
+          "sort": 100000,
+          "img": "",
+          "behaviors": [],
+          "flags": {},
+          "visibility": {
+            "level": {
+              "min": null,
+              "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false,
+            "identifier": ""
+          },
+          "_id": "sUFM0XDYznvSxnFL",
+          "name": "Use Tools"
+        }
+      },
+      "commission": true,
+      "name": {
+        "de": "Meister-Schmiedewerkzeug",
+        "en": "Master Smith's Tools"
+      },
+      "description": {
+        "de": "Vom Meisterschmied aus seinen eigenen Hämmern, Zangen und Durchschlägen zusammengestellt, die Griffe vom jahrelangen Gebrauch glatt.",
+        "en": "Assembled by the master smith from his own hammers, tongs and punches, the grips worn smooth by years of use."
+      },
+      "feature": {
+        "de": "+1 auf Würfe mit Schmiedewerkzeug.",
+        "en": "+1 to checks with smith's tools."
+      }
+    }
+  ]
+}
