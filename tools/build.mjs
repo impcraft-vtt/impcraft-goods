@@ -53,7 +53,9 @@ const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&
 function buildDescription(item, lang) {
   let html = `<p>${esc(item.description[lang])}</p>`;
   if (item.effect) {
-    html += `<p><strong>${T.effect[lang]}: ${esc(item.effect.name[lang])}.</strong> ${esc(item.effect.text[lang])}</p>`;
+    for ( const e of [item.effect, ...(item.extraEffects ?? [])] ) {
+      html += `<p><strong>${T.effect[lang]}: ${esc(e.name[lang])}.</strong> ${esc(e.text[lang])}</p>`;
+    }
   } else if (item.note) {
     html += `<p><strong>${T.effect[lang]}: ${esc(item.note.name[lang])}.</strong> ${esc(item.note.text[lang])}</p>`;
   }
@@ -63,9 +65,9 @@ function buildDescription(item, lang) {
   return html;
 }
 
-function buildEffect(item, lang, itemId) {
-  const e = item.effect;
-  const id = stableId(MODULE_ID, item.key, "effect");
+function buildEffect(item, lang, itemId, e = item.effect, idx = 0) {
+  const id = idx ? stableId(MODULE_ID, item.key, "effect", String(idx)) : stableId(MODULE_ID, item.key, "effect");
+  const flagKey = idx ? `${item.key}:${idx}` : item.key;
   return {
     _id: id,
     _key: `!items.effects!${itemId}.${id}`,
@@ -90,7 +92,7 @@ function buildEffect(item, lang, itemId) {
     origin: null,
     folder: null,
     sort: 0,
-    flags: { [MODULE_ID]: { key: item.key } }
+    flags: { [MODULE_ID]: { key: flagKey } }
   };
 }
 
@@ -165,7 +167,9 @@ function buildItem(item, lang, folderId) {
   const isEquipment = item.itemType === "equipment";
   const isContainer = item.itemType === "container";
   const isRaw = !!item.docType;
-  const effects = item.effect ? [buildEffect(item, lang, id)] : (item.rawEffects ?? []).map(e => buildRawEffect(item, e, lang, id));
+  const effects = item.effect
+    ? [buildEffect(item, lang, id), ...(item.extraEffects ?? []).map((e, i) => buildEffect(item, lang, id, e, i + 1))]
+    : (item.rawEffects ?? []).map(e => buildRawEffect(item, e, lang, id));
   const system = {
     description: { value: buildDescription(item, lang), chat: "" },
     source: { custom: "Impcraft Goods", book: "", page: "", license: "", rules: "2024" },

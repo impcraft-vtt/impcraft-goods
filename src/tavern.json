@@ -8,62 +8,62 @@
     "juices": {
       "de": "Säfte",
       "en": "Juices",
-      "sort": 100
+      "sort": 900
     },
     "beers": {
       "de": "Biere",
       "en": "Beers",
-      "sort": 200
+      "sort": 1000
     },
     "mains": {
       "de": "Hauptspeisen",
       "en": "Main Dishes",
-      "sort": 300
+      "sort": 400
     },
     "stews": {
       "de": "Eintöpfe",
       "en": "Stews",
-      "sort": 400
+      "sort": 500
     },
     "breakfast": {
       "de": "Frühstück",
       "en": "Breakfast",
-      "sort": 50
+      "sort": 100
     },
     "starters": {
       "de": "Vorspeisen",
       "en": "Starters",
-      "sort": 250
+      "sort": 200
     },
     "soups": {
       "de": "Suppen",
       "en": "Soups",
-      "sort": 350
+      "sort": 300
     },
     "desserts": {
       "de": "Nachspeisen",
       "en": "Desserts",
-      "sort": 450
+      "sort": 700
     },
     "travel": {
       "de": "Wegzehrung",
       "en": "Travel Fare",
-      "sort": 500
+      "sort": 800
     },
     "supper": {
       "de": "Abendbrot",
       "en": "Supper",
-      "sort": 550
+      "sort": 600
     },
     "wines": {
       "de": "Weine",
       "en": "Wines",
-      "sort": 220
+      "sort": 1100
     },
     "spirits": {
       "de": "Spirituosen",
       "en": "Spirits",
-      "sort": 240
+      "sort": 1200
     }
   },
   "items": [
@@ -878,12 +878,12 @@
       ],
       "alcohol": null,
       "name": {
-        "de": "Orkischer Feuertopf",
-        "en": "Orcish Firepot"
+        "de": "Söldner-Feuertopf",
+        "en": "Mercenary's Firepot"
       },
       "description": {
-        "de": "Von orkischen Köchen mit so viel Feuerschote gekocht, dass die Brühe blubbert, auch wenn sie vom Feuer genommen ist. Ziegenfleisch, Zwiebeln, rote Bohnen, Schweiß auf der Stirn. Wer aufisst, ist zäh wie Leder, und so riecht man danach auch.",
-        "en": "Cooked by orcish cooks with so many fire peppers that the broth bubbles even off the heat. Goat, onions, red beans, sweat on your brow. Whoever finishes it is tough as leather, and smells like it too."
+        "de": "Von Lagerköchen der Söldnerkompanien mit so viel Feuerschote gekocht, dass die Brühe blubbert, auch wenn sie vom Feuer genommen ist. Ziegenfleisch, Zwiebeln, rote Bohnen, Schweiß auf der Stirn. Wer aufisst, ist zäh wie Leder, und so riecht man danach auch.",
+        "en": "Cooked by mercenary camp cooks with so many fire peppers that the broth bubbles even off the heat. Goat, onions, red beans, sweat on your brow. Whoever finishes it is tough as leather, and smells like it too."
       },
       "effect": {
         "name": {
@@ -1997,27 +1997,42 @@
       },
       "effect": {
         "name": {
-          "de": "Feuer im Bauch",
-          "en": "Fire in the Belly"
+          "de": "Glühende Wärme",
+          "en": "Glowing Warmth"
         },
         "text": {
-          "de": "1 Stunde lang 1 Kälteschaden weniger pro Treffer und −1 auf Geschicklichkeitsproben.",
-          "en": "For 1 hour, reduce cold damage by 1 per hit and −1 to Dexterity checks."
+          "de": "4 Stunden lang 1 Kälteschaden weniger pro Treffer.",
+          "en": "For 4 hours, reduce cold damage by 1 per hit."
         },
-        "hours": 1,
+        "hours": 4,
         "changes": [
           {
             "key": "system.traits.dm.amount.cold",
             "type": "add",
             "value": "-1"
-          },
-          {
-            "key": "system.abilities.dex.check.roll.bonus",
-            "type": "add",
-            "value": "-1"
           }
         ]
-      }
+      },
+      "extraEffects": [
+        {
+          "name": {
+            "de": "Unruhige Finger",
+            "en": "Restless Fingers"
+          },
+          "text": {
+            "de": "1 Stunde lang −1 auf Geschicklichkeitsproben.",
+            "en": "−1 to Dexterity checks for 1 hour."
+          },
+          "hours": 1,
+          "changes": [
+            {
+              "key": "system.abilities.dex.check.roll.bonus",
+              "type": "add",
+              "value": "-1"
+            }
+          ]
+        }
+      ]
     },
     {
       "key": "mondwein",
