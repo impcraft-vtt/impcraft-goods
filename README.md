@@ -7,6 +7,7 @@ Waren und Vorräte für **Foundry VTT V14** und **dnd5e 6.1+**: Speisen, Geträn
 | Kompendium | Inhalt |
 |---|---|
 | Taverne (Deutsch) / Tavern (English) | 8 Säfte, 8 Biere, 8 Hauptspeisen, 6 Eintöpfe |
+| Kräuterhändler (Deutsch) / Herbalist (English) | je 6 Tees, Salben, Tinkturen, Umschläge, Räucherwerk |
 
 Jedes Kompendium gibt es einmal pro Sprache. Nimm einfach das, das zu deiner Runde passt.
 
@@ -20,7 +21,7 @@ Jedes Kompendium gibt es einmal pro Sprache. Nimm einfach das, das zu deiner Run
 
 ## Rast-Module
 
-Die Items nutzen die eingebauten dnd5e-Eigenschaften **durstlöschend** (`hydrating`) und **nährend** (`nutritious`). Rest Recovery for 5e erkennt sie darüber ohne weitere Einstellungen.
+Speisen, Getränke und Tees nutzen die eingebauten dnd5e-Eigenschaften **durstlöschend** (`hydrating`) und **nährend** (`nutritious`). Rest Recovery for 5e erkennt sie darüber ohne weitere Einstellungen.
 
 ## Entwicklung
 

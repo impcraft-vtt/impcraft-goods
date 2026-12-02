@@ -20,8 +20,18 @@ const QUALITY = {
 const T = {
   quality: { de: "Qualität", en: "Quality" },
   effect: { de: "Effekt", en: "Effect" },
+  heal: { de: "Heilung", en: "Healing" }
+};
+
+/** Names of the use activity, chosen per item via `activity.verb`. */
+const VERBS = {
   drink: { de: "Trinken", en: "Drink" },
-  eat: { de: "Essen", en: "Eat" }
+  eat: { de: "Essen", en: "Eat" },
+  apply: { de: "Auftragen", en: "Apply" },
+  take: { de: "Einnehmen", en: "Take" },
+  bind: { de: "Anlegen", en: "Bind" },
+  light: { de: "Anzünden", en: "Light" },
+  use: { de: "Benutzen", en: "Use" }
 };
 
 /** Stable 16-char Foundry id derived from a seed, so UUIDs survive rebuilds. */
@@ -39,6 +49,8 @@ function buildDescription(item, lang) {
   let html = `<p>${esc(item.description[lang])}</p>`;
   if (item.effect) {
     html += `<p><strong>${T.effect[lang]}: ${esc(item.effect.name[lang])}.</strong> ${esc(item.effect.text[lang])}</p>`;
+  } else if (item.note) {
+    html += `<p><strong>${T.effect[lang]}: ${esc(item.note.name[lang])}.</strong> ${esc(item.note.text[lang])}</p>`;
   }
   html += `<p class="${MODULE_ID}-quality"><em>${T.quality[lang]}: ${QUALITY[item.quality][lang]}</em></p>`;
   return html;
@@ -73,65 +85,88 @@ function buildEffect(item, lang, itemId) {
   };
 }
 
+function buildActivity(item, lang, effects) {
+  const act = item.activity ?? {};
+  const isDrink = item.properties.includes("hydrating") && !item.properties.includes("nutritious");
+  const verb = act.verb ?? (isDrink ? "drink" : "eat");
+  const isHeal = !!act.heal;
+  const activityId = stableId(MODULE_ID, item.key, "activity");
+  const activity = {
+    _id: activityId,
+    type: isHeal ? "heal" : "utility",
+    name: VERBS[verb][lang],
+    img: "",
+    sort: 0,
+    activation: { type: "action", value: 1, condition: "", override: false },
+    consumption: {
+      targets: [{ type: "itemUses", value: "1", target: "", scaling: {} }],
+      scaling: { allowed: false, max: "" },
+      spellSlot: true
+    },
+    description: { chatFlavor: "" },
+    duration: item.effect
+      ? { concentration: false, value: String(item.effect.hours), units: "hour", special: "", override: false }
+      : { concentration: false, value: "", units: isHeal ? "inst" : "", special: "", override: false },
+    effects: effects.map(e => ({ _id: e._id })),
+    range: { units: isHeal ? "touch" : "self", special: "", override: false },
+    target: {
+      template: { count: "", contiguous: false, type: "", size: "", width: "", height: "", units: "" },
+      affects: isHeal
+        ? { count: "1", type: "creature", choice: false, special: "" }
+        : { count: "", type: "self", choice: false, special: "" },
+      prompt: isHeal,
+      override: false
+    },
+    roll: { formula: "", name: "", prompt: false, visible: false },
+    uses: { spent: 0, recovery: [], max: "" },
+    visibility: { level: { min: null, max: null }, identifier: "" }
+  };
+  if (isHeal) {
+    activity.healing = {
+      number: act.heal.number, denomination: act.heal.denomination, bonus: act.heal.bonus ?? "",
+      types: ["healing"], custom: { enabled: false, formula: "" },
+      scaling: { mode: "", number: null, formula: "" }
+    };
+  }
+  return { [activityId]: activity };
+}
+
 function buildItem(item, lang, folderId) {
   const id = stableId(MODULE_ID, item.key, lang);
-  const activityId = stableId(MODULE_ID, item.key, "activity");
-  const isDrink = item.properties.includes("hydrating") && !item.properties.includes("nutritious");
+  const isLoot = item.itemType === "loot";
   const effects = item.effect ? [buildEffect(item, lang, id)] : [];
+  const system = {
+    description: { value: buildDescription(item, lang), chat: "" },
+    source: { custom: "Impcraft Goods", book: "", page: "", license: "", rules: "2024" },
+    identifier: item.key,
+    quantity: 1,
+    weight: { value: item.weight, units: "lb" },
+    price: { value: item.price.value, denomination: item.price.denomination },
+    rarity: "",
+    identified: true,
+    unidentified: { description: "" },
+    container: null,
+    properties: item.properties ?? []
+  };
+  if (isLoot) {
+    system.type = { value: item.lootType ?? "gear", subtype: "" };
+  } else {
+    Object.assign(system, {
+      attunement: "",
+      equipped: false,
+      uses: { max: "1", spent: 0, recovery: [], autoDestroy: true },
+      type: { value: item.consumableType ?? "food", subtype: "" },
+      magicalBonus: null,
+      activities: buildActivity(item, lang, effects)
+    });
+  }
   return {
     _id: id,
     _key: `!items!${id}`,
     name: item.name[lang],
-    type: "consumable",
+    type: isLoot ? "loot" : "consumable",
     img: `modules/${MODULE_ID}/assets/icons/${item.pack}/${item.img}`,
-    system: {
-      description: { value: buildDescription(item, lang), chat: "" },
-      source: { custom: "Impcraft Goods", book: "", page: "", license: "", rules: "2024" },
-      identifier: item.key,
-      quantity: 1,
-      weight: { value: item.weight, units: "lb" },
-      price: { value: item.price.value, denomination: item.price.denomination },
-      attunement: "",
-      equipped: false,
-      rarity: "",
-      identified: true,
-      uses: { max: "1", spent: 0, recovery: [], autoDestroy: true },
-      type: { value: "food", subtype: "" },
-      unidentified: { description: "" },
-      container: null,
-      properties: item.properties,
-      magicalBonus: null,
-      activities: {
-        [activityId]: {
-          _id: activityId,
-          type: "utility",
-          name: isDrink ? T.drink[lang] : T.eat[lang],
-          img: "",
-          sort: 0,
-          activation: { type: "action", value: 1, condition: "", override: false },
-          consumption: {
-            targets: [{ type: "itemUses", value: "1", target: "", scaling: {} }],
-            scaling: { allowed: false, max: "" },
-            spellSlot: true
-          },
-          description: { chatFlavor: "" },
-          duration: item.effect
-            ? { concentration: false, value: String(item.effect.hours), units: "hour", special: "", override: false }
-            : { concentration: false, value: "", units: "", special: "", override: false },
-          effects: effects.map(e => ({ _id: e._id })),
-          range: { units: "self", special: "", override: false },
-          target: {
-            template: { count: "", contiguous: false, type: "", size: "", width: "", height: "", units: "" },
-            affects: { count: "", type: "self", choice: false, special: "" },
-            prompt: false,
-            override: false
-          },
-          roll: { formula: "", name: "", prompt: false, visible: false },
-          uses: { spent: 0, recovery: [], max: "" },
-          visibility: { level: { min: null, max: null }, identifier: "" }
-        }
-      }
-    },
+    system,
     effects,
     folder: folderId,
     sort: 0,
@@ -142,7 +177,7 @@ function buildItem(item, lang, folderId) {
         pack: item.pack,
         category: item.folder,
         quality: item.quality,
-        vessel: item.vessel,
+        vessel: item.vessel ?? null,
         alcohol: item.alcohol ?? null
       }
     }

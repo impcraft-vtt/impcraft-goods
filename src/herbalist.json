@@ -1,0 +1,1166 @@
+{
+  "pack": "herbalist",
+  "label": {
+    "de": "Kräuterhändler",
+    "en": "Herbalist"
+  },
+  "folders": {
+    "teas": {
+      "de": "Tees & Aufgüsse",
+      "en": "Teas & Infusions",
+      "sort": 100
+    },
+    "salves": {
+      "de": "Salben & Balsame",
+      "en": "Salves & Balms",
+      "sort": 200
+    },
+    "tinctures": {
+      "de": "Tinkturen & Tropfen",
+      "en": "Tinctures & Drops",
+      "sort": 300
+    },
+    "dressings": {
+      "de": "Umschläge & Verbände",
+      "en": "Poultices & Dressings",
+      "sort": 400
+    },
+    "incense": {
+      "de": "Räucherwerk & Duftbeutel",
+      "en": "Incense & Sachets",
+      "sort": 500
+    }
+  },
+  "items": [
+    {
+      "key": "baldrianschlummer",
+      "folder": "teas",
+      "img": "baldrianschlummer.webp",
+      "quality": "modest",
+      "price": {
+        "value": 5,
+        "denomination": "cp"
+      },
+      "weight": 0.5,
+      "properties": [
+        "hydrating"
+      ],
+      "consumableType": "food",
+      "name": {
+        "de": "Baldrianschlummer",
+        "en": "Valerian Slumber"
+      },
+      "description": {
+        "de": "Von Kräuterfrauen aus getrockneter Baldrianwurzel aufgebrüht, die riecht wie ein alter Socken und trotzdem wirkt. Bitter, erdig, und schon nach dem halben Becher wird der Kopf schwer.",
+        "en": "Brewed by herb-wives from dried valerian root that smells like an old sock and works all the same. Bitter, earthy, and halfway through the cup your head grows heavy."
+      },
+      "effect": {
+        "name": {
+          "de": "Tiefschlaf",
+          "en": "Deep Sleep"
+        },
+        "text": {
+          "de": "Wer innerhalb einer Stunde eine lange Rast beginnt, schläft sofort ein und erhält am Ende 1 zusätzlichen Trefferwürfel zurück.",
+          "en": "If you begin a long rest within 1 hour, you fall asleep at once and regain 1 additional Hit Die at its end."
+        },
+        "hours": 1,
+        "changes": []
+      }
+    },
+    {
+      "key": "pfefferminz-wachtee",
+      "folder": "teas",
+      "img": "pfefferminz-wachtee.webp",
+      "quality": "modest",
+      "price": {
+        "value": 6,
+        "denomination": "cp"
+      },
+      "weight": 0.5,
+      "properties": [
+        "hydrating"
+      ],
+      "consumableType": "food",
+      "name": {
+        "de": "Pfefferminz-Wachtee",
+        "en": "Peppermint Watch Tea"
+      },
+      "description": {
+        "de": "Von Wachleuten und Nachtkutschern geschätzt, die ihn literweise aus Blechbechern trinken. Scharf, kühl im Rachen und so frisch, dass die Augen von selbst aufgehen.",
+        "en": "Prized by watchmen and night coachmen, who drink it by the quart from tin mugs. Sharp, cool in the throat and so fresh your eyes open by themselves."
+      },
+      "effect": {
+        "name": {
+          "de": "Hellwach",
+          "en": "Wide Awake"
+        },
+        "text": {
+          "de": "4 Stunden lang +1 auf Initiative.",
+          "en": "+1 to Initiative for 4 hours."
+        },
+        "hours": 4,
+        "changes": [
+          {
+            "key": "system.attributes.init.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "fieberrindentee",
+      "folder": "teas",
+      "img": "fieberrindentee.webp",
+      "quality": "poor",
+      "price": {
+        "value": 4,
+        "denomination": "cp"
+      },
+      "weight": 0.5,
+      "properties": [
+        "hydrating"
+      ],
+      "consumableType": "food",
+      "name": {
+        "de": "Fieberrindentee",
+        "en": "Feverbark Tea"
+      },
+      "description": {
+        "de": "Von Dorfheilern aus Weidenrinde und Hagebutten gekocht und in einem Tonbecher gereicht, der schon viele Kranke gesehen hat. Schmeckt nach Holz und Medizin und nach nichts, was man freiwillig trinken würde.",
+        "en": "Boiled by village healers from willow bark and rosehips and handed over in a clay cup that has seen many sick folk. Tastes of wood and medicine and of nothing you would drink willingly."
+      },
+      "effect": {
+        "name": {
+          "de": "Abwehrkräfte",
+          "en": "Fortified"
+        },
+        "text": {
+          "de": "8 Stunden lang Vorteil bei Rettungswürfen gegen Krankheiten.",
+          "en": "Advantage on saving throws against disease for 8 hours."
+        },
+        "hours": 8,
+        "changes": []
+      }
+    },
+    {
+      "key": "kamillenruhe",
+      "folder": "teas",
+      "img": "kamillenruhe.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 1,
+        "denomination": "sp"
+      },
+      "weight": 0.5,
+      "properties": [
+        "hydrating"
+      ],
+      "consumableType": "food",
+      "name": {
+        "de": "Kamillenruhe",
+        "en": "Chamomile Calm"
+      },
+      "description": {
+        "de": "Von Tempeldienerinnen aus handverlesenen Kamillenblüten aufgegossen und in feinem Porzellan gereicht. Mild, blumig, mit einem Hauch Honig, und die Gedanken werden ruhig wie ein stiller Teich.",
+        "en": "Steeped by temple attendants from hand-picked chamomile blossoms and served in fine porcelain. Mild, floral, with a hint of honey, and your thoughts grow calm as a still pond."
+      },
+      "effect": {
+        "name": {
+          "de": "Gesammelt",
+          "en": "Composed"
+        },
+        "text": {
+          "de": "1 Stunde lang +1 auf Rettungswürfe zum Aufrechterhalten der Konzentration.",
+          "en": "+1 to saving throws to maintain Concentration for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.attributes.concentration.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "salbei-gurgeltee",
+      "folder": "teas",
+      "img": "salbei-gurgeltee.webp",
+      "quality": "modest",
+      "price": {
+        "value": 8,
+        "denomination": "cp"
+      },
+      "weight": 0.5,
+      "properties": [
+        "hydrating"
+      ],
+      "consumableType": "food",
+      "name": {
+        "de": "Salbei-Gurgeltee",
+        "en": "Sage Gargle Tea"
+      },
+      "description": {
+        "de": "Von Barden auf Wanderschaft empfohlen und von jeder Kräuterhändlerin vorrätig gehalten, aus Salbei, Honig und einem Spritzer Zitrone. Kratzig im Hals, aber danach klingt die Stimme wie frisch geölt.",
+        "en": "Recommended by wandering bards and kept in stock by every herbalist, made of sage, honey and a splash of lemon. Scratchy in the throat, but afterwards your voice sounds freshly oiled."
+      },
+      "effect": {
+        "name": {
+          "de": "Klare Stimme",
+          "en": "Clear Voice"
+        },
+        "text": {
+          "de": "1 Stunde lang +1 auf Charismawürfe (Auftreten).",
+          "en": "+1 to Charisma (Performance) checks for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.skills.prf.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "klarblick-aufguss",
+      "folder": "teas",
+      "img": "klarblick-aufguss.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 2,
+        "denomination": "sp"
+      },
+      "weight": 0.5,
+      "properties": [
+        "hydrating"
+      ],
+      "consumableType": "food",
+      "name": {
+        "de": "Gnomischer Klarblick-Aufguss",
+        "en": "Gnomish Clearsight Infusion"
+      },
+      "description": {
+        "de": "Von gnomischen Gelehrten aus Augentrost und Ehrenpreis gebrüht und in einem Becher mit eingebauter Lupe serviert, die niemand braucht und alle lieben. Leicht und grasig, mit einer Frische, die bis hinter die Stirn zieht.",
+        "en": "Brewed by gnomish scholars from eyebright and speedwell and served in a cup with a built-in magnifying lens that nobody needs and everybody loves. Light and grassy, with a freshness that reaches right behind your brow."
+      },
+      "effect": {
+        "name": {
+          "de": "Scharfsinn",
+          "en": "Keen Mind"
+        },
+        "text": {
+          "de": "1 Stunde lang +1 auf Intelligenzwürfe (Nachforschungen).",
+          "en": "+1 to Intelligence (Investigation) checks for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.skills.inv.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "ringelblumen-wundsalbe",
+      "folder": "salves",
+      "img": "ringelblumen-wundsalbe.webp",
+      "quality": "modest",
+      "price": {
+        "value": 2,
+        "denomination": "gp"
+      },
+      "weight": 0.25,
+      "properties": [],
+      "consumableType": "potion",
+      "name": {
+        "de": "Ringelblumen-Wundsalbe",
+        "en": "Marigold Wound Salve"
+      },
+      "description": {
+        "de": "Von Feldschern aus Ringelblumen und Schafsfett gerührt und in kleine Blechdosen gefüllt. Riecht nach Wiese und Stall und schließt kleine Wunden erstaunlich schnell.",
+        "en": "Stirred by field surgeons from marigold and sheep's tallow and packed into small tins. Smells of meadow and stable and closes small wounds surprisingly fast."
+      },
+      "activity": {
+        "verb": "apply",
+        "heal": {
+          "number": 1,
+          "denomination": 4
+        }
+      },
+      "note": {
+        "name": {
+          "de": "Heilung",
+          "en": "Healing"
+        },
+        "text": {
+          "de": "Heilt 1W4 Trefferpunkte.",
+          "en": "Restores 1d4 Hit Points."
+        }
+      }
+    },
+    {
+      "key": "aloe-brandbalsam",
+      "folder": "salves",
+      "img": "aloe-brandbalsam.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 3,
+        "denomination": "gp"
+      },
+      "weight": 0.25,
+      "properties": [],
+      "consumableType": "potion",
+      "name": {
+        "de": "Aloe-Brandbalsam",
+        "en": "Aloe Burn Balm"
+      },
+      "description": {
+        "de": "Von Kräuterhändlern aus dem Mark dicker Aloeblätter und Johanniskrautöl gemischt, kühl wie Brunnenwasser auf der Haut. Schmiedelehrlinge kaufen ihn dutzendweise.",
+        "en": "Mixed by herbalists from the pulp of thick aloe leaves and St John's wort oil, cool as well water on the skin. Blacksmith apprentices buy it by the dozen."
+      },
+      "activity": {
+        "verb": "apply"
+      },
+      "effect": {
+        "name": {
+          "de": "Kühlende Schicht",
+          "en": "Cooling Layer"
+        },
+        "text": {
+          "de": "1 Stunde lang erleidest du 1 Feuerschaden weniger pro Treffer.",
+          "en": "For 1 hour, you take 1 less Fire damage from each hit."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.traits.dm.amount.fire",
+            "type": "add",
+            "value": "-1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "arnika-prellbalsam",
+      "folder": "salves",
+      "img": "arnika-prellbalsam.webp",
+      "quality": "modest",
+      "price": {
+        "value": 2,
+        "denomination": "gp"
+      },
+      "weight": 0.25,
+      "properties": [],
+      "consumableType": "potion",
+      "name": {
+        "de": "Arnika-Prellbalsam",
+        "en": "Arnica Bruise Balm"
+      },
+      "description": {
+        "de": "Von Bergbauern aus Arnikablüten angesetzt, die sie auf den Almwiesen pflücken. Gelb, zäh und streng riechend, ein Liebling aller Faustkämpfer und Stallknechte.",
+        "en": "Steeped by mountain farmers from arnica blossoms picked on the high pastures. Yellow, sticky and pungent, a favourite of every prizefighter and stable hand."
+      },
+      "activity": {
+        "verb": "apply"
+      },
+      "effect": {
+        "name": {
+          "de": "Abgehärtet",
+          "en": "Toughened"
+        },
+        "text": {
+          "de": "1 Stunde lang erleidest du 1 Wuchtschaden weniger pro Treffer.",
+          "en": "For 1 hour, you take 1 less Bludgeoning damage from each hit."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.traits.dm.amount.bludgeoning",
+            "type": "add",
+            "value": "-1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "baerenfett-waermesalbe",
+      "folder": "salves",
+      "img": "baerenfett-waermesalbe.webp",
+      "quality": "poor",
+      "price": {
+        "value": 1,
+        "denomination": "gp"
+      },
+      "weight": 0.5,
+      "properties": [],
+      "consumableType": "potion",
+      "name": {
+        "de": "Bärenfett-Wärmesalbe",
+        "en": "Bear-Grease Warming Rub"
+      },
+      "description": {
+        "de": "Von Fallenstellern aus Bärenfett und Fichtennadeln ausgelassen und in einem Tontopf mit Fellfetzen verkauft. Stinkt erbärmlich, aber wer sich damit einreibt, friert nicht.",
+        "en": "Rendered by trappers from bear fat and spruce needles and sold in a clay pot wrapped in a scrap of fur. It stinks to high heaven, but whoever rubs it on does not freeze."
+      },
+      "activity": {
+        "verb": "apply"
+      },
+      "effect": {
+        "name": {
+          "de": "Eingefettet",
+          "en": "Greased Up"
+        },
+        "text": {
+          "de": "8 Stunden lang Vorteil bei Rettungswürfen gegen extreme Kälte.",
+          "en": "Advantage on saving throws against extreme cold for 8 hours."
+        },
+        "hours": 8,
+        "changes": []
+      }
+    },
+    {
+      "key": "hornhautbalsam",
+      "folder": "salves",
+      "img": "hornhautbalsam.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 2,
+        "denomination": "gp"
+      },
+      "weight": 0.25,
+      "properties": [],
+      "consumableType": "potion",
+      "name": {
+        "de": "Zwergischer Hornhautbalsam",
+        "en": "Dwarven Callus Balm"
+      },
+      "description": {
+        "de": "Von zwergischen Wanderhändlern aus Wollfett, Kampfer und zerstoßenem Gestein angerührt, in einer Blechdose mit Runen. Für Füße, die durch Stollen und über Pässe müssen.",
+        "en": "Mixed by dwarven peddlers from wool grease, camphor and crushed stone, in a rune-marked tin. For feet that have to carry you through tunnels and over mountain passes."
+      },
+      "activity": {
+        "verb": "apply"
+      },
+      "effect": {
+        "name": {
+          "de": "Eisenfüße",
+          "en": "Iron Feet"
+        },
+        "text": {
+          "de": "24 Stunden lang Vorteil bei Konstitutionsrettungswürfen gegen Erschöpfung durch Gewaltmärsche.",
+          "en": "Advantage on Constitution saving throws against exhaustion from forced marches for 24 hours."
+        },
+        "hours": 24,
+        "changes": []
+      }
+    },
+    {
+      "key": "mondscheinbalsam",
+      "folder": "salves",
+      "img": "mondscheinbalsam.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 15,
+        "denomination": "gp"
+      },
+      "weight": 0.25,
+      "properties": [],
+      "consumableType": "potion",
+      "name": {
+        "de": "Elfischer Mondscheinbalsam",
+        "en": "Elven Moonlight Balm"
+      },
+      "description": {
+        "de": "Von elfischen Heilerinnen aus Silberwindenblüten, Mandelöl und Bienenwachs gesiedet, schimmernd wie Perlmutt in einer silbernen Dose. Duftet nach Jasmin und kühler Nacht und lässt Wunden schließen, ohne Narben zu hinterlassen.",
+        "en": "Simmered by elven healers from silverbind blossoms, almond oil and beeswax, shimmering like mother-of-pearl in a silver jar. Scented of jasmine and cool night air, it closes wounds without leaving a scar."
+      },
+      "activity": {
+        "verb": "apply",
+        "heal": {
+          "number": 1,
+          "denomination": 8
+        }
+      },
+      "note": {
+        "name": {
+          "de": "Heilung",
+          "en": "Healing"
+        },
+        "text": {
+          "de": "Heilt 1W8 Trefferpunkte.",
+          "en": "Restores 1d8 Hit Points."
+        }
+      }
+    },
+    {
+      "key": "bitterwurz-tinktur",
+      "folder": "tinctures",
+      "img": "bitterwurz-tinktur.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 10,
+        "denomination": "gp"
+      },
+      "weight": 0.1,
+      "properties": [],
+      "consumableType": "potion",
+      "name": {
+        "de": "Bitterwurz-Tinktur",
+        "en": "Bitterroot Tincture"
+      },
+      "description": {
+        "de": "Von Kräuterhändlern aus Enzian- und Bitterwurz in Branntwein angesetzt, so bitter, dass sich die Zunge einrollt. Billiger als ein echtes Gegengift, aber auch nicht so zuverlässig.",
+        "en": "Steeped by herbalists from gentian and bitterroot in brandy, so bitter your tongue curls up. Cheaper than a true antitoxin, but not as reliable either."
+      },
+      "activity": {
+        "verb": "take"
+      },
+      "effect": {
+        "name": {
+          "de": "Bitterschutz",
+          "en": "Bitter Ward"
+        },
+        "text": {
+          "de": "1 Stunde lang +2 auf Rettungswürfe gegen Gift.",
+          "en": "+2 to saving throws against poison for 1 hour."
+        },
+        "hours": 1,
+        "changes": []
+      }
+    },
+    {
+      "key": "weckessenz",
+      "folder": "tinctures",
+      "img": "weckessenz.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 1,
+        "denomination": "gp"
+      },
+      "weight": 0.1,
+      "properties": [],
+      "consumableType": "potion",
+      "name": {
+        "de": "Weckessenz",
+        "en": "Waking Essence"
+      },
+      "description": {
+        "de": "Von Apothekern aus Hirschhornsalz und Lavendel in ein winziges Fläschchen gefüllt. Ein Atemzug davon fährt einem wie ein Faustschlag durch die Nase.",
+        "en": "Bottled by apothecaries from hartshorn salt and lavender in a tiny vial. One breath of it hits your nose like a punch."
+      },
+      "activity": {
+        "verb": "use"
+      },
+      "note": {
+        "name": {
+          "de": "Aufwachen",
+          "en": "Wake Up"
+        },
+        "text": {
+          "de": "Eine stabile, bewusstlose Kreatur kommt nach 1 Minute statt nach 1W4 Stunden mit 1 TP zu sich.",
+          "en": "A stable, unconscious creature regains consciousness with 1 Hit Point after 1 minute instead of 1d4 hours."
+        }
+      }
+    },
+    {
+      "key": "johannisglut-tropfen",
+      "folder": "tinctures",
+      "img": "johannisglut-tropfen.webp",
+      "quality": "modest",
+      "price": {
+        "value": 5,
+        "denomination": "gp"
+      },
+      "weight": 0.1,
+      "properties": [],
+      "consumableType": "potion",
+      "name": {
+        "de": "Johannisglut-Tropfen",
+        "en": "St John's Glow Drops"
+      },
+      "description": {
+        "de": "Von Kräuterweibern aus Johanniskraut gezogen, bis das Öl blutrot leuchtet. Warm im Magen, und die Schatten wirken eine Weile weniger bedrohlich.",
+        "en": "Drawn by herb-wives from St John's wort until the oil glows blood-red. Warm in the stomach, and for a while the shadows seem less threatening."
+      },
+      "activity": {
+        "verb": "take"
+      },
+      "effect": {
+        "name": {
+          "de": "Lichtblick",
+          "en": "Ray of Hope"
+        },
+        "text": {
+          "de": "1 Stunde lang Vorteil bei Rettungswürfen gegen den Zustand Verängstigt.",
+          "en": "Advantage on saving throws against being frightened for 1 hour."
+        },
+        "hours": 1,
+        "changes": []
+      }
+    },
+    {
+      "key": "mohnschlummer-tropfen",
+      "folder": "tinctures",
+      "img": "mohnschlummer-tropfen.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 8,
+        "denomination": "gp"
+      },
+      "weight": 0.1,
+      "properties": [],
+      "consumableType": "potion",
+      "name": {
+        "de": "Mohnschlummer-Tropfen",
+        "en": "Poppy Slumber Drops"
+      },
+      "description": {
+        "de": "Von Feldschern aus Mohnkapseln und Weinessig gewonnen, ein paar Tropfen auf die Zunge gegen Schmerzen. Der Schmerz verschwindet, die Welt wird ein wenig weich an den Rändern.",
+        "en": "Extracted by field surgeons from poppy heads and wine vinegar, a few drops on the tongue against pain. The pain fades, and the world grows a little soft around the edges."
+      },
+      "activity": {
+        "verb": "take"
+      },
+      "effect": {
+        "name": {
+          "de": "Betäubter Schmerz",
+          "en": "Numbed Pain"
+        },
+        "text": {
+          "de": "1 Stunde lang +2 auf Rettungswürfe zum Aufrechterhalten der Konzentration, aber −1 auf Weisheitswürfe (Wahrnehmung).",
+          "en": "+2 to saving throws to maintain Concentration for 1 hour, but −1 to Wisdom (Perception) checks."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.attributes.concentration.roll.bonus",
+            "type": "add",
+            "value": "+2"
+          },
+          {
+            "key": "system.skills.prc.roll.bonus",
+            "type": "add",
+            "value": "-1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "flinkfinger-tinktur",
+      "folder": "tinctures",
+      "img": "flinkfinger-tinktur.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 6,
+        "denomination": "gp"
+      },
+      "weight": 0.1,
+      "properties": [],
+      "consumableType": "potion",
+      "name": {
+        "de": "Flinkfinger-Tinktur",
+        "en": "Nimblefinger Tincture"
+      },
+      "description": {
+        "de": "Von Halblingsapothekern aus Thymian, Rosmarin und einem Geheimnis destilliert, das sie mit niemandem teilen. Prickelt in den Fingerspitzen, als würden sie gleich von selbst losarbeiten.",
+        "en": "Distilled by halfling apothecaries from thyme, rosemary and a secret they share with no one. It tingles in your fingertips as if they were about to start working on their own."
+      },
+      "activity": {
+        "verb": "take"
+      },
+      "effect": {
+        "name": {
+          "de": "Flinke Finger",
+          "en": "Nimble Fingers"
+        },
+        "text": {
+          "de": "1 Stunde lang +1 auf Geschicklichkeitswürfe (Fingerfertigkeit).",
+          "en": "+1 to Dexterity (Sleight of Hand) checks for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.skills.slt.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "drachenwurz-tinktur",
+      "folder": "tinctures",
+      "img": "drachenwurz-tinktur.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 25,
+        "denomination": "gp"
+      },
+      "weight": 0.1,
+      "properties": [],
+      "consumableType": "potion",
+      "name": {
+        "de": "Drachenwurz-Tinktur",
+        "en": "Dragonroot Tincture"
+      },
+      "description": {
+        "de": "Von Bergkräutersammlern aus einer feuerroten Wurzel gewonnen, die nur an heißen Quellen wächst, und in einer Flasche mit Drachenkopfverschluss verkauft. Brennt wie Glut im Rachen und lässt die Muskeln zittern vor Kraft.",
+        "en": "Extracted by mountain herb gatherers from a fire-red root that grows only by hot springs, and sold in a bottle with a dragon-head stopper. It burns like embers in the throat and makes your muscles tremble with strength."
+      },
+      "activity": {
+        "verb": "take"
+      },
+      "effect": {
+        "name": {
+          "de": "Drachenkraft",
+          "en": "Dragon Strength"
+        },
+        "text": {
+          "de": "1 Stunde lang +1 auf Stärkewürfe (inkl. Athletik).",
+          "en": "+1 to Strength checks (including Athletics) for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.abilities.str.check.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "moosverband",
+      "folder": "dressings",
+      "img": "moosverband.webp",
+      "quality": "poor",
+      "price": {
+        "value": 2,
+        "denomination": "sp"
+      },
+      "weight": 0.5,
+      "properties": [],
+      "consumableType": "trinket",
+      "name": {
+        "de": "Moosverband",
+        "en": "Moss Dressing"
+      },
+      "description": {
+        "de": "Von Waldleuten aus frischem Torfmoos gefaltet und mit Leinen umwickelt. Saugt Blut wie ein Schwamm, sieht aber auch so aus.",
+        "en": "Folded by woodsfolk from fresh peat moss and wrapped in linen. Soaks up blood like a sponge, and looks like one too."
+      },
+      "activity": {
+        "verb": "bind"
+      },
+      "note": {
+        "name": {
+          "de": "Stabilisieren",
+          "en": "Stabilize"
+        },
+        "text": {
+          "de": "Stabilisiert eine Kreatur mit 0 TP ohne Probe.",
+          "en": "Stabilizes a creature at 0 Hit Points without a check."
+        }
+      }
+    },
+    {
+      "key": "wegerich-umschlag",
+      "folder": "dressings",
+      "img": "wegerich-umschlag.webp",
+      "quality": "modest",
+      "price": {
+        "value": 5,
+        "denomination": "sp"
+      },
+      "weight": 0.5,
+      "properties": [],
+      "consumableType": "trinket",
+      "name": {
+        "de": "Wegerich-Umschlag",
+        "en": "Plantain Poultice"
+      },
+      "description": {
+        "de": "Von Dorfheilerinnen aus zerstoßenem Spitzwegerich und Kamille in Leinen gepackt, feucht und kühl auf der Haut. Ein Hausmittel, das wirkt, weil Großmutter es schon so gemacht hat.",
+        "en": "Packed into linen by village healers from crushed plantain and chamomile, damp and cool on the skin. A home remedy that works because Grandmother always did it that way."
+      },
+      "activity": {
+        "verb": "bind"
+      },
+      "effect": {
+        "name": {
+          "de": "Schnelle Erholung",
+          "en": "Quick Recovery"
+        },
+        "text": {
+          "de": "Bei der nächsten kurzen Rast (innerhalb von 8 Stunden) heilt jeder ausgegebene Trefferwürfel 2 TP zusätzlich.",
+          "en": "During your next Short Rest (within 8 hours), each Hit Die you spend restores 2 additional Hit Points."
+        },
+        "hours": 8,
+        "changes": []
+      }
+    },
+    {
+      "key": "fieberwickel",
+      "folder": "dressings",
+      "img": "fieberwickel.webp",
+      "quality": "modest",
+      "price": {
+        "value": 5,
+        "denomination": "sp"
+      },
+      "weight": 0.5,
+      "properties": [],
+      "consumableType": "trinket",
+      "name": {
+        "de": "Weidenrinden-Fieberwickel",
+        "en": "Willow-Bark Fever Wrap"
+      },
+      "description": {
+        "de": "Von Badern aus Essigwasser und Weidenrinde getränkt und um Stirn und Waden geschlagen. Kalt, unangenehm und erstaunlich wirksam bei Hitze.",
+        "en": "Soaked by bathhouse keepers in vinegar water and willow bark and wrapped around brow and calves. Cold, unpleasant and surprisingly effective in the heat."
+      },
+      "activity": {
+        "verb": "bind"
+      },
+      "effect": {
+        "name": {
+          "de": "Gekühlt",
+          "en": "Cooled"
+        },
+        "text": {
+          "de": "8 Stunden lang Vorteil bei Rettungswürfen gegen extreme Hitze.",
+          "en": "Advantage on saving throws against extreme heat for 8 hours."
+        },
+        "hours": 8,
+        "changes": []
+      }
+    },
+    {
+      "key": "senfpflaster",
+      "folder": "dressings",
+      "img": "senfpflaster.webp",
+      "quality": "modest",
+      "price": {
+        "value": 3,
+        "denomination": "sp"
+      },
+      "weight": 0.25,
+      "properties": [],
+      "consumableType": "trinket",
+      "name": {
+        "de": "Senfpflaster",
+        "en": "Mustard Plaster"
+      },
+      "description": {
+        "de": "Vom Bader aus Senfmehl und warmem Wasser angerührt und auf Leinen gestrichen. Brennt höllisch auf dem Rücken und lockert danach jedes verspannte Glied.",
+        "en": "Mixed by the bathhouse keeper from mustard flour and warm water and spread on linen. Burns like the hells on your back and afterwards loosens every stiff limb."
+      },
+      "activity": {
+        "verb": "bind"
+      },
+      "effect": {
+        "name": {
+          "de": "Gelöste Glieder",
+          "en": "Loosened Limbs"
+        },
+        "text": {
+          "de": "1 Stunde lang +1 auf Geschicklichkeitswürfe (Akrobatik).",
+          "en": "+1 to Dexterity (Acrobatics) checks for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.skills.acr.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "beinwell-schiene",
+      "folder": "dressings",
+      "img": "beinwell-schiene.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 2,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "properties": [],
+      "consumableType": "trinket",
+      "name": {
+        "de": "Beinwell-Schiene",
+        "en": "Comfrey Splint"
+      },
+      "description": {
+        "de": "Von Feldschern aus zwei Holzleisten, Leinenbinden und zerquetschten Beinwellblättern geschnürt, die man früher „Knochenkraut“ nannte. Für Brüche, die schnell wieder halten müssen.",
+        "en": "Bound by field surgeons from two wooden slats, linen strips and crushed comfrey leaves, once known as “knitbone”. For fractures that need to hold again quickly."
+      },
+      "activity": {
+        "verb": "bind"
+      },
+      "note": {
+        "name": {
+          "de": "Knochenkraut",
+          "en": "Knitbone"
+        },
+        "text": {
+          "de": "Eine gebrochene Gliedmaße oder eine vergleichbare Verletzung heilt doppelt so schnell (nach SL).",
+          "en": "A broken limb or similar injury heals twice as fast (at the GM's discretion)."
+        }
+      }
+    },
+    {
+      "key": "blattverband",
+      "folder": "dressings",
+      "img": "blattverband.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 10,
+        "denomination": "gp"
+      },
+      "weight": 0.25,
+      "properties": [],
+      "consumableType": "trinket",
+      "name": {
+        "de": "Elfischer Blattverband",
+        "en": "Elven Leaf Wrap"
+      },
+      "description": {
+        "de": "Von elfischen Heilern aus großen, silbrig schimmernden Blättern gewickelt und mit Silberfaden verschnürt. Kühlt, duftet nach Wald und schließt Wunden unter dem Blatt.",
+        "en": "Wrapped by elven healers from large, silvery shimmering leaves and tied with silver thread. Cooling, smelling of the forest, it closes wounds beneath the leaf."
+      },
+      "activity": {
+        "verb": "bind",
+        "heal": {
+          "number": 1,
+          "denomination": 6
+        }
+      },
+      "note": {
+        "name": {
+          "de": "Heilung",
+          "en": "Healing"
+        },
+        "text": {
+          "de": "Heilt 1W6 Trefferpunkte.",
+          "en": "Restores 1d6 Hit Points."
+        }
+      }
+    },
+    {
+      "key": "mueckenbann-buendel",
+      "folder": "incense",
+      "img": "mueckenbann-buendel.webp",
+      "quality": "poor",
+      "price": {
+        "value": 5,
+        "denomination": "cp"
+      },
+      "weight": 0.25,
+      "properties": [],
+      "consumableType": "trinket",
+      "name": {
+        "de": "Mückenbann-Bündel",
+        "en": "Midgebane Bundle"
+      },
+      "description": {
+        "de": "Von Sumpfbauern aus Rainfarn und Mückenkraut gebunden und am Lagerfeuer angezündet. Stinkt nach verbranntem Heu, aber kein Insekt kommt näher als zehn Schritte.",
+        "en": "Tied by marsh farmers from tansy and midgewort and lit at the campfire. Stinks of burnt hay, but no insect comes closer than ten paces."
+      },
+      "activity": {
+        "verb": "light"
+      },
+      "effect": {
+        "name": {
+          "de": "Insektenfrei",
+          "en": "Bug-Free"
+        },
+        "text": {
+          "de": "8 Stunden lang wird das Lager nicht von Mücken und Ungeziefer geplagt; Vorteil bei Rettungswürfen gegen von Insekten übertragene Krankheiten.",
+          "en": "For 8 hours, the camp is not plagued by midges and vermin; advantage on saving throws against insect-borne diseases."
+        },
+        "hours": 8,
+        "changes": []
+      }
+    },
+    {
+      "key": "weisssalbei-buendel",
+      "folder": "incense",
+      "img": "weisssalbei-buendel.webp",
+      "quality": "modest",
+      "price": {
+        "value": 1,
+        "denomination": "sp"
+      },
+      "weight": 0.25,
+      "properties": [],
+      "consumableType": "trinket",
+      "name": {
+        "de": "Weißsalbei-Bündel",
+        "en": "White Sage Bundle"
+      },
+      "description": {
+        "de": "Von Tempeldienern aus Weißsalbei gebunden und mit rotem Faden umwickelt, für Rituale und gereinigte Räume. Der Rauch riecht nach Harz und Stille.",
+        "en": "Bound by temple servants from white sage and wrapped in red thread, for rituals and cleansed rooms. The smoke smells of resin and silence."
+      },
+      "activity": {
+        "verb": "light"
+      },
+      "effect": {
+        "name": {
+          "de": "Andacht",
+          "en": "Devotion"
+        },
+        "text": {
+          "de": "1 Stunde lang +1 auf Intelligenzwürfe (Religion).",
+          "en": "+1 to Intelligence (Religion) checks for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.skills.rel.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "lavendel-schlafkissen",
+      "folder": "incense",
+      "img": "lavendel-schlafkissen.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 2,
+        "denomination": "sp"
+      },
+      "weight": 0.25,
+      "properties": [],
+      "consumableType": "trinket",
+      "name": {
+        "de": "Lavendel-Schlafkissen",
+        "en": "Lavender Sleep Sachet"
+      },
+      "description": {
+        "de": "Von Halblingsnäherinnen mit getrocknetem Lavendel gefüllt und mit einem Seidenband verschnürt. Unter das Kopfkissen gelegt, vertreibt es böse Träume.",
+        "en": "Filled with dried lavender by halfling seamstresses and tied with a silk ribbon. Placed under your pillow, it chases away bad dreams."
+      },
+      "activity": {
+        "verb": "use"
+      },
+      "effect": {
+        "name": {
+          "de": "Sanfter Schlaf",
+          "en": "Gentle Sleep"
+        },
+        "text": {
+          "de": "Während der nächsten langen Rast (innerhalb von 8 Stunden) Vorteil bei Rettungswürfen gegen Effekte, die Schlaf oder Träume stören.",
+          "en": "During your next Long Rest (within 8 hours), advantage on saving throws against effects that disturb sleep or dreams."
+        },
+        "hours": 8,
+        "changes": []
+      }
+    },
+    {
+      "key": "wacholder-raeucherkegel",
+      "folder": "incense",
+      "img": "wacholder-raeucherkegel.webp",
+      "quality": "modest",
+      "price": {
+        "value": 5,
+        "denomination": "cp"
+      },
+      "weight": 0.25,
+      "properties": [],
+      "consumableType": "trinket",
+      "name": {
+        "de": "Wacholder-Räucherkegel",
+        "en": "Juniper Smoke Cones"
+      },
+      "description": {
+        "de": "Von Waldläufern aus Wacholdernadeln und Harz gepresst und abends im Lager entzündet. Der würzige Rauch überdeckt den Geruch von Menschen und Feuer.",
+        "en": "Pressed by rangers from juniper needles and resin and lit in camp at nightfall. The spicy smoke masks the smell of people and fire."
+      },
+      "activity": {
+        "verb": "light"
+      },
+      "effect": {
+        "name": {
+          "de": "Geruchlos",
+          "en": "Scentless"
+        },
+        "text": {
+          "de": "8 Stunden lang Vorteil bei Heimlichkeitswürfen gegen Kreaturen, die über den Geruch aufspüren.",
+          "en": "Advantage on Stealth checks against creatures that track by scent for 8 hours."
+        },
+        "hours": 8,
+        "changes": []
+      }
+    },
+    {
+      "key": "knoblauchzopf",
+      "folder": "incense",
+      "img": "knoblauchzopf.webp",
+      "quality": "poor",
+      "price": {
+        "value": 3,
+        "denomination": "cp"
+      },
+      "weight": 1,
+      "properties": [],
+      "name": {
+        "de": "Knoblauchzopf",
+        "en": "Garlic Braid"
+      },
+      "description": {
+        "de": "Von Bauern aus den Knollen des letzten Sommers geflochten und über jede zweite Tür im Dorf gehängt. Ob er gegen Vampire hilft, weiß niemand. Gegen Besucher hilft er sicher.",
+        "en": "Braided by farmers from last summer's bulbs and hung over every other door in the village. Whether it helps against vampires, nobody knows. It certainly helps against visitors."
+      },
+      "itemType": "loot"
+    },
+    {
+      "key": "wolfsbann-duftbeutel",
+      "folder": "incense",
+      "img": "wolfsbann-duftbeutel.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 5,
+        "denomination": "gp"
+      },
+      "weight": 0.25,
+      "properties": [],
+      "consumableType": "trinket",
+      "name": {
+        "de": "Wolfsbann-Duftbeutel",
+        "en": "Wolfsbane Sachet"
+      },
+      "description": {
+        "de": "Von Hexen am Waldrand aus blauem Eisenhut genäht, in dunklen Samt mit silbernem Mond. Duftet süßlich und kalt, und Hunde knurren, wenn man vorbeigeht.",
+        "en": "Sewn by hedge witches at the forest's edge from blue monkshood into dark velvet with a silver moon. It smells sweet and cold, and dogs growl as you pass."
+      },
+      "activity": {
+        "verb": "use"
+      },
+      "effect": {
+        "name": {
+          "de": "Mondschutz",
+          "en": "Moonward"
+        },
+        "text": {
+          "de": "24 Stunden lang Vorteil bei Rettungswürfen gegen den Fluch der Lykanthropie.",
+          "en": "Advantage on saving throws against the curse of lycanthropy for 24 hours."
+        },
+        "hours": 24,
+        "changes": []
+      }
+    }
+  ]
+}
