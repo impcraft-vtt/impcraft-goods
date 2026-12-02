@@ -13,7 +13,7 @@ Jedes Kompendium gibt es einmal pro Sprache. Nimm einfach das, das zu deiner Run
 ## Aufbau der Items
 
 - **Typ:** Verbrauchsgut, Unterart Nahrung, mit 1 Anwendung (wird beim Verbrauchen entfernt)
-- **Aktivität:** „Trinken“ bzw. „Essen“; Items mit Effekt wenden ihn beim Benutzen auf den eigenen Charakter an
+- **Aktivität:** „Trinken“ bzw. „Essen“. Items mit Effekt legen ihn beim Benutzen direkt auf den Charakter, der isst oder trinkt. Abschaltbar in den Moduleinstellungen, dann geht es wie in dnd5e üblich über „Anwenden“ im Chat
 - **Seltenheit:** bleibt leer, denn Tavernenwaren sind nicht magisch
 - **Qualitätsstufe:** ärmlich, bescheiden, komfortabel, wohlhabend oder aristokratisch; steht in der Beschreibung und als Flag `flags.impcraft-goods.quality`
 - **Weitere Flags:** `key`, `category`, `vessel`, `alcohol` (Stärke: `light` / `medium` / `strong`, für eine spätere Rausch-Anbindung vorbereitet)

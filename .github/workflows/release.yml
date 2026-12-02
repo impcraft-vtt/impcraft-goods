@@ -32,7 +32,7 @@ jobs:
 
       - name: Build zip
         if: steps.exists.outputs.skip != 'true'
-        run: zip -r impcraft-goods.zip module.json README.md lang assets packs
+        run: zip -r impcraft-goods.zip module.json README.md lang assets packs scripts
 
       - name: Create release
         if: steps.exists.outputs.skip != 'true'

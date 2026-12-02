@@ -1,5 +1,14 @@
 {
   "IMPCRAFT-GOODS": {
-    "Title": "Impcraft · Goods"
+    "Title": "Impcraft · Goods",
+    "Settings": {
+      "AutoApply": {
+        "Name": "Apply effects directly",
+        "Hint": "Whoever eats or drinks an Impcraft goods item receives its effect immediately. When off, apply the effect from the chat card as usual in dnd5e."
+      }
+    },
+    "Warnings": {
+      "ApplyFailed": "Impcraft · Goods: The effect could not be applied automatically. Please use \"Apply\" in the chat card."
+    }
   }
 }
