@@ -2,11 +2,11 @@
 
 Waren und Vorräte für **Foundry VTT V14** und **dnd5e 6.1+**: Speisen, Getränke und später weitere Händlerwaren, auf Deutsch und Englisch.
 
-## Inhalt (v0.1.0)
+## Inhalt
 
 | Kompendium | Inhalt |
 |---|---|
-| Taverne (Deutsch) / Tavern (English) | 8 Säfte, 8 Biere |
+| Taverne (Deutsch) / Tavern (English) | 8 Säfte, 8 Biere, 8 Hauptspeisen, 6 Eintöpfe |
 
 Jedes Kompendium gibt es einmal pro Sprache. Nimm einfach das, das zu deiner Runde passt.
 

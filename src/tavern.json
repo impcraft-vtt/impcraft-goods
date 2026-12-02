@@ -1,9 +1,30 @@
 {
   "pack": "tavern",
-  "label": { "de": "Taverne", "en": "Tavern" },
+  "label": {
+    "de": "Taverne",
+    "en": "Tavern"
+  },
   "folders": {
-    "juices": { "de": "Säfte", "en": "Juices", "sort": 100 },
-    "beers": { "de": "Biere", "en": "Beers", "sort": 200 }
+    "juices": {
+      "de": "Säfte",
+      "en": "Juices",
+      "sort": 100
+    },
+    "beers": {
+      "de": "Biere",
+      "en": "Beers",
+      "sort": 200
+    },
+    "mains": {
+      "de": "Hauptspeisen",
+      "en": "Main Dishes",
+      "sort": 300
+    },
+    "stews": {
+      "de": "Eintöpfe",
+      "en": "Stews",
+      "sort": 400
+    }
   },
   "items": [
     {
@@ -12,11 +33,19 @@
       "img": "obstgartengold.webp",
       "quality": "modest",
       "vessel": "clay",
-      "price": { "value": 3, "denomination": "cp" },
+      "price": {
+        "value": 3,
+        "denomination": "cp"
+      },
       "weight": 1,
-      "properties": ["hydrating"],
+      "properties": [
+        "hydrating"
+      ],
       "alcohol": null,
-      "name": { "de": "Obstgartengold", "en": "Orchard Gold" },
+      "name": {
+        "de": "Obstgartengold",
+        "en": "Orchard Gold"
+      },
       "description": {
         "de": "Von Halblingsfamilien im Herbst aus Fallobst und späten Äpfeln gepresst und mit kaltem Quellwasser verdünnt. Süß, ein wenig trüb, mit einem Hauch Zimt, weil Großmutter das schon immer so gemacht hat.",
         "en": "Pressed each autumn by halfling families from windfalls and late apples, then thinned with cold spring water. Sweet, slightly cloudy, with a pinch of cinnamon, because Grandmother always did it that way."
@@ -28,11 +57,19 @@
       "img": "birnenhauch.webp",
       "quality": "modest",
       "vessel": "pewter",
-      "price": { "value": 3, "denomination": "cp" },
+      "price": {
+        "value": 3,
+        "denomination": "cp"
+      },
       "weight": 1,
-      "properties": ["hydrating"],
+      "properties": [
+        "hydrating"
+      ],
       "alcohol": null,
-      "name": { "de": "Birnenhauch", "en": "Pear Whisper" },
+      "name": {
+        "de": "Birnenhauch",
+        "en": "Pear Whisper"
+      },
       "description": {
         "de": "Von Klosterbrüdern kalt gepresst und eine Nacht im Gewölbekeller geklärt. Mild, samtig, mit einem leisen Nachklang von Honig.",
         "en": "Cold-pressed by monks and left to settle overnight in the vaulted cellar. Mild, velvety, with a faint finish of honey."
@@ -44,11 +81,19 @@
       "img": "rebenrot.webp",
       "quality": "modest",
       "vessel": "clay",
-      "price": { "value": 4, "denomination": "cp" },
+      "price": {
+        "value": 4,
+        "denomination": "cp"
+      },
       "weight": 1,
-      "properties": ["hydrating"],
+      "properties": [
+        "hydrating"
+      ],
       "alcohol": null,
-      "name": { "de": "Rebenrot", "en": "Vinered" },
+      "name": {
+        "de": "Rebenrot",
+        "en": "Vinered"
+      },
       "description": {
         "de": "Von Winzern abgezapft, bevor die Maische zu gären beginnt. Dunkel, kräftig und fruchtig, mit so viel Gerbstoff, dass man fast meint, Wein im Becher zu haben.",
         "en": "Drawn off by vintners before the mash begins to ferment. Dark, bold and fruity, with enough tannin to pass for wine."
@@ -60,11 +105,19 @@
       "img": "holunderschwarz.webp",
       "quality": "poor",
       "vessel": "wood",
-      "price": { "value": 2, "denomination": "cp" },
+      "price": {
+        "value": 2,
+        "denomination": "cp"
+      },
       "weight": 1,
-      "properties": ["hydrating"],
+      "properties": [
+        "hydrating"
+      ],
       "alcohol": null,
-      "name": { "de": "Holunderschwarz", "en": "Elderblack" },
+      "name": {
+        "de": "Holunderschwarz",
+        "en": "Elderblack"
+      },
       "description": {
         "de": "Von einem Kräuterweib samt Stängeln im rußigen Kessel eingekocht, durch einen alten Strumpf geseiht und aus dem Fass verkauft. Bitter, dick wie Tinte und billig genug für jeden Tagelöhner. Gegen Husten soll es helfen, sagt sie zumindest.",
         "en": "Boiled down, stalks and all, by a herb-wife in a sooty cauldron, strained through an old stocking and sold from the barrel. Bitter, thick as ink and cheap enough for any day labourer. Good for a cough, or so she claims."
@@ -76,11 +129,19 @@
       "img": "beerenwirbel.webp",
       "quality": "modest",
       "vessel": "clay",
-      "price": { "value": 5, "denomination": "cp" },
+      "price": {
+        "value": 5,
+        "denomination": "cp"
+      },
       "weight": 1,
-      "properties": ["hydrating"],
+      "properties": [
+        "hydrating"
+      ],
       "alcohol": null,
-      "name": { "de": "Gnomischer Beerenwirbel", "en": "Gnomish Berry Swirl" },
+      "name": {
+        "de": "Gnomischer Beerenwirbel",
+        "en": "Gnomish Berry Swirl"
+      },
       "description": {
         "de": "Von gnomischen Tüftlern in einer klappernden Kurbelpresse gepresst, die drei Trichter, sieben Zahnräder und eine Glocke hat, die aus unerfindlichen Gründen läutet. Süß-säuerlich, schaumig, und die Zunge bleibt eine Stunde lang blauviolett.",
         "en": "Pressed by gnomish tinkerers in a rattling crank press with three funnels, seven gears and a bell that rings for no apparent reason. Sweet-tart, frothy, and it stains the tongue blue-violet for an hour."
@@ -92,11 +153,19 @@
       "img": "limonade.webp",
       "quality": "comfortable",
       "vessel": "glass",
-      "price": { "value": 1, "denomination": "sp" },
+      "price": {
+        "value": 1,
+        "denomination": "sp"
+      },
       "weight": 1,
-      "properties": ["hydrating"],
+      "properties": [
+        "hydrating"
+      ],
       "alcohol": null,
-      "name": { "de": "Sonnenküsten-Limonade", "en": "Sunshore Lemonade" },
+      "name": {
+        "de": "Sonnenküsten-Limonade",
+        "en": "Sunshore Lemonade"
+      },
       "description": {
         "de": "Aus Zitronen, die südliche Händler in Salz eingelegt übers Meer bringen, mit Wildblütenhonig, frischer Minze und eiskaltem Quellwasser verrührt. Spritzig und hell, mit dem Duft von warmen Häfen und fernen Gärten.",
         "en": "Made from lemons shipped across the sea in salt by southern merchants, stirred with wildflower honey, fresh mint and ice-cold spring water. Bright and zesty, with the scent of warm harbours and distant gardens."
@@ -108,17 +177,28 @@
       "img": "sanddornfeuer.webp",
       "quality": "comfortable",
       "vessel": "glass",
-      "price": { "value": 6, "denomination": "cp" },
+      "price": {
+        "value": 6,
+        "denomination": "cp"
+      },
       "weight": 1,
-      "properties": ["hydrating"],
+      "properties": [
+        "hydrating"
+      ],
       "alcohol": null,
-      "name": { "de": "Sanddornfeuer", "en": "Thornberry Blaze" },
+      "name": {
+        "de": "Sanddornfeuer",
+        "en": "Thornberry Blaze"
+      },
       "description": {
         "de": "Von Fischerfrauen der Nordküste mit Lederhandschuhen zwischen den Dornen geerntet und mit Ingwerwurzel und Tannenhonig aufgekocht. Warm serviert, säuerlich-scharf und so belebend, dass die Wärme bis in die Zehen kriecht.",
         "en": "Picked from among the thorns by fishwives of the northern coast, wearing leather gloves, and simmered with ginger root and fir honey. Served warm, tart and fiery, so invigorating the warmth creeps down to your toes."
       },
       "effect": {
-        "name": { "de": "Durchwärmt", "en": "Warmed" },
+        "name": {
+          "de": "Durchwärmt",
+          "en": "Warmed"
+        },
         "text": {
           "de": "8 Stunden lang Vorteil bei Rettungswürfen gegen extreme Kälte.",
           "en": "Advantage on saving throws against extreme cold for 8 hours."
@@ -133,24 +213,39 @@
       "img": "mondtau.webp",
       "quality": "aristocratic",
       "vessel": "crystal",
-      "price": { "value": 5, "denomination": "sp" },
+      "price": {
+        "value": 5,
+        "denomination": "sp"
+      },
       "weight": 1,
-      "properties": ["hydrating"],
+      "properties": [
+        "hydrating"
+      ],
       "alcohol": null,
-      "name": { "de": "Mondtau", "en": "Moondew" },
+      "name": {
+        "de": "Mondtau",
+        "en": "Moondew"
+      },
       "description": {
         "de": "Von elfischen Kellermeistern aus Silberwindenblüten angesetzt, die nur in Vollmondnächten vor dem ersten Tau gepflückt werden. Die Blüten ziehen in Bergquellwasser, bis es zu schimmern beginnt. Duft nach Jasmin und kühlem Regen, zart und kaum süß, mit einer Frische, die lange auf der Zunge bleibt. Wer ihn trinkt, sieht die Welt für eine Weile klarer.",
         "en": "Steeped by elven cellarers from silverbind blossoms, picked only on full-moon nights before the first dew. The blossoms rest in mountain spring water until it begins to shimmer. Scented of jasmine and cool rain, delicate and barely sweet, with a freshness that lingers on the tongue. For a while, those who drink it see the world more clearly."
       },
       "effect": {
-        "name": { "de": "Klarer Geist", "en": "Clear Mind" },
+        "name": {
+          "de": "Klarer Geist",
+          "en": "Clear Mind"
+        },
         "text": {
           "de": "1 Stunde lang +1 auf Weisheitswürfe (Wahrnehmung).",
           "en": "+1 to Wisdom (Perception) checks for 1 hour."
         },
         "hours": 1,
         "changes": [
-          { "key": "system.skills.prc.roll.bonus", "type": "add", "value": "+1" }
+          {
+            "key": "system.skills.prc.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          }
         ]
       }
     },
@@ -160,11 +255,19 @@
       "img": "spuelbraeu.webp",
       "quality": "poor",
       "vessel": "wood",
-      "price": { "value": 2, "denomination": "cp" },
+      "price": {
+        "value": 2,
+        "denomination": "cp"
+      },
       "weight": 1,
-      "properties": ["hydrating"],
+      "properties": [
+        "hydrating"
+      ],
       "alcohol": "light",
-      "name": { "de": "Spülbräu", "en": "Dishwater Ale" },
+      "name": {
+        "de": "Spülbräu",
+        "en": "Dishwater Ale"
+      },
       "description": {
         "de": "Vom Wirt selbst im Hinterhof aus dem dritten Aufguss derselben Maische gebraut und mit reichlich Brunnenwasser gestreckt. Dünn, schal, mit einem Nachgeschmack nach nassem Holz. Aber es ist Bier, und es ist billig.",
         "en": "Brewed by the innkeeper out back from the third rinse of the same mash and stretched with plenty of well water. Thin, flat, with an aftertaste of wet wood. But it's beer, and it's cheap."
@@ -176,11 +279,19 @@
       "img": "pfluegerhell.webp",
       "quality": "modest",
       "vessel": "wood",
-      "price": { "value": 4, "denomination": "cp" },
+      "price": {
+        "value": 4,
+        "denomination": "cp"
+      },
       "weight": 1,
-      "properties": ["hydrating"],
+      "properties": [
+        "hydrating"
+      ],
       "alcohol": "medium",
-      "name": { "de": "Pflügerhell", "en": "Ploughman's Pale" },
+      "name": {
+        "de": "Pflügerhell",
+        "en": "Ploughman's Pale"
+      },
       "description": {
         "de": "Vom Dorfbrauer aus Gerste der umliegenden Felder gebraut und in Eichenfässern gereift. Goldgelb, süffig, mit kräftiger Schaumkrone. Das Bier, das man sich nach einem langen Tag hinter dem Pflug verdient hat.",
         "en": "Brewed by the village brewer from barley grown in the surrounding fields and aged in oak casks. Golden, easy-drinking, with a hearty head of foam. The beer you've earned after a long day behind the plough."
@@ -192,11 +303,19 @@
       "img": "honigtoepfchen.webp",
       "quality": "modest",
       "vessel": "clay",
-      "price": { "value": 5, "denomination": "cp" },
+      "price": {
+        "value": 5,
+        "denomination": "cp"
+      },
       "weight": 1,
-      "properties": ["hydrating"],
+      "properties": [
+        "hydrating"
+      ],
       "alcohol": "medium",
-      "name": { "de": "Honigtöpfchen", "en": "Honeypot Ale" },
+      "name": {
+        "de": "Honigtöpfchen",
+        "en": "Honeypot Ale"
+      },
       "description": {
         "de": "Von Halblingsbrauern mit Kleehonig aus den eigenen Bienenstöcken gebraut und in bauchigen Tonbechern ausgeschenkt. Weich, blumig, mit einer Süße, die gefährlich schnell den zweiten Becher bestellt.",
         "en": "Brewed by halfling brewers with clover honey from their own hives and served in round-bellied clay mugs. Soft, floral, with a sweetness that orders the second mug dangerously fast."
@@ -208,11 +327,19 @@
       "img": "moorgrut.webp",
       "quality": "poor",
       "vessel": "wood",
-      "price": { "value": 3, "denomination": "cp" },
+      "price": {
+        "value": 3,
+        "denomination": "cp"
+      },
       "weight": 1,
-      "properties": ["hydrating"],
+      "properties": [
+        "hydrating"
+      ],
       "alcohol": "medium",
-      "name": { "de": "Moorgrut", "en": "Bog Gruit" },
+      "name": {
+        "de": "Moorgrut",
+        "en": "Bog Gruit"
+      },
       "description": {
         "de": "Von Moorbauern statt mit Hopfen mit Gagel, Schafgarbe und allem gewürzt, was sonst am Grabenrand wächst. Trüb, grünlich, bitter wie ein schlechter Tag. Wer ihn verträgt, schwört darauf, und wer nicht, schwört auch, nur anders.",
         "en": "Spiced by bog farmers with bog myrtle, yarrow and whatever else grows along the ditch instead of hops. Murky, greenish, bitter as a bad day. Those who can stomach it swear by it, and those who can't swear too, just differently."
@@ -224,11 +351,19 @@
       "img": "moenchsglocke.webp",
       "quality": "comfortable",
       "vessel": "stoneware",
-      "price": { "value": 6, "denomination": "cp" },
+      "price": {
+        "value": 6,
+        "denomination": "cp"
+      },
       "weight": 1,
-      "properties": ["hydrating"],
+      "properties": [
+        "hydrating"
+      ],
       "alcohol": "medium",
-      "name": { "de": "Mönchsglocke", "en": "Monk's Bell" },
+      "name": {
+        "de": "Mönchsglocke",
+        "en": "Monk's Bell"
+      },
       "description": {
         "de": "Von Klosterbrüdern nach einem Rezept gebraut, das älter ist als ihr Kloster. Dunkelrot, malzig und mit Koriander und Wacholder gewürzt. Riecht nach Brotkruste und Weihrauch und wärmt von innen wie ein Abendgebet.",
         "en": "Brewed by monks to a recipe older than their abbey. Dark ruby, malty and spiced with coriander and juniper. Smells of bread crust and incense and warms from within like an evening prayer."
@@ -240,11 +375,19 @@
       "img": "laubgold.webp",
       "quality": "comfortable",
       "vessel": "pewter",
-      "price": { "value": 1, "denomination": "sp" },
+      "price": {
+        "value": 1,
+        "denomination": "sp"
+      },
       "weight": 1,
-      "properties": ["hydrating"],
+      "properties": [
+        "hydrating"
+      ],
       "alcohol": "light",
-      "name": { "de": "Laubgold", "en": "Leafgold" },
+      "name": {
+        "de": "Laubgold",
+        "en": "Leafgold"
+      },
       "description": {
         "de": "Von elfischen Brauern mit Holunderblüten und Waldquellwasser angesetzt und monatelang in kühlen Höhlen gereift. Hell, perlend und leicht, mit einem Duft von Sommerwiese und einem Hauch Zitrone. Elfen nennen es ein Bier, alle anderen nennen es ein Wunder.",
         "en": "Brewed by elven brewers with elderflower and forest spring water, then aged for months in cool caves. Pale, sparkling and light, with the scent of a summer meadow and a hint of lemon. Elves call it beer; everyone else calls it a miracle."
@@ -256,24 +399,39 @@
       "img": "ambossschwarz.webp",
       "quality": "comfortable",
       "vessel": "stone",
-      "price": { "value": 8, "denomination": "cp" },
+      "price": {
+        "value": 8,
+        "denomination": "cp"
+      },
       "weight": 1,
-      "properties": ["hydrating"],
+      "properties": [
+        "hydrating"
+      ],
       "alcohol": "strong",
-      "name": { "de": "Ambossschwarz", "en": "Anvil Stout" },
+      "name": {
+        "de": "Ambossschwarz",
+        "en": "Anvil Stout"
+      },
       "description": {
         "de": "Von zwergischen Braumeistern aus über Glut gedarrtem Malz gebraut und in Steinkrügen mit Eisendeckel ausgeschenkt. Pechschwarz, dicht wie Grubenwasser, mit Noten von Röstkaffee, Rauch und dunklem Brot. Ein Krug davon, und man fühlt sich wie aus Granit gehauen.",
         "en": "Brewed by dwarven brewmasters from malt kilned over embers and served in stone tankards with iron lids. Pitch-black, dense as mine water, with notes of roasted coffee, smoke and dark bread. One tankard and you feel carved from granite."
       },
       "effect": {
-        "name": { "de": "Standhaft", "en": "Steadfast" },
+        "name": {
+          "de": "Standhaft",
+          "en": "Steadfast"
+        },
         "text": {
           "de": "1 Stunde lang Vorteil bei Rettungswürfen gegen den Zustand Verängstigt, aber −1 auf Geschicklichkeitswürfe.",
           "en": "Advantage on saving throws against being frightened for 1 hour, but −1 to Dexterity checks."
         },
         "hours": 1,
         "changes": [
-          { "key": "system.abilities.dex.check.roll.bonus", "type": "add", "value": "-1" }
+          {
+            "key": "system.abilities.dex.check.roll.bonus",
+            "type": "add",
+            "value": "-1"
+          }
         ]
       }
     },
@@ -283,26 +441,440 @@
       "img": "ogerfass.webp",
       "quality": "modest",
       "vessel": "wood",
-      "price": { "value": 6, "denomination": "cp" },
+      "price": {
+        "value": 6,
+        "denomination": "cp"
+      },
       "weight": 2,
-      "properties": ["hydrating"],
+      "properties": [
+        "hydrating"
+      ],
       "alcohol": "strong",
-      "name": { "de": "Ogerfass", "en": "Ogre's Keg" },
+      "name": {
+        "de": "Ogerfass",
+        "en": "Ogre's Keg"
+      },
       "description": {
         "de": "Von Halborks in Fässern gebraut, die groß genug für einen Oger wären, und mit Kräutern gewürzt, deren Namen niemand wissen will. Rotbraun, stark, schäumend und mit einem Schlag wie ein Hammer. Die Bissspuren am Krugrand stammen angeblich von einem zufriedenen Gast.",
         "en": "Brewed by half-orcs in barrels big enough for an ogre and spiced with herbs nobody wants to know the names of. Reddish, strong, foaming, and it hits like a hammer. The teeth marks on the rim reportedly belong to a satisfied guest."
       },
       "effect": {
-        "name": { "de": "Großmäulig", "en": "Loudmouth" },
+        "name": {
+          "de": "Großmäulig",
+          "en": "Loudmouth"
+        },
         "text": {
           "de": "1 Stunde lang +1 auf Charismawürfe (Einschüchtern), aber −1 auf Weisheitswürfe (Wahrnehmung).",
           "en": "+1 to Charisma (Intimidation) checks for 1 hour, but −1 to Wisdom (Perception) checks."
         },
         "hours": 1,
         "changes": [
-          { "key": "system.skills.itm.roll.bonus", "type": "add", "value": "+1" },
-          { "key": "system.skills.prc.roll.bonus", "type": "add", "value": "-1" }
+          {
+            "key": "system.skills.itm.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          },
+          {
+            "key": "system.skills.prc.roll.bonus",
+            "type": "add",
+            "value": "-1"
+          }
         ]
+      }
+    },
+    {
+      "key": "schwartenmus",
+      "folder": "mains",
+      "img": "schwartenmus.webp",
+      "quality": "poor",
+      "vessel": "wood",
+      "price": {
+        "value": 4,
+        "denomination": "cp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Schwartenmus",
+        "en": "Rind-and-Turnip Mash"
+      },
+      "description": {
+        "de": "Von der Wirtin aus den Rüben gestampft, die keiner mehr kaufen wollte, mit einer Speckschwarte obendrauf und einem Kanten Brot, der schon bessere Tage gesehen hat. Füllt den Magen, mehr verspricht es nicht.",
+        "en": "Mashed by the innkeeper's wife from turnips nobody else would buy, topped with a strip of bacon rind and a heel of bread that has seen better days. It fills the belly; it promises nothing more."
+      }
+    },
+    {
+      "key": "pfluegerbrett",
+      "folder": "mains",
+      "img": "pfluegerbrett.webp",
+      "quality": "modest",
+      "vessel": "wood",
+      "price": {
+        "value": 1,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Pflügerbrett",
+        "en": "Ploughman's Board"
+      },
+      "description": {
+        "de": "Vom Schankknecht auf ein Holzbrett gelegt: dicke Scheibe Bauernbrot, ein Keil reifer Hartkäse, kalter Schinken und eine halbe Zwiebel. Kalt, ehrlich und schnell auf dem Tisch.",
+        "en": "Laid out on a wooden board by the tap-boy: a thick slice of farmhouse bread, a wedge of aged hard cheese, cold ham and half an onion. Cold, honest and quick to the table."
+      }
+    },
+    {
+      "key": "huegelpastete",
+      "folder": "mains",
+      "img": "huegelpastete.webp",
+      "quality": "modest",
+      "vessel": "clay",
+      "price": {
+        "value": 2,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Hügelpastete",
+        "en": "Hillside Pie"
+      },
+      "description": {
+        "de": "Von Halblingsköchinnen nach Familienrezept gebacken, gefüllt mit Waldpilzen, Lauch und Schweineschulter unter einer Kruste aus Butterteig. Duftet nach Thymian und Sonntag und macht so zufrieden, dass einem kaum etwas Angst einjagt.",
+        "en": "Baked by halfling cooks to a family recipe, filled with wild mushrooms, leek and pork shoulder beneath a butter crust. Smells of thyme and Sundays and leaves you too content to scare easily."
+      },
+      "effect": {
+        "name": {
+          "de": "Wohlig satt",
+          "en": "Snugly Fed"
+        },
+        "text": {
+          "de": "1 Stunde lang +1 auf Weisheitsrettungswürfe.",
+          "en": "+1 to Wisdom saving throws for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.abilities.wis.save.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "herdspiessbraten",
+      "folder": "mains",
+      "img": "herdspiessbraten.webp",
+      "quality": "comfortable",
+      "vessel": "pewter",
+      "price": {
+        "value": 4,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Herdspießbraten",
+        "en": "Hearthspit Roast"
+      },
+      "description": {
+        "de": "Vom Koch den ganzen Nachmittag über offener Glut am Spieß gedreht, bis die Schwarte knackt. In dicken Scheiben auf Zinn serviert, glänzend vom eigenen Saft, mit einem Zweig Rosmarin.",
+        "en": "Turned on the spit over open embers all afternoon by the cook until the crackling snaps. Served in thick slices on pewter, glistening with its own juices, with a sprig of rosemary."
+      }
+    },
+    {
+      "key": "silberbach-forelle",
+      "folder": "mains",
+      "img": "silberbach-forelle.webp",
+      "quality": "comfortable",
+      "vessel": "glazed",
+      "price": {
+        "value": 5,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Silberbach-Forelle",
+        "en": "Silverbrook Trout"
+      },
+      "description": {
+        "de": "Am Morgen vom Fischer aus dem Bach gezogen und vom Wirt im Ganzen in brauner Butter gebraten, mit gerösteten Mandeln, Dill und einer Scheibe Zitrone. Zart, nussig und so frisch, dass man das kalte Wasser noch schmeckt.",
+        "en": "Pulled from the brook by the fisherman this morning and pan-fried whole in brown butter by the innkeeper, with toasted almonds, dill and a slice of lemon. Tender, nutty, so fresh you can still taste the cold water."
+      }
+    },
+    {
+      "key": "felsenhaxe",
+      "folder": "mains",
+      "img": "felsenhaxe.webp",
+      "quality": "comfortable",
+      "vessel": "stone",
+      "price": {
+        "value": 5,
+        "denomination": "sp"
+      },
+      "weight": 2,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Felsenhaxe",
+        "en": "Bedrock Shank"
+      },
+      "description": {
+        "de": "Von zwergischen Köchen einen halben Tag lang im Steinofen in dunklem Bier geschmort und auf einer Steinplatte serviert, die länger heiß bleibt als das Gespräch am Tisch. Das Fleisch fällt vom Knochen, die Soße ist dick wie Teer. Danach fühlt man sich, als könnte man einen Tunnel graben.",
+        "en": "Braised in dark beer for half a day in a stone oven by dwarven cooks, served on a stone platter that stays hot longer than the conversation. The meat falls off the bone, the gravy is thick as tar. Afterwards you feel like you could dig a tunnel."
+      },
+      "effect": {
+        "name": {
+          "de": "Bärenstark gesättigt",
+          "en": "Hearty Fill"
+        },
+        "text": {
+          "de": "8 Stunden lang Vorteil bei Konstitutionsrettungswürfen gegen Erschöpfung.",
+          "en": "Advantage on Constitution saving throws against exhaustion for 8 hours."
+        },
+        "hours": 8,
+        "changes": []
+      }
+    },
+    {
+      "key": "fasanenkrone",
+      "folder": "mains",
+      "img": "fasanenkrone.webp",
+      "quality": "wealthy",
+      "vessel": "porcelain",
+      "price": {
+        "value": 8,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Fasanenkrone",
+        "en": "Pheasant Crown"
+      },
+      "description": {
+        "de": "Vom Leibkoch eines Landadligen in einen Mantel aus frischen Gartenkräutern gehüllt und rosa gebraten, mit roten Johannisbeeren auf Porzellan mit Goldrand angerichtet. Duftet nach Petersilie, Estragon und gutem Wein.",
+        "en": "Wrapped in a coat of fresh garden herbs and roasted pink by a country lord's private cook, plated with red currants on gold-rimmed porcelain. Scented with parsley, tarragon and good wine."
+      }
+    },
+    {
+      "key": "koenigsruecken",
+      "folder": "mains",
+      "img": "koenigsruecken.webp",
+      "quality": "aristocratic",
+      "vessel": "silver",
+      "price": {
+        "value": 2,
+        "denomination": "gp"
+      },
+      "weight": 2,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Königsrücken",
+        "en": "King's Saddle"
+      },
+      "description": {
+        "de": "Vom Hofkoch aus dem Rücken eines Hirschs geschnitten, der in königlichen Forsten gejagt wurde, am Knochen gebraten und in rosa Medaillons auf Silber serviert. Dazu eine dunkle Wacholdersoße und wilde Brombeeren. Kräftig, würzig und von einer Tiefe, die nach Kaminfeuer und Herbstwald schmeckt.",
+        "en": "Cut by the court cook from a stag hunted in royal forests, roasted on the bone and served as rosy medallions on silver, with dark juniper sauce and wild blackberries. Rich, spiced, with a depth that tastes of hearth fire and autumn woods."
+      }
+    },
+    {
+      "key": "bettlerkessel",
+      "folder": "stews",
+      "img": "bettlerkessel.webp",
+      "quality": "poor",
+      "vessel": "iron",
+      "price": {
+        "value": 2,
+        "denomination": "cp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious",
+        "hydrating"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Bettlerkessel",
+        "en": "Beggar's Pot"
+      },
+      "description": {
+        "de": "Vom Koch in einem rußigen Eisentopf aus allem zusammengeworfen, was die Woche übrig ließ, und seitdem nie ganz leer geworden. Grau, wässrig, mit einem Knochen, den niemand zuordnen will. Aber er ist heiß.",
+        "en": "Thrown together by the cook in a sooty iron pot from whatever the week left over, and never quite emptied since. Grey, watery, with a bone nobody cares to identify. But it's hot."
+      }
+    },
+    {
+      "key": "pilgerlinsen",
+      "folder": "stews",
+      "img": "pilgerlinsen.webp",
+      "quality": "modest",
+      "vessel": "clay",
+      "price": {
+        "value": 6,
+        "denomination": "cp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious",
+        "hydrating"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Pilgerlinsen",
+        "en": "Pilgrim's Lentils"
+      },
+      "description": {
+        "de": "Von Tempelküchen für Reisende und Bedürftige gekocht, aus Linsen, Möhren und Lorbeer, lange geköchelt, bis alles sämig ist. Schlicht, sättigend und mit einem Segen, den man nicht extra bezahlen muss.",
+        "en": "Cooked by temple kitchens for travellers and the needy from lentils, carrots and bay leaf, simmered until thick and creamy. Simple, filling, with a blessing at no extra charge."
+      }
+    },
+    {
+      "key": "rauchwurst-kohltopf",
+      "folder": "stews",
+      "img": "rauchwurst-kohltopf.webp",
+      "quality": "modest",
+      "vessel": "clay",
+      "price": {
+        "value": 8,
+        "denomination": "cp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious",
+        "hydrating"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Rauchwurst-Kohltopf",
+        "en": "Smokesausage Cabbage Pot"
+      },
+      "description": {
+        "de": "Von Rasthauswirten an der Handelsstraße für Fuhrleute gekocht: Weißkohl, Kartoffeln und dicke Scheiben Rauchwurst, die einen ganzen Winter im Kamin hingen. Deftig, salzig, mit einem Geruch, der noch am nächsten Morgen im Mantel hängt.",
+        "en": "Cooked by roadhouse keepers along the trade road for teamsters: white cabbage, potatoes and thick slices of sausage that hung a whole winter in the chimney. Hearty, salty, with a smell that clings to your coat until morning."
+      }
+    },
+    {
+      "key": "hafeneintopf",
+      "folder": "stews",
+      "img": "hafeneintopf.webp",
+      "quality": "modest",
+      "vessel": "glazed",
+      "price": {
+        "value": 1,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious",
+        "hydrating"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Hafeneintopf",
+        "en": "Harbour Stew"
+      },
+      "description": {
+        "de": "Von Hafenköchen aus dem Fang des Tages gekocht, aus weißem Fisch, Miesmuscheln und Garnelen in einer Brühe aus Tomaten und Fenchel. Salzig wie die Seeluft und am besten mit einem Stück Brot zum Tunken.",
+        "en": "Cooked by harbour cooks from the day's catch, with white fish, mussels and shrimp in a tomato and fennel broth. Salty as the sea air, best with a piece of bread for dipping."
+      }
+    },
+    {
+      "key": "orkischer-feuertopf",
+      "folder": "stews",
+      "img": "feuertopf.webp",
+      "quality": "modest",
+      "vessel": "iron",
+      "price": {
+        "value": 1,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious",
+        "hydrating"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Orkischer Feuertopf",
+        "en": "Orcish Firepot"
+      },
+      "description": {
+        "de": "Von orkischen Köchen mit so viel Feuerschote gekocht, dass die Brühe blubbert, auch wenn sie vom Feuer genommen ist. Ziegenfleisch, Zwiebeln, rote Bohnen, Schweiß auf der Stirn. Wer aufisst, ist zäh wie Leder, und so riecht man danach auch.",
+        "en": "Cooked by orcish cooks with so many fire peppers that the broth bubbles even off the heat. Goat, onions, red beans, sweat on your brow. Whoever finishes it is tough as leather, and smells like it too."
+      },
+      "effect": {
+        "name": {
+          "de": "Feuer im Bauch",
+          "en": "Fire in the Belly"
+        },
+        "text": {
+          "de": "1 Stunde lang +1 auf Konstitutionsrettungswürfe, aber −1 auf Charismawürfe (Überzeugen).",
+          "en": "+1 to Constitution saving throws for 1 hour, but −1 to Charisma (Persuasion) checks."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.abilities.con.save.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          },
+          {
+            "key": "system.skills.per.roll.bonus",
+            "type": "add",
+            "value": "-1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "jaegerragout",
+      "folder": "stews",
+      "img": "jaegerragout.webp",
+      "quality": "comfortable",
+      "vessel": "copper",
+      "price": {
+        "value": 4,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious",
+        "hydrating"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Jägerragout",
+        "en": "Hunter's Ragout"
+      },
+      "description": {
+        "de": "Von den Köchen einer Jagdhütte aus Hirschschulter, Steinpilzen und Pfifferlingen geschmort, mit Wacholder, Thymian und einem großzügigen Schluck Rotwein. Dunkel, würzig und im Kupfertopf serviert, damit es bis zum letzten Löffel heiß bleibt.",
+        "en": "Braised by the cooks of a hunting lodge from venison shoulder, porcini and chanterelles with juniper, thyme and a generous splash of red wine. Dark, savoury, served in a copper pot to stay hot to the last spoonful."
       }
     }
   ]
