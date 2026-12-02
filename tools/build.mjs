@@ -32,7 +32,9 @@ const VERBS = {
   take: { de: "Einnehmen", en: "Take" },
   bind: { de: "Anlegen", en: "Bind" },
   light: { de: "Anzünden", en: "Light" },
-  use: { de: "Benutzen", en: "Use" }
+  use: { de: "Benutzen", en: "Use" },
+  read: { de: "Nachschlagen", en: "Consult" },
+  study: { de: "Studieren", en: "Study" }
 };
 
 /** Stable 16-char Foundry id derived from a seed, so UUIDs survive rebuilds. */
@@ -91,7 +93,8 @@ function buildEffect(item, lang, itemId) {
 
 function buildActivity(item, lang, effects) {
   const act = item.activity ?? {};
-  const isDrink = item.properties.includes("hydrating") && !item.properties.includes("nutritious");
+  const props = item.properties ?? [];
+  const isDrink = props.includes("hydrating") && !props.includes("nutritious");
   const verb = act.verb ?? (isDrink ? "drink" : "eat");
   const isHeal = !!act.heal;
   const activityId = stableId(MODULE_ID, item.key, "activity");
@@ -101,9 +104,11 @@ function buildActivity(item, lang, effects) {
     name: VERBS[verb][lang],
     img: "",
     sort: 0,
-    activation: { type: "action", value: 1, condition: "", override: false },
+    activation: act.minutes
+      ? { type: "minute", value: act.minutes, condition: "", override: false }
+      : { type: "action", value: 1, condition: "", override: false },
     consumption: {
-      targets: [{ type: "itemUses", value: "1", target: "", scaling: {} }],
+      targets: item.reusable ? [] : [{ type: "itemUses", value: "1", target: "", scaling: {} }],
       scaling: { allowed: false, max: "" },
       spellSlot: true
     },
@@ -181,7 +186,9 @@ function buildItem(item, lang, folderId) {
     Object.assign(system, {
       attunement: "",
       equipped: false,
-      uses: { max: "1", spent: 0, recovery: [], autoDestroy: true },
+      uses: item.reusable
+        ? { max: "", spent: 0, recovery: [], autoDestroy: false }
+        : { max: "1", spent: 0, recovery: [], autoDestroy: true },
       type: { value: item.consumableType ?? "food", subtype: "" },
       magicalBonus: null,
       activities: buildActivity(item, lang, effects)

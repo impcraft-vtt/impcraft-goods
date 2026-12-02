@@ -1,0 +1,764 @@
+{
+  "pack": "bookseller",
+  "label": {
+    "de": "Buchhandlung",
+    "en": "Bookseller"
+  },
+  "folders": {
+    "reference": {
+      "de": "Fachbücher",
+      "en": "Reference Books",
+      "sort": 100
+    },
+    "reading": {
+      "de": "Lesebücher",
+      "en": "Reading",
+      "sort": 200
+    },
+    "maps": {
+      "de": "Karten",
+      "en": "Maps",
+      "sort": 300
+    },
+    "writing": {
+      "de": "Schreibwaren",
+      "en": "Writing Supplies",
+      "sort": 400
+    }
+  },
+  "items": [
+    {
+      "key": "kraeuterfibel",
+      "folder": "reference",
+      "img": "kraeuterfibel.webp",
+      "quality": "modest",
+      "price": {
+        "value": 25,
+        "denomination": "gp"
+      },
+      "weight": 3,
+      "name": {
+        "de": "Fibel der Kräuterkunde",
+        "en": "Herbalist's Primer"
+      },
+      "description": {
+        "de": "Von einer Dorfkräuterfrau in krakeliger Schrift verfasst und mit gepressten Blättern zwischen den Seiten gebunden. Was giftig ist, hat sie rot unterstrichen, meistens jedenfalls.",
+        "en": "Written in a scrawling hand by a village herb-wife and bound with pressed leaves between the pages. Whatever is poisonous she underlined in red, most of the time anyway."
+      },
+      "consumableType": "trinket",
+      "reusable": true,
+      "activity": {
+        "verb": "read",
+        "minutes": 10
+      },
+      "effect": {
+        "name": {
+          "de": "Fibel der Kräuterkunde",
+          "en": "Herbalist's Primer"
+        },
+        "text": {
+          "de": "1 Stunde lang +2 auf Würfe mit der Kräuterkundeausrüstung.",
+          "en": "+2 to checks with the herbalism kit for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.tools.herb.roll.bonus",
+            "type": "add",
+            "value": "+2"
+          }
+        ]
+      }
+    },
+    {
+      "key": "feldscherbuch",
+      "folder": "reference",
+      "img": "feldscherbuch.webp",
+      "quality": "modest",
+      "price": {
+        "value": 25,
+        "denomination": "gp"
+      },
+      "weight": 5,
+      "name": {
+        "de": "Feldscherbuch",
+        "en": "Field Surgeon's Handbook"
+      },
+      "description": {
+        "de": "Von Feldscheren mehrerer Kriege zusammengetragen und in zähes rotes Leder gebunden. Die Seiten über Pfeilwunden sind auffällig abgegriffen und fleckig.",
+        "en": "Compiled by field surgeons of several wars and bound in tough red leather. The pages on arrow wounds are noticeably thumbed and stained."
+      },
+      "consumableType": "trinket",
+      "reusable": true,
+      "activity": {
+        "verb": "read",
+        "minutes": 10
+      },
+      "effect": {
+        "name": {
+          "de": "Feldscherbuch",
+          "en": "Field Surgeon's Handbook"
+        },
+        "text": {
+          "de": "1 Stunde lang +2 auf Heilkunde.",
+          "en": "+2 to Medicine checks for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.skills.med.roll.bonus",
+            "type": "add",
+            "value": "+2"
+          }
+        ]
+      }
+    },
+    {
+      "key": "jaegerbrevier",
+      "folder": "reference",
+      "img": "jaegerbrevier.webp",
+      "quality": "modest",
+      "price": {
+        "value": 25,
+        "denomination": "gp"
+      },
+      "weight": 3,
+      "name": {
+        "de": "Jägerbrevier",
+        "en": "Hunter's Breviary"
+      },
+      "description": {
+        "de": "Von alten Waldläufern diktiert und von einem Dorfschreiber in festes Leder gebunden. Fährten, Wetterzeichen und essbare Pilze, alles mit Kohle nachgezeichnet.",
+        "en": "Dictated by old woodsmen and bound in sturdy leather by a village scribe. Tracks, weather signs and edible mushrooms, all traced in charcoal."
+      },
+      "consumableType": "trinket",
+      "reusable": true,
+      "activity": {
+        "verb": "read",
+        "minutes": 10
+      },
+      "effect": {
+        "name": {
+          "de": "Jägerbrevier",
+          "en": "Hunter's Breviary"
+        },
+        "text": {
+          "de": "1 Stunde lang +2 auf Überlebenskunst.",
+          "en": "+2 to Survival checks for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.skills.sur.roll.bonus",
+            "type": "add",
+            "value": "+2"
+          }
+        ]
+      }
+    },
+    {
+      "key": "chronik-der-reiche",
+      "folder": "reference",
+      "img": "chronik-der-reiche.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 150,
+        "denomination": "gp"
+      },
+      "weight": 5,
+      "name": {
+        "de": "Chronik der Reiche",
+        "en": "Chronicle of the Realms"
+      },
+      "description": {
+        "de": "Von Gelehrten einer Königsbibliothek über Generationen fortgeschrieben, in blaues Leder mit Messingecken gebunden. Dynastien, Kriege und Verträge, sauber mit Jahreszahlen versehen.",
+        "en": "Continued over generations by scholars of a royal library, bound in blue leather with brass corners. Dynasties, wars and treaties, neatly dated."
+      },
+      "consumableType": "trinket",
+      "reusable": true,
+      "activity": {
+        "verb": "read",
+        "minutes": 10
+      },
+      "effect": {
+        "name": {
+          "de": "Chronik der Reiche",
+          "en": "Chronicle of the Realms"
+        },
+        "text": {
+          "de": "1 Stunde lang Vorteil auf Geschichte.",
+          "en": "Advantage on History checks for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.skills.his.roll.mode",
+            "type": "add",
+            "value": "1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "goetterlehre",
+      "folder": "reference",
+      "img": "goetterlehre.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 150,
+        "denomination": "gp"
+      },
+      "weight": 5,
+      "name": {
+        "de": "Götterlehre der Tempel",
+        "en": "Temple Lore of the Gods"
+      },
+      "description": {
+        "de": "Von Tempelschreibern auf feinem Pergament abgeschrieben und mit Blattgold verziert. Jede Gottheit mit Symbolen, Feiertagen und den Sünden, die sie nicht verzeiht.",
+        "en": "Copied by temple scribes on fine vellum and decorated with gold leaf. Every deity with symbols, holy days and the sins it will not forgive."
+      },
+      "consumableType": "trinket",
+      "reusable": true,
+      "activity": {
+        "verb": "read",
+        "minutes": 10
+      },
+      "effect": {
+        "name": {
+          "de": "Götterlehre der Tempel",
+          "en": "Temple Lore of the Gods"
+        },
+        "text": {
+          "de": "1 Stunde lang Vorteil auf Religion.",
+          "en": "Advantage on Religion checks for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.skills.rel.roll.mode",
+            "type": "add",
+            "value": "1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "bestiarium",
+      "folder": "reference",
+      "img": "bestiarium.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 150,
+        "denomination": "gp"
+      },
+      "weight": 5,
+      "name": {
+        "de": "Bestiarium der Wildnis",
+        "en": "Bestiary of the Wilds"
+      },
+      "description": {
+        "de": "Von reisenden Naturkundlern gezeichnet und in grünes Leder mit eisernen Beschlägen gebunden. Wer die Kratzspuren auf dem Einband gemacht hat, steht auf Seite 212.",
+        "en": "Drawn by travelling naturalists and bound in green leather with iron fittings. Whoever left the claw marks on the cover is described on page 212."
+      },
+      "consumableType": "trinket",
+      "reusable": true,
+      "activity": {
+        "verb": "read",
+        "minutes": 10
+      },
+      "effect": {
+        "name": {
+          "de": "Bestiarium der Wildnis",
+          "en": "Bestiary of the Wilds"
+        },
+        "text": {
+          "de": "1 Stunde lang Vorteil auf Naturkunde.",
+          "en": "Advantage on Nature checks for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.skills.nat.roll.mode",
+            "type": "add",
+            "value": "1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "handbuch-der-seefahrt",
+      "folder": "reference",
+      "img": "handbuch-der-seefahrt.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 150,
+        "denomination": "gp"
+      },
+      "weight": 5,
+      "name": {
+        "de": "Handbuch der Seefahrt",
+        "en": "Manual of Seafaring"
+      },
+      "description": {
+        "de": "Von alten Kapitänen niedergeschrieben und mit Teertau verschnürt. Strömungen, Sterne, Leuchtfeuer und Küsten, dazu salzfleckige Randnotizen von drei verschiedenen Steuerleuten.",
+        "en": "Written down by old captains and tied with tarred rope. Currents, stars, beacons and coastlines, with salt-stained margin notes from three different helmsmen."
+      },
+      "consumableType": "trinket",
+      "reusable": true,
+      "activity": {
+        "verb": "read",
+        "minutes": 10
+      },
+      "effect": {
+        "name": {
+          "de": "Handbuch der Seefahrt",
+          "en": "Manual of Seafaring"
+        },
+        "text": {
+          "de": "1 Stunde lang Vorteil auf Würfe mit Navigatorwerkzeug.",
+          "en": "Advantage on checks with navigator's tools for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.tools.navg.roll.mode",
+            "type": "add",
+            "value": "1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "alchemiebuch",
+      "folder": "reference",
+      "img": "alchemiebuch.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 200,
+        "denomination": "gp"
+      },
+      "weight": 5,
+      "name": {
+        "de": "Gnomisches Alchemiebuch",
+        "en": "Gnomish Alchemy Manual"
+      },
+      "description": {
+        "de": "Von gnomischen Alchemisten in winziger Schrift verfasst und in violettes Leder mit Messingschloss gebunden. Ein Glasröhrchen im Einband zeigt an, ob die Mischung gleich explodiert.",
+        "en": "Written in tiny script by gnomish alchemists and bound in violet leather with a brass lock. A glass vial in the cover shows whether the mixture is about to explode."
+      },
+      "consumableType": "trinket",
+      "reusable": true,
+      "activity": {
+        "verb": "read",
+        "minutes": 10
+      },
+      "effect": {
+        "name": {
+          "de": "Gnomisches Alchemiebuch",
+          "en": "Gnomish Alchemy Manual"
+        },
+        "text": {
+          "de": "1 Stunde lang Vorteil auf Würfe mit der Alchemistenausrüstung.",
+          "en": "Advantage on checks with alchemist's supplies for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.tools.alchemist.roll.mode",
+            "type": "add",
+            "value": "1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "arkanes-kompendium",
+      "folder": "reference",
+      "img": "arkanes-kompendium.webp",
+      "quality": "aristocratic",
+      "price": {
+        "value": 250,
+        "denomination": "gp"
+      },
+      "weight": 6,
+      "name": {
+        "de": "Arkanes Kompendium",
+        "en": "Arcane Compendium"
+      },
+      "description": {
+        "de": "Von Magiern einer Akademie in Silbertinte geschrieben und in nachtschwarzes Leder mit einem Kristall im Einband gebunden. Zauber stehen keine darin, nur das Wissen, wie sie funktionieren.",
+        "en": "Written in silver ink by academy mages and bound in night-black leather with a crystal set in the cover. It holds no spells, only the knowledge of how they work."
+      },
+      "consumableType": "trinket",
+      "reusable": true,
+      "activity": {
+        "verb": "read",
+        "minutes": 10
+      },
+      "effect": {
+        "name": {
+          "de": "Arkanes Kompendium",
+          "en": "Arcane Compendium"
+        },
+        "text": {
+          "de": "1 Stunde lang Vorteil auf Arkane Kunde.",
+          "en": "Advantage on Arcana checks for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.skills.arc.roll.mode",
+            "type": "add",
+            "value": "1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "gebetbuch",
+      "folder": "reading",
+      "img": "gebetbuch.webp",
+      "quality": "poor",
+      "price": {
+        "value": 1,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "name": {
+        "de": "Gebetbuch",
+        "en": "Prayer Book"
+      },
+      "description": {
+        "de": "Von Novizen in einfachem Leinen gebunden, mit Gebeten für Ernte, Reise und Totenwache. Die Seite für glückliche Heimkehr ist am abgenutztesten.",
+        "en": "Bound in plain linen by novices, with prayers for harvest, travel and wake. The page for a safe homecoming is the most worn."
+      },
+      "itemType": "loot"
+    },
+    {
+      "key": "ritterroman",
+      "folder": "reading",
+      "img": "ritterroman.webp",
+      "quality": "modest",
+      "price": {
+        "value": 2,
+        "denomination": "gp"
+      },
+      "weight": 2,
+      "name": {
+        "de": "Ritterroman „Die Klinge von Hohenfels“",
+        "en": "Romance “The Blade of Hohenfels”"
+      },
+      "description": {
+        "de": "Von einem Lohnschreiber in drei Wochen heruntergeschrieben und billig gebunden. Duelle, Burgfräulein und ein Drache, der auf Seite 90 ziemlich unglaubwürdig stirbt.",
+        "en": "Dashed off by a hired scribbler in three weeks and cheaply bound. Duels, damsels and a dragon that dies rather unconvincingly on page 90."
+      },
+      "itemType": "loot"
+    },
+    {
+      "key": "raetselbuch",
+      "folder": "reading",
+      "img": "raetselbuch.webp",
+      "quality": "modest",
+      "price": {
+        "value": 3,
+        "denomination": "gp"
+      },
+      "weight": 2,
+      "name": {
+        "de": "Zwergisches Rätselbuch",
+        "en": "Dwarven Riddle Book"
+      },
+      "description": {
+        "de": "Von zwergischen Runenmeistern ersonnen und zwischen eiserne Deckel gebunden. Die Lösungen stehen hinten, in einer Rune, die kaum jemand lesen kann.",
+        "en": "Devised by dwarven rune-masters and bound between iron covers. The answers are in the back, written in a rune hardly anyone can read."
+      },
+      "itemType": "loot"
+    },
+    {
+      "key": "halblings-reisebericht",
+      "folder": "reading",
+      "img": "halblings-reisebericht.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 5,
+        "denomination": "gp"
+      },
+      "weight": 2,
+      "name": {
+        "de": "Reisebericht eines Halblings",
+        "en": "A Halfling's Travelogue"
+      },
+      "description": {
+        "de": "Von einem Halbling aufgeschrieben, der einmal bis ans Meer kam und es nie wieder vergaß. Zur Hälfte Abenteuer, zur Hälfte Notizen über das Essen unterwegs.",
+        "en": "Written by a halfling who once made it all the way to the sea and never forgot it. Half adventure, half notes on the food along the way."
+      },
+      "itemType": "loot"
+    },
+    {
+      "key": "elfischer-gedichtband",
+      "folder": "reading",
+      "img": "elfischer-gedichtband.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 10,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "name": {
+        "de": "Gedichtband einer Elfenbardin",
+        "en": "Poems of an Elven Bard"
+      },
+      "description": {
+        "de": "Von einer elfischen Bardin über ein Jahrhundert gedichtet und in silbergrünes Leder gebunden. Liest sich am besten laut, bei Mondlicht und mit etwas Wein.",
+        "en": "Composed by an elven bard over a century and bound in silver-green leather. Best read aloud, by moonlight and with a little wine."
+      },
+      "itemType": "loot"
+    },
+    {
+      "key": "regionalkarte",
+      "folder": "maps",
+      "img": "regionalkarte.webp",
+      "quality": "modest",
+      "price": {
+        "value": 10,
+        "denomination": "gp"
+      },
+      "weight": 0.5,
+      "name": {
+        "de": "Regionalkarte",
+        "en": "Regional Map"
+      },
+      "description": {
+        "de": "Von einem Landvermesser mit Tusche auf Pergament gezeichnet: Berge, Wälder, Flüsse und die Straßen dazwischen. Die Entfernungen stimmen meistens.",
+        "en": "Drawn in ink on parchment by a surveyor: mountains, forests, rivers and the roads between. The distances are mostly right."
+      },
+      "consumableType": "trinket",
+      "reusable": true,
+      "activity": {
+        "verb": "study",
+        "minutes": 10
+      },
+      "effect": {
+        "name": {
+          "de": "Regionalkarte",
+          "en": "Regional Map"
+        },
+        "text": {
+          "de": "1 Stunde lang +2 auf Überlebenskunst.",
+          "en": "+2 to Survival checks for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.skills.sur.roll.bonus",
+            "type": "add",
+            "value": "+2"
+          }
+        ]
+      }
+    },
+    {
+      "key": "seekarte",
+      "folder": "maps",
+      "img": "seekarte.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 15,
+        "denomination": "gp"
+      },
+      "weight": 0.5,
+      "name": {
+        "de": "Seekarte",
+        "en": "Sea Chart"
+      },
+      "description": {
+        "de": "Von Kartografen eines Hafenkontors gezeichnet, mit Küstenlinien, Untiefen und Kompassrose. In der Ecke warnt ein kleiner Seedrache vor dem offenen Meer.",
+        "en": "Drawn by cartographers of a harbour office, with coastlines, shoals and a compass rose. In the corner a little sea serpent warns of the open sea."
+      },
+      "consumableType": "trinket",
+      "reusable": true,
+      "activity": {
+        "verb": "study",
+        "minutes": 10
+      },
+      "effect": {
+        "name": {
+          "de": "Seekarte",
+          "en": "Sea Chart"
+        },
+        "text": {
+          "de": "1 Stunde lang +2 auf Würfe mit Navigatorwerkzeug.",
+          "en": "+2 to checks with navigator's tools for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.tools.navg.roll.bonus",
+            "type": "add",
+            "value": "+2"
+          }
+        ]
+      }
+    },
+    {
+      "key": "stadtplan",
+      "folder": "maps",
+      "img": "stadtplan.webp",
+      "quality": "modest",
+      "price": {
+        "value": 5,
+        "denomination": "gp"
+      },
+      "weight": 0.5,
+      "name": {
+        "de": "Stadtplan",
+        "en": "City Map"
+      },
+      "description": {
+        "de": "Von einem Stadtschreiber gefaltet und gezeichnet, mit Mauern, Toren, Gassen und Hafen. Wo die Diebe wohnen, steht natürlich nicht drauf.",
+        "en": "Drawn and folded by a town clerk, with walls, gates, alleys and harbour. Where the thieves live is, of course, not marked."
+      },
+      "itemType": "loot"
+    },
+    {
+      "key": "sternkarte",
+      "folder": "maps",
+      "img": "sternkarte.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 10,
+        "denomination": "gp"
+      },
+      "weight": 0.5,
+      "name": {
+        "de": "Sternkarte",
+        "en": "Star Chart"
+      },
+      "description": {
+        "de": "Von Sterndeutern mit Silbertinte auf nachtblaues Pergament gezeichnet. Jedes Sternbild mit Namen, die keine zwei Völker gleich aussprechen.",
+        "en": "Drawn in silver ink on night-blue parchment by stargazers. Every constellation named, in names no two peoples pronounce the same way."
+      },
+      "itemType": "loot"
+    },
+    {
+      "key": "wandkarte",
+      "folder": "maps",
+      "img": "wandkarte.webp",
+      "quality": "aristocratic",
+      "price": {
+        "value": 50,
+        "denomination": "gp"
+      },
+      "weight": 3,
+      "name": {
+        "de": "Verzierte Wandkarte",
+        "en": "Ornate Wall Map"
+      },
+      "description": {
+        "de": "Von Hofkartografen in leuchtenden Farben gemalt, mit Goldrand, Seeschlangen und Segelschiffen, auf vergoldeten Stäben aufgezogen. Gehört in ein Arbeitszimmer, nicht in einen Rucksack.",
+        "en": "Painted in vivid colours by court cartographers, with a gilded border, sea serpents and sailing ships, mounted on gilded rods. Belongs in a study, not in a backpack."
+      },
+      "itemType": "loot"
+    },
+    {
+      "key": "gaensefedern",
+      "folder": "writing",
+      "img": "gaensefedern.webp",
+      "quality": "poor",
+      "price": {
+        "value": 1,
+        "denomination": "sp"
+      },
+      "weight": 0,
+      "name": {
+        "de": "Gänsefedern (5 Stück)",
+        "en": "Goose Quills (5)"
+      },
+      "description": {
+        "de": "Vom Gänsehirten gesammelt und vom Schreiber zugeschnitten, im Bündel mit Bindfaden.",
+        "en": "Gathered by the goose-herd and cut by the scribe, bundled with twine."
+      },
+      "itemType": "loot"
+    },
+    {
+      "key": "pergament",
+      "folder": "writing",
+      "img": "pergament.webp",
+      "quality": "modest",
+      "price": {
+        "value": 1,
+        "denomination": "gp"
+      },
+      "weight": 0,
+      "name": {
+        "de": "Pergament (10 Bogen)",
+        "en": "Parchment (10 sheets)"
+      },
+      "description": {
+        "de": "Vom Gerber aus Ziegenhaut geschabt, geglättet und auf Maß geschnitten, mit rotem Faden gebündelt.",
+        "en": "Scraped from goatskin by the tanner, smoothed and cut to size, bundled with red thread."
+      },
+      "itemType": "loot"
+    },
+    {
+      "key": "tintenfass",
+      "folder": "writing",
+      "img": "tintenfass.webp",
+      "quality": "modest",
+      "price": {
+        "value": 10,
+        "denomination": "gp"
+      },
+      "weight": 0,
+      "name": {
+        "de": "Tintenfass",
+        "en": "Bottle of Ink"
+      },
+      "description": {
+        "de": "Vom Tintenmacher aus Galläpfeln, Eisenvitriol und Regenwasser gekocht, mit Wachs versiegelt. Tiefschwarz und waschfest.",
+        "en": "Boiled by the ink-maker from oak galls, iron vitriol and rainwater, sealed with wax. Deep black and washfast."
+      },
+      "itemType": "loot"
+    },
+    {
+      "key": "siegelwachs",
+      "folder": "writing",
+      "img": "siegelwachs.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 5,
+        "denomination": "gp"
+      },
+      "weight": 0,
+      "name": {
+        "de": "Siegelwachs mit Petschaft",
+        "en": "Sealing Wax and Signet"
+      },
+      "description": {
+        "de": "Vom Graveur in Messing geschnitten, mit gedrechseltem Holzgriff und einer Stange roten Siegelwachses. Das Wappen lässt sich gegen Aufpreis nachgravieren.",
+        "en": "Cut in brass by the engraver, with a turned wooden handle and a stick of red sealing wax. The crest can be engraved for a fee."
+      },
+      "itemType": "loot"
+    },
+    {
+      "key": "reisetagebuch",
+      "folder": "writing",
+      "img": "reisetagebuch.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 5,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "name": {
+        "de": "Leeres Reisetagebuch",
+        "en": "Blank Travel Journal"
+      },
+      "description": {
+        "de": "Vom Buchbinder in weiches Leder mit langem Wickelriemen gebunden, die Seiten noch leer. Ein Bleistift steckt im Riemen.",
+        "en": "Bound by the bookbinder in soft leather with a long wrap strap, the pages still blank. A pencil is tucked in the strap."
+      },
+      "itemType": "loot"
+    }
+  ]
+}
