@@ -2059,7 +2059,7 @@
         "value": 60,
         "denomination": "gp"
       },
-      "weight": 2,
+      "weight": 5,
       "docType": "weapon",
       "system": {
         "attunement": "",
