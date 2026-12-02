@@ -8,6 +8,7 @@ Waren und Vorräte für **Foundry VTT V14** und **dnd5e 6.1+**: Speisen, Geträn
 |---|---|
 | Taverne (Deutsch) / Tavern (English) | 8 Säfte, 8 Biere, 8 Hauptspeisen, 6 Eintöpfe |
 | Kräuterhändler (Deutsch) / Herbalist (English) | je 6 Tees, Salben, Tinkturen, Umschläge, Räucherwerk |
+| Schneiderei (Deutsch) / Tailor (English) | je 6 Gewänder, Mäntel, Kopfbedeckungen, Handschuhe & Gürtel, Schuhwerk, Taschen |
 
 Jedes Kompendium gibt es einmal pro Sprache. Nimm einfach das, das zu deiner Runde passt.
 
@@ -18,6 +19,12 @@ Jedes Kompendium gibt es einmal pro Sprache. Nimm einfach das, das zu deiner Run
 - **Seltenheit:** bleibt leer, denn Tavernenwaren sind nicht magisch
 - **Qualitätsstufe:** ärmlich, bescheiden, komfortabel, wohlhabend oder aristokratisch; steht in der Beschreibung und als Flag `flags.impcraft-goods.quality`
 - **Weitere Flags:** `key`, `category`, `vessel`, `alcohol` (Stärke: `light` / `medium` / `strong`, für eine spätere Rausch-Anbindung vorbereitet)
+
+## Effekte
+
+Alle Effekte rechnet Foundry selbst aus (Boni, Abzüge, weniger Schaden). Es gibt keine reinen Hinweis-Effekte.
+- **Speisen, Getränke, Kräuterwaren:** wirken beim Benutzen sofort auf den Charakter, mit Laufzeit. Der gleiche Effekt erneuert sich statt zu stapeln.
+- **Kleidung:** wirkt, solange sie angezogen ist. Pro Platz (Körper, Mantel, Kopf, Hände, Gürtel, Füße) kann nur ein Stück getragen werden; zieht man ein zweites an, wird das erste ausgezogen.
 
 ## Rast-Module
 

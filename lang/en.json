@@ -9,6 +9,9 @@
     },
     "Warnings": {
       "ApplyFailed": "Impcraft · Goods: The effect could not be applied automatically. Please use \"Apply\" in the chat card."
+    },
+    "Notifications": {
+      "SlotSwap": "{item} equipped – {others} was taken off."
     }
   }
 }

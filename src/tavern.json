@@ -200,11 +200,17 @@
           "en": "Warmed"
         },
         "text": {
-          "de": "8 Stunden lang Vorteil bei Rettungswürfen gegen extreme Kälte.",
-          "en": "Advantage on saving throws against extreme cold for 8 hours."
+          "de": "8 Stunden lang 1 Kälteschaden weniger pro Treffer.",
+          "en": "For 8 hours, you take 1 less Cold damage from each hit."
         },
         "hours": 8,
-        "changes": []
+        "changes": [
+          {
+            "key": "system.traits.dm.amount.cold",
+            "type": "add",
+            "value": "-1"
+          }
+        ]
       }
     },
     {
@@ -422,11 +428,16 @@
           "en": "Steadfast"
         },
         "text": {
-          "de": "1 Stunde lang Vorteil bei Rettungswürfen gegen den Zustand Verängstigt, aber −1 auf Geschicklichkeitswürfe.",
-          "en": "Advantage on saving throws against being frightened for 1 hour, but −1 to Dexterity checks."
+          "de": "1 Stunde lang +1 auf Stärkerettungswürfe, aber −1 auf Geschicklichkeitswürfe.",
+          "en": "+1 to Strength saving throws for 1 hour, but −1 to Dexterity checks."
         },
         "hours": 1,
         "changes": [
+          {
+            "key": "system.abilities.str.save.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          },
           {
             "key": "system.abilities.dex.check.roll.bonus",
             "type": "add",
@@ -649,11 +660,17 @@
           "en": "Hearty Fill"
         },
         "text": {
-          "de": "8 Stunden lang Vorteil bei Konstitutionsrettungswürfen gegen Erschöpfung.",
-          "en": "Advantage on Constitution saving throws against exhaustion for 8 hours."
+          "de": "8 Stunden lang +1 auf Konstitutionsrettungswürfe.",
+          "en": "+1 to Constitution saving throws for 8 hours."
         },
         "hours": 8,
-        "changes": []
+        "changes": [
+          {
+            "key": "system.abilities.con.save.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          }
+        ]
       }
     },
     {

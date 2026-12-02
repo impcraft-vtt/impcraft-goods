@@ -66,3 +66,26 @@ async function applyToConsumer(effects, actor, message) {
     }
   }
 }
+
+/* -------------------------------------------- */
+/*  Clothing slots                              */
+/* -------------------------------------------- */
+
+/**
+ * Only one garment per body slot (body, cloak, head, hands, belt, feet) can be worn.
+ * Equipping a second one takes off the first, so clothing bonuses cannot be stacked.
+ */
+Hooks.on("updateItem", (item, changes, options, userId) => {
+  if ( userId !== game.user.id ) return;
+  if ( foundry.utils.getProperty(changes, "system.equipped") !== true ) return;
+  const slot = item.flags?.[MODULE_ID]?.slot;
+  const actor = item.actor;
+  if ( !slot || !actor ) return;
+  const others = actor.items.filter(i => (i.id !== item.id) && i.system.equipped
+    && (i.flags?.[MODULE_ID]?.slot === slot));
+  if ( !others.length ) return;
+  actor.updateEmbeddedDocuments("Item", others.map(i => ({ _id: i.id, "system.equipped": false })));
+  ui.notifications.info(game.i18n.format("IMPCRAFT-GOODS.Notifications.SlotSwap", {
+    item: item.name, others: others.map(i => i.name).join(", ")
+  }));
+});

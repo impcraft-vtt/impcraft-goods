@@ -70,10 +70,12 @@ function buildEffect(item, lang, itemId) {
       magical: false,
       rider: { statuses: [] }
     },
-    transfer: false,
+    transfer: !e.hours,
     disabled: false,
     start: null,
-    duration: { value: e.hours, units: "hours", expiry: "turnStart", expired: false },
+    duration: e.hours
+      ? { value: e.hours, units: "hours", expiry: "turnStart", expired: false }
+      : { value: null, units: "", expiry: null, expired: false },
     description: `<p>${esc(e.text[lang])}</p>`,
     tint: "#ffffff",
     statuses: [],
@@ -134,6 +136,8 @@ function buildActivity(item, lang, effects) {
 function buildItem(item, lang, folderId) {
   const id = stableId(MODULE_ID, item.key, lang);
   const isLoot = item.itemType === "loot";
+  const isEquipment = item.itemType === "equipment";
+  const isContainer = item.itemType === "container";
   const effects = item.effect ? [buildEffect(item, lang, id)] : [];
   const system = {
     description: { value: buildDescription(item, lang), chat: "" },
@@ -150,6 +154,22 @@ function buildItem(item, lang, folderId) {
   };
   if (isLoot) {
     system.type = { value: item.lootType ?? "gear", subtype: "" };
+  } else if (isEquipment) {
+    Object.assign(system, {
+      attunement: "", equipped: false, proficient: null, strength: null,
+      armor: { value: null, dex: null, magicalBonus: null },
+      type: { value: "clothing", baseItem: "" },
+      uses: { max: "", spent: 0, recovery: [] },
+      activities: {}
+    });
+  } else if (isContainer) {
+    Object.assign(system, {
+      attunement: "", equipped: false,
+      capacity: item.capacity.count
+        ? { count: item.capacity.count, weight: { value: null, units: "lb" }, volume: { value: null, units: "cubicFoot" } }
+        : { count: null, weight: { value: item.capacity.weight, units: "lb" }, volume: { value: null, units: "cubicFoot" } },
+      currency: { cp: 0, sp: 0, ep: 0, gp: 0, pp: 0 }
+    });
   } else {
     Object.assign(system, {
       attunement: "",
@@ -164,7 +184,7 @@ function buildItem(item, lang, folderId) {
     _id: id,
     _key: `!items!${id}`,
     name: item.name[lang],
-    type: isLoot ? "loot" : "consumable",
+    type: isLoot ? "loot" : isEquipment ? "equipment" : isContainer ? "container" : "consumable",
     img: `modules/${MODULE_ID}/assets/icons/${item.pack}/${item.img}`,
     system,
     effects,
@@ -178,6 +198,7 @@ function buildItem(item, lang, folderId) {
         category: item.folder,
         quality: item.quality,
         vessel: item.vessel ?? null,
+        slot: item.slot ?? null,
         alcohol: item.alcohol ?? null
       }
     }

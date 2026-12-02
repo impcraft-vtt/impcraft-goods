@@ -1,0 +1,1006 @@
+{
+  "pack": "tailor",
+  "label": {
+    "de": "Schneiderei",
+    "en": "Tailor"
+  },
+  "folders": {
+    "garments": {
+      "de": "Gewänder",
+      "en": "Garments",
+      "sort": 100
+    },
+    "cloaks": {
+      "de": "Mäntel & Umhänge",
+      "en": "Cloaks & Coats",
+      "sort": 200
+    },
+    "headwear": {
+      "de": "Kopfbedeckungen",
+      "en": "Headwear",
+      "sort": 300
+    },
+    "hands": {
+      "de": "Handschuhe & Gürtel",
+      "en": "Gloves & Belts",
+      "sort": 400
+    },
+    "footwear": {
+      "de": "Schuhwerk",
+      "en": "Footwear",
+      "sort": 500
+    },
+    "bags": {
+      "de": "Taschen & Beutel",
+      "en": "Bags & Pouches",
+      "sort": 600
+    }
+  },
+  "items": [
+    {
+      "key": "lumpen",
+      "folder": "garments",
+      "img": "lumpen.webp",
+      "quality": "poor",
+      "price": {
+        "value": 2,
+        "denomination": "cp"
+      },
+      "weight": 2,
+      "itemType": "equipment",
+      "name": {
+        "de": "Lumpen",
+        "en": "Rags"
+      },
+      "description": {
+        "de": "Von niemandem genäht und von vielen getragen, zusammengehalten von Knoten, Strick und Gewohnheit. Riecht nach Gasse und Regen.",
+        "en": "Sewn by no one and worn by many, held together by knots, rope and habit. Smells of alleyways and rain."
+      },
+      "slot": "body",
+      "effect": {
+        "name": {
+          "de": "Unscheinbar",
+          "en": "Unremarkable"
+        },
+        "text": {
+          "de": "Solange angezogen: Heimlichkeit +1, Überzeugen −1.",
+          "en": "While worn: +1 to Stealth, −1 to Persuasion."
+        },
+        "changes": [
+          {
+            "key": "system.skills.ste.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          },
+          {
+            "key": "system.skills.per.roll.bonus",
+            "type": "add",
+            "value": "-1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "arbeitskluft",
+      "folder": "garments",
+      "img": "arbeitskluft.webp",
+      "quality": "poor",
+      "price": {
+        "value": 5,
+        "denomination": "sp"
+      },
+      "weight": 3,
+      "itemType": "equipment",
+      "name": {
+        "de": "Arbeitskluft",
+        "en": "Work Clothes"
+      },
+      "description": {
+        "de": "Von der Dorfnäherin aus grobem Leinen und Segeltuch genäht, mit einer Schürze, deren Taschen alles aushalten. Kratzt am ersten Tag und hält dafür zehn Jahre.",
+        "en": "Sewn by the village seamstress from coarse linen and canvas, with an apron whose pockets can take anything. Scratchy on the first day and good for ten years."
+      },
+      "slot": "body"
+    },
+    {
+      "key": "reisekleidung",
+      "folder": "garments",
+      "img": "reisekleidung.webp",
+      "quality": "modest",
+      "price": {
+        "value": 2,
+        "denomination": "gp"
+      },
+      "weight": 4,
+      "itemType": "equipment",
+      "name": {
+        "de": "Reisekleidung",
+        "en": "Traveler's Clothes"
+      },
+      "description": {
+        "de": "Von Schneidern an der Handelsstraße aus dichter Wolle gefertigt, mit doppelten Nähten an Knien und Ellbogen. Unauffällig, warm und schnell trocken.",
+        "en": "Made by tailors along the trade road from dense wool, with double seams at knees and elbows. Inconspicuous, warm and quick to dry."
+      },
+      "slot": "body"
+    },
+    {
+      "key": "feine-kleidung",
+      "folder": "garments",
+      "img": "feine-kleidung.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 15,
+        "denomination": "gp"
+      },
+      "weight": 6,
+      "itemType": "equipment",
+      "name": {
+        "de": "Feine Kleidung",
+        "en": "Fine Clothes"
+      },
+      "description": {
+        "de": "Vom Stadtschneider auf Maß gefertigt, mit Silberknöpfen am Wams und einem Hemdkragen aus Spitze. Sitzt, wie Kleidung sitzen sollte, wenn man etwas darstellen will.",
+        "en": "Made to measure by the town tailor, with silver buttons on the doublet and a lace shirt collar. Fits the way clothes should when you mean to make an impression."
+      },
+      "slot": "body"
+    },
+    {
+      "key": "priesterrobe",
+      "folder": "garments",
+      "img": "priesterrobe.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 25,
+        "denomination": "gp"
+      },
+      "weight": 4,
+      "itemType": "equipment",
+      "name": {
+        "de": "Priesterrobe",
+        "en": "Priest's Robe"
+      },
+      "description": {
+        "de": "Von Tempelschneiderinnen aus ungefärbtem Leinen genäht, mit einer Stola, die golden bestickt ist. Wer sie trägt, spricht mit dem Gewicht vieler Gebete.",
+        "en": "Sewn by temple seamstresses from undyed linen, with a stole embroidered in gold. Whoever wears it speaks with the weight of many prayers."
+      },
+      "slot": "body",
+      "effect": {
+        "name": {
+          "de": "Geweihtes Gewand",
+          "en": "Consecrated Garb"
+        },
+        "text": {
+          "de": "Solange angezogen: Religion +1.",
+          "en": "While worn: +1 to Religion."
+        },
+        "changes": [
+          {
+            "key": "system.skills.rel.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "hofgewand",
+      "folder": "garments",
+      "img": "hofgewand.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 75,
+        "denomination": "gp"
+      },
+      "weight": 8,
+      "itemType": "equipment",
+      "name": {
+        "de": "Hofgewand",
+        "en": "Courtier's Garb"
+      },
+      "description": {
+        "de": "Vom Hofschneider aus karmesinroter Seide und Goldbrokat gefertigt, mit geschlitzten Ärmeln und Perlknöpfen. Wer so aussieht, dem glaubt man fast alles. Unbemerkt bleibt man darin allerdings nirgends.",
+        "en": "Made by the court tailor from crimson silk and gold brocade, with slashed sleeves and pearl buttons. Anyone who looks like this is believed almost anything. Going unnoticed in it, however, is impossible."
+      },
+      "slot": "body",
+      "effect": {
+        "name": {
+          "de": "Höfischer Glanz",
+          "en": "Courtly Splendour"
+        },
+        "text": {
+          "de": "Solange angezogen: Täuschung +1, Heimlichkeit −1.",
+          "en": "While worn: +1 to Deception, −1 to Stealth."
+        },
+        "changes": [
+          {
+            "key": "system.skills.dec.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          },
+          {
+            "key": "system.skills.ste.roll.bonus",
+            "type": "add",
+            "value": "-1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "flickenumhang",
+      "folder": "cloaks",
+      "img": "flickenumhang.webp",
+      "quality": "poor",
+      "price": {
+        "value": 5,
+        "denomination": "sp"
+      },
+      "weight": 3,
+      "itemType": "equipment",
+      "name": {
+        "de": "Flickenumhang",
+        "en": "Patchwork Cloak"
+      },
+      "description": {
+        "de": "Von einer alten Weberin aus allem zusammengesetzt, was übrig blieb: kein Flicken passt zum nächsten. Hält erstaunlich warm.",
+        "en": "Pieced together by an old weaver from whatever was left over: no patch matches the next. Surprisingly warm."
+      },
+      "slot": "cloak"
+    },
+    {
+      "key": "lodenmantel",
+      "folder": "cloaks",
+      "img": "lodenmantel.webp",
+      "quality": "modest",
+      "price": {
+        "value": 3,
+        "denomination": "gp"
+      },
+      "weight": 5,
+      "itemType": "equipment",
+      "name": {
+        "de": "Lodenmantel",
+        "en": "Loden Coat"
+      },
+      "description": {
+        "de": "Von Bergwebern aus gewalkter Schafwolle gewebt, so dicht, dass Regen abperlt wie von Entenfedern. Mit Hornknebeln, die man auch mit klammen Fingern schließt.",
+        "en": "Woven by mountain weavers from fulled sheep's wool, so dense that rain rolls off like water off a duck. With horn toggles you can fasten even with numb fingers."
+      },
+      "slot": "cloak"
+    },
+    {
+      "key": "kapuzenumhang",
+      "folder": "cloaks",
+      "img": "kapuzenumhang.webp",
+      "quality": "modest",
+      "price": {
+        "value": 2,
+        "denomination": "gp"
+      },
+      "weight": 3,
+      "itemType": "equipment",
+      "name": {
+        "de": "Kapuzenumhang",
+        "en": "Hooded Cloak"
+      },
+      "description": {
+        "de": "Vom Schneider aus anthrazitfarbener Wolle genäht, mit tiefer Kapuze und schlichter Eisenspange. Der Umhang jedes Reisenden, der nicht erkannt werden will.",
+        "en": "Sewn by the tailor from charcoal wool, with a deep hood and a plain iron clasp. The cloak of every traveller who would rather not be recognised."
+      },
+      "slot": "cloak"
+    },
+    {
+      "key": "reitermantel",
+      "folder": "cloaks",
+      "img": "reitermantel.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 8,
+        "denomination": "gp"
+      },
+      "weight": 5,
+      "itemType": "equipment",
+      "name": {
+        "de": "Reitermantel",
+        "en": "Riding Coat"
+      },
+      "description": {
+        "de": "Vom Sattlerschneider mit geschlitztem Rücken geschnitten, damit er im Sattel nicht spannt, mit Messingknöpfen und hohem Kragen. Ein Mantel für lange Tage auf der Straße.",
+        "en": "Cut by the saddler-tailor with a split back so it does not pull in the saddle, with brass buttons and a high collar. A coat for long days on the road."
+      },
+      "slot": "cloak"
+    },
+    {
+      "key": "pelzmantel",
+      "folder": "cloaks",
+      "img": "pelzmantel.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 30,
+        "denomination": "gp"
+      },
+      "weight": 8,
+      "itemType": "equipment",
+      "name": {
+        "de": "Pelzmantel",
+        "en": "Fur Coat"
+      },
+      "description": {
+        "de": "Von Kürschnern des Nordens aus silbergrauen Wolfsfellen genäht, mit breitem Pelzkragen und Lederbändern. Darin übersteht man Nächte, in denen das Bier gefriert.",
+        "en": "Sewn by northern furriers from silver-grey wolf pelts, with a broad fur collar and leather ties. In it you survive nights when the beer freezes."
+      },
+      "slot": "cloak",
+      "effect": {
+        "name": {
+          "de": "Wolfspelz",
+          "en": "Wolf Pelt"
+        },
+        "text": {
+          "de": "Solange angezogen: 1 Kälteschaden weniger pro Treffer.",
+          "en": "While worn: you take 1 less Cold damage from each hit."
+        },
+        "changes": [
+          {
+            "key": "system.traits.dm.amount.cold",
+            "type": "add",
+            "value": "-1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "samtmantel",
+      "folder": "cloaks",
+      "img": "samtmantel.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 50,
+        "denomination": "gp"
+      },
+      "weight": 5,
+      "itemType": "equipment",
+      "name": {
+        "de": "Samtmantel",
+        "en": "Velvet Mantle"
+      },
+      "description": {
+        "de": "Vom Hofschneider aus tiefviolettem Samt gefertigt, mit Hermelinbesatz und einer goldenen Kette als Verschluss. Wer ihn trägt, betritt einen Raum und wird erwartet.",
+        "en": "Made by the court tailor from deep violet velvet, trimmed with ermine and fastened with a golden chain. Whoever wears it enters a room and is expected."
+      },
+      "slot": "cloak",
+      "effect": {
+        "name": {
+          "de": "Erhabene Erscheinung",
+          "en": "Noble Bearing"
+        },
+        "text": {
+          "de": "Solange angezogen: Überzeugen +1.",
+          "en": "While worn: +1 to Persuasion."
+        },
+        "changes": [
+          {
+            "key": "system.skills.per.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "strohhut",
+      "folder": "headwear",
+      "img": "strohhut.webp",
+      "quality": "poor",
+      "price": {
+        "value": 1,
+        "denomination": "sp"
+      },
+      "weight": 0.5,
+      "itemType": "equipment",
+      "name": {
+        "de": "Strohhut",
+        "en": "Straw Hat"
+      },
+      "description": {
+        "de": "Von Bauernkindern im Winter aus Roggenstroh geflochten. Franst am Rand, hält aber die Sonne vom Nacken.",
+        "en": "Woven from rye straw by farm children over the winter. Frayed at the brim, but it keeps the sun off your neck."
+      },
+      "slot": "head"
+    },
+    {
+      "key": "wollmuetze",
+      "folder": "headwear",
+      "img": "wollmuetze.webp",
+      "quality": "poor",
+      "price": {
+        "value": 2,
+        "denomination": "sp"
+      },
+      "weight": 0.5,
+      "itemType": "equipment",
+      "name": {
+        "de": "Wollmütze",
+        "en": "Wool Cap"
+      },
+      "description": {
+        "de": "Von einer Großmutter aus rostroter Wolle gestrickt, mit Bommel, den keiner wollte und alle behalten. Kratzt, wärmt, fertig.",
+        "en": "Knitted by a grandmother from rust-red wool, with a pompom nobody wanted and everybody keeps. Scratchy, warm, done."
+      },
+      "slot": "head"
+    },
+    {
+      "key": "pelzmuetze",
+      "folder": "headwear",
+      "img": "pelzmuetze.webp",
+      "quality": "modest",
+      "price": {
+        "value": 5,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "itemType": "equipment",
+      "name": {
+        "de": "Pelzmütze",
+        "en": "Fur Hat"
+      },
+      "description": {
+        "de": "Von Fallenstellern aus Biberfell genäht, mit Ohrenklappen, die man hochbinden kann. Sieht wichtig aus und ist es im Winter auch.",
+        "en": "Sewn by trappers from beaver fur, with ear flaps you can tie up. Looks important, and in winter it is."
+      },
+      "slot": "head"
+    },
+    {
+      "key": "gelehrtenbarett",
+      "folder": "headwear",
+      "img": "gelehrtenbarett.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 20,
+        "denomination": "gp"
+      },
+      "weight": 0.5,
+      "itemType": "equipment",
+      "name": {
+        "de": "Gelehrtenbarett",
+        "en": "Scholar's Beret"
+      },
+      "description": {
+        "de": "Vom Stadtschneider aus schwarzem Samt gefertigt, mit einer kleinen Silbernadel, wie es die Gelehrten der Akademien tragen. Macht niemanden klüger, aber alle sehen einen so an.",
+        "en": "Made by the town tailor from black velvet, with a small silver pin, as worn by the scholars of the academies. It makes no one cleverer, but everyone looks at you as if it did."
+      },
+      "slot": "head"
+    },
+    {
+      "key": "federhut",
+      "folder": "headwear",
+      "img": "federhut.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 20,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "itemType": "equipment",
+      "name": {
+        "de": "Federhut",
+        "en": "Plumed Hat"
+      },
+      "description": {
+        "de": "Vom Hutmacher aus grünem Filz geformt, mit einer Feder, so lang, dass sie in Türrahmen hängen bleibt. Ein Hut für Leute, die gesehen und gehört werden wollen.",
+        "en": "Shaped by the milliner from green felt, with a feather so long it catches in doorframes. A hat for people who want to be seen and heard."
+      },
+      "slot": "head",
+      "effect": {
+        "name": {
+          "de": "Bühnenpräsenz",
+          "en": "Stage Presence"
+        },
+        "text": {
+          "de": "Solange angezogen: Auftreten +1.",
+          "en": "While worn: +1 to Performance."
+        },
+        "changes": [
+          {
+            "key": "system.skills.prf.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "seidenschleier",
+      "folder": "headwear",
+      "img": "seidenschleier.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 30,
+        "denomination": "gp"
+      },
+      "weight": 0.25,
+      "itemType": "equipment",
+      "name": {
+        "de": "Seidenschleier",
+        "en": "Silk Veil"
+      },
+      "description": {
+        "de": "Von Seidenwebern aus elfenbeinfarbener, fast durchsichtiger Seide gewebt und an einem schmalen Silberreif befestigt. Wer dahinter steht, sieht jede Regung, ohne dass man seine eigene sieht.",
+        "en": "Woven by silk weavers from ivory, almost transparent silk and fixed to a slender silver circlet. Whoever stands behind it sees every flicker of emotion without showing their own."
+      },
+      "slot": "head",
+      "effect": {
+        "name": {
+          "de": "Verhüllter Blick",
+          "en": "Veiled Gaze"
+        },
+        "text": {
+          "de": "Solange angezogen: Motiv erkennen +1.",
+          "en": "While worn: +1 to Insight."
+        },
+        "changes": [
+          {
+            "key": "system.skills.ins.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "arbeitshandschuhe",
+      "folder": "hands",
+      "img": "arbeitshandschuhe.webp",
+      "quality": "poor",
+      "price": {
+        "value": 5,
+        "denomination": "sp"
+      },
+      "weight": 0.5,
+      "itemType": "equipment",
+      "name": {
+        "de": "Arbeitshandschuhe",
+        "en": "Work Gloves"
+      },
+      "description": {
+        "de": "Vom Gerber aus dickem Rindsleder genäht, an den Fingerkuppen schon mehrfach geflickt. Für Dornen, Seile und heiße Töpfe.",
+        "en": "Sewn by the tanner from thick cowhide, the fingertips patched more than once. For thorns, ropes and hot pots."
+      },
+      "slot": "hands"
+    },
+    {
+      "key": "faeustlinge",
+      "folder": "hands",
+      "img": "faeustlinge.webp",
+      "quality": "modest",
+      "price": {
+        "value": 1,
+        "denomination": "gp"
+      },
+      "weight": 0.5,
+      "itemType": "equipment",
+      "name": {
+        "de": "Fäustlinge",
+        "en": "Mittens"
+      },
+      "description": {
+        "de": "Von Hirtenfrauen aus doppelter Wolle gestrickt, rot und weiß, mit Schneeflockenmuster und einer Schnur, damit keiner verloren geht.",
+        "en": "Knitted by shepherd women from double wool, red and white, with a snowflake pattern and a string so that neither gets lost."
+      },
+      "slot": "hands"
+    },
+    {
+      "key": "feine-lederhandschuhe",
+      "folder": "hands",
+      "img": "feine-lederhandschuhe.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 25,
+        "denomination": "gp"
+      },
+      "weight": 0.25,
+      "itemType": "equipment",
+      "name": {
+        "de": "Feine Lederhandschuhe",
+        "en": "Fine Leather Gloves"
+      },
+      "description": {
+        "de": "Vom Handschuhmacher aus hauchdünnem Ziegenleder gefertigt, mit Silbernaht und einem Perlknopf am Handgelenk. So eng, dass man darin eine Münze im Dunkeln ertastet.",
+        "en": "Made by the glover from paper-thin kidskin, with silver stitching and a pearl button at the wrist. So snug you can feel a coin in the dark."
+      },
+      "slot": "hands",
+      "effect": {
+        "name": {
+          "de": "Feines Gespür",
+          "en": "Fine Touch"
+        },
+        "text": {
+          "de": "Solange angezogen: Fingerfertigkeit +1.",
+          "en": "While worn: +1 to Sleight of Hand."
+        },
+        "changes": [
+          {
+            "key": "system.skills.slt.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "kletterhandschuhe",
+      "folder": "hands",
+      "img": "kletterhandschuhe.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 25,
+        "denomination": "gp"
+      },
+      "weight": 0.5,
+      "itemType": "equipment",
+      "name": {
+        "de": "Kletterhandschuhe",
+        "en": "Climbing Gloves"
+      },
+      "description": {
+        "de": "Von Bergführern aus rauem Wildleder genäht, fingerlos und mit griffigen Lederflecken in der Handfläche. Halten an Fels, Seil und Fensterbrett.",
+        "en": "Sewn by mountain guides from rough suede, fingerless, with grippy leather patches on the palms. They hold on rock, rope and window ledge."
+      },
+      "slot": "hands",
+      "effect": {
+        "name": {
+          "de": "Fester Griff",
+          "en": "Firm Grip"
+        },
+        "text": {
+          "de": "Solange angezogen: Athletik +1.",
+          "en": "While worn: +1 to Athletics."
+        },
+        "changes": [
+          {
+            "key": "system.skills.ath.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "breiter-lederguertel",
+      "folder": "hands",
+      "img": "breiter-lederguertel.webp",
+      "quality": "modest",
+      "price": {
+        "value": 1,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "itemType": "equipment",
+      "name": {
+        "de": "Breiter Ledergürtel",
+        "en": "Broad Leather Belt"
+      },
+      "description": {
+        "de": "Vom Sattler aus einem Stück Rückenleder geschnitten, mit schlichter Eisenschnalle. Trägt Schwert, Beutel und Bauch zuverlässig.",
+        "en": "Cut by the saddler from a single piece of back leather, with a plain iron buckle. Reliably carries sword, purse and belly."
+      },
+      "slot": "belt"
+    },
+    {
+      "key": "prunkguertel",
+      "folder": "hands",
+      "img": "prunkguertel.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 40,
+        "denomination": "gp"
+      },
+      "weight": 2,
+      "itemType": "equipment",
+      "name": {
+        "de": "Prunkgürtel",
+        "en": "Ornate Belt"
+      },
+      "description": {
+        "de": "Vom Goldschmied und Gürtler gemeinsam gefertigt, aus dunkelrotem Leder mit schweren Goldplatten und einer Löwenkopfschnalle. Ein Gürtel, bei dem Wachen unwillkürlich Haltung annehmen.",
+        "en": "Made jointly by goldsmith and beltmaker from dark red leather with heavy gold plates and a lion-head buckle. A belt that makes guards stand to attention without thinking."
+      },
+      "slot": "belt",
+      "effect": {
+        "name": {
+          "de": "Gebieterisch",
+          "en": "Commanding"
+        },
+        "text": {
+          "de": "Solange angezogen: Einschüchtern +1.",
+          "en": "While worn: +1 to Intimidation."
+        },
+        "changes": [
+          {
+            "key": "system.skills.itm.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "holzschuhe",
+      "folder": "footwear",
+      "img": "holzschuhe.webp",
+      "quality": "poor",
+      "price": {
+        "value": 2,
+        "denomination": "sp"
+      },
+      "weight": 2,
+      "itemType": "equipment",
+      "name": {
+        "de": "Holzschuhe",
+        "en": "Clogs"
+      },
+      "description": {
+        "de": "Vom Dorfschnitzer aus Pappelholz gehöhlt. Klappern auf jedem Pflaster, halten aber Mist und Matsch draußen.",
+        "en": "Hollowed out of poplar wood by the village carver. They clatter on every cobblestone, but keep out muck and mud."
+      },
+      "slot": "feet"
+    },
+    {
+      "key": "bauernstiefel",
+      "folder": "footwear",
+      "img": "bauernstiefel.webp",
+      "quality": "modest",
+      "price": {
+        "value": 1,
+        "denomination": "gp"
+      },
+      "weight": 3,
+      "itemType": "equipment",
+      "name": {
+        "de": "Bauernstiefel",
+        "en": "Farmer's Boots"
+      },
+      "description": {
+        "de": "Vom Flickschuster aus grobem Leder genäht, mit Schnürung und Schlamm, der nie ganz abgeht. Für Feld, Hof und Feldweg.",
+        "en": "Sewn by the cobbler from rough leather, laced, with mud that never quite comes off. For field, farmyard and dirt road."
+      },
+      "slot": "feet"
+    },
+    {
+      "key": "wanderstiefel",
+      "folder": "footwear",
+      "img": "wanderstiefel.webp",
+      "quality": "modest",
+      "price": {
+        "value": 5,
+        "denomination": "gp"
+      },
+      "weight": 3,
+      "itemType": "equipment",
+      "name": {
+        "de": "Wanderstiefel",
+        "en": "Hiking Boots"
+      },
+      "description": {
+        "de": "Von Schustern an der Handelsstraße mit doppelter Sohle und Schnallenriemen gefertigt. Nach drei Tagen eingelaufen, danach für tausend Meilen gut.",
+        "en": "Made by cobblers along the trade road with double soles and buckle straps. Broken in after three days, good for a thousand miles thereafter."
+      },
+      "slot": "feet"
+    },
+    {
+      "key": "schleichschuhe",
+      "folder": "footwear",
+      "img": "schleichschuhe.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 25,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "itemType": "equipment",
+      "name": {
+        "de": "Weiche Schleichschuhe",
+        "en": "Soft Creeping Shoes"
+      },
+      "description": {
+        "de": "Von einem Schuster gefertigt, der keine Fragen stellt, aus grauem Wildleder mit dünnen Filzsohlen. Man hört sie nicht einmal auf knarrenden Dielen.",
+        "en": "Made by a cobbler who asks no questions, from grey suede with thin felt soles. You cannot hear them even on creaking floorboards."
+      },
+      "slot": "feet",
+      "effect": {
+        "name": {
+          "de": "Lautlos",
+          "en": "Silent Steps"
+        },
+        "text": {
+          "de": "Solange angezogen: Heimlichkeit +1.",
+          "en": "While worn: +1 to Stealth."
+        },
+        "changes": [
+          {
+            "key": "system.skills.ste.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "reitstiefel",
+      "folder": "footwear",
+      "img": "reitstiefel.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 15,
+        "denomination": "gp"
+      },
+      "weight": 4,
+      "itemType": "equipment",
+      "name": {
+        "de": "Reitstiefel",
+        "en": "Riding Boots"
+      },
+      "description": {
+        "de": "Vom Stiefelmacher aus schwarz poliertem Leder bis übers Knie gezogen, mit kleinen Messingsporen. Halten im Steigbügel und auf dem Parkett.",
+        "en": "Made by the bootmaker from polished black leather reaching above the knee, with small brass spurs. They hold in the stirrup and on the dance floor."
+      },
+      "slot": "feet"
+    },
+    {
+      "key": "schnallenschuhe",
+      "folder": "footwear",
+      "img": "schnallenschuhe.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 30,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "itemType": "equipment",
+      "name": {
+        "de": "Schnallenschuhe",
+        "en": "Buckled Shoes"
+      },
+      "description": {
+        "de": "Vom Hofschuster aus weinrotem Kalbsleder gefertigt, mit Absatz und großen Silberschnallen. Nicht für Wege gemacht, sondern für Säle.",
+        "en": "Made by the court cobbler from wine-red calfskin, with heels and large silver buckles. Made not for roads, but for halls."
+      },
+      "slot": "feet"
+    },
+    {
+      "key": "guertelbeutel",
+      "folder": "bags",
+      "img": "guertelbeutel.webp",
+      "quality": "modest",
+      "price": {
+        "value": 5,
+        "denomination": "sp"
+      },
+      "weight": 0.5,
+      "itemType": "container",
+      "name": {
+        "de": "Gürtelbeutel",
+        "en": "Belt Pouch"
+      },
+      "description": {
+        "de": "Vom Sattler aus festem Leder genäht, mit Klappe und Messingdruckknopf. Für Münzen, Kreide und den Kram, den man sofort braucht.",
+        "en": "Sewn by the saddler from sturdy leather, with a flap and a brass snap. For coins, chalk and the odds and ends you need right away."
+      },
+      "capacity": {
+        "weight": 6
+      }
+    },
+    {
+      "key": "umhaengetasche",
+      "folder": "bags",
+      "img": "umhaengetasche.webp",
+      "quality": "modest",
+      "price": {
+        "value": 1,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "itemType": "container",
+      "name": {
+        "de": "Umhängetasche",
+        "en": "Shoulder Satchel"
+      },
+      "description": {
+        "de": "Von Taschnern aus Segeltuch mit Lederbesatz gefertigt, mit Schnallenklappe und langem Riemen. Passt quer über jede Schulter.",
+        "en": "Made by bagmakers from canvas trimmed with leather, with a buckled flap and a long strap. Fits across any shoulder."
+      },
+      "capacity": {
+        "weight": 20
+      }
+    },
+    {
+      "key": "seesack",
+      "folder": "bags",
+      "img": "seesack.webp",
+      "quality": "modest",
+      "price": {
+        "value": 1,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "itemType": "container",
+      "name": {
+        "de": "Seesack",
+        "en": "Sea Bag"
+      },
+      "description": {
+        "de": "Von Hafensegelmachern aus geteertem Segeltuch genäht, mit Zugseil und Schultergurt. Schluckt alles, gibt es aber nur widerwillig wieder her.",
+        "en": "Sewn by harbour sailmakers from tarred canvas, with a drawstring and shoulder strap. Swallows everything, but gives it back only grudgingly."
+      },
+      "capacity": {
+        "weight": 45
+      }
+    },
+    {
+      "key": "kraeutertasche",
+      "folder": "bags",
+      "img": "kraeutertasche.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 2,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "itemType": "container",
+      "name": {
+        "de": "Kräutertasche mit Fächern",
+        "en": "Herbalist's Roll"
+      },
+      "description": {
+        "de": "Von Kräuterhändlern entworfen und vom Sattler genäht: eine Rolltasche aus Leder mit Fächern für Fläschchen, Dosen und Bündel. Nichts klirrt, nichts bricht.",
+        "en": "Designed by herbalists and sewn by the saddler: a leather roll with slots for vials, tins and bundles. Nothing rattles, nothing breaks."
+      },
+      "capacity": {
+        "weight": 5
+      }
+    },
+    {
+      "key": "dokumentenrolle",
+      "folder": "bags",
+      "img": "dokumentenrolle.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 1,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "itemType": "container",
+      "name": {
+        "de": "Dokumentenrolle",
+        "en": "Document Case"
+      },
+      "description": {
+        "de": "Vom Buchbinder aus gehärtetem Leder geformt, mit Messingkappe und Tragriemen. Hält Regen und neugierige Finger fern.",
+        "en": "Shaped by the bookbinder from hardened leather, with a brass cap and carrying strap. Keeps out rain and curious fingers."
+      },
+      "capacity": {
+        "count": 10
+      }
+    },
+    {
+      "key": "geheimtasche",
+      "folder": "bags",
+      "img": "geheimtasche.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 5,
+        "denomination": "gp"
+      },
+      "weight": 0,
+      "itemType": "container",
+      "name": {
+        "de": "Geheimtasche im Futter",
+        "en": "Hidden Lining Pocket"
+      },
+      "description": {
+        "de": "Vom Schneider unsichtbar ins Mantelfutter genäht, aus glatter Seide, nur von innen erreichbar. Für den Brief, den Schlüssel oder die Münze, die niemand finden soll.",
+        "en": "Sewn invisibly into a coat's lining by the tailor, of smooth silk, reachable only from inside. For the letter, the key or the coin no one should find."
+      },
+      "capacity": {
+        "weight": 1
+      }
+    }
+  ]
+}

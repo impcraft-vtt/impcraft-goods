@@ -9,6 +9,9 @@
     },
     "Warnings": {
       "ApplyFailed": "Impcraft · Waren: Der Effekt konnte nicht automatisch angewendet werden. Bitte über „Anwenden“ im Chat vergeben."
+    },
+    "Notifications": {
+      "SlotSwap": "{item} angezogen – {others} wurde dafür ausgezogen."
     }
   }
 }

@@ -53,18 +53,6 @@
       "description": {
         "de": "Von Kräuterfrauen aus getrockneter Baldrianwurzel aufgebrüht, die riecht wie ein alter Socken und trotzdem wirkt. Bitter, erdig, und schon nach dem halben Becher wird der Kopf schwer.",
         "en": "Brewed by herb-wives from dried valerian root that smells like an old sock and works all the same. Bitter, earthy, and halfway through the cup your head grows heavy."
-      },
-      "effect": {
-        "name": {
-          "de": "Tiefschlaf",
-          "en": "Deep Sleep"
-        },
-        "text": {
-          "de": "Wer innerhalb einer Stunde eine lange Rast beginnt, schläft sofort ein und erhält am Ende 1 zusätzlichen Trefferwürfel zurück.",
-          "en": "If you begin a long rest within 1 hour, you fall asleep at once and regain 1 additional Hit Die at its end."
-        },
-        "hours": 1,
-        "changes": []
       }
     },
     {
@@ -129,18 +117,6 @@
       "description": {
         "de": "Von Dorfheilern aus Weidenrinde und Hagebutten gekocht und in einem Tonbecher gereicht, der schon viele Kranke gesehen hat. Schmeckt nach Holz und Medizin und nach nichts, was man freiwillig trinken würde.",
         "en": "Boiled by village healers from willow bark and rosehips and handed over in a clay cup that has seen many sick folk. Tastes of wood and medicine and of nothing you would drink willingly."
-      },
-      "effect": {
-        "name": {
-          "de": "Abwehrkräfte",
-          "en": "Fortified"
-        },
-        "text": {
-          "de": "8 Stunden lang Vorteil bei Rettungswürfen gegen Krankheiten.",
-          "en": "Advantage on saving throws against disease for 8 hours."
-        },
-        "hours": 8,
-        "changes": []
       }
     },
     {
@@ -417,11 +393,17 @@
           "en": "Greased Up"
         },
         "text": {
-          "de": "8 Stunden lang Vorteil bei Rettungswürfen gegen extreme Kälte.",
-          "en": "Advantage on saving throws against extreme cold for 8 hours."
+          "de": "8 Stunden lang 1 Kälteschaden weniger pro Treffer.",
+          "en": "For 8 hours, you take 1 less Cold damage from each hit."
         },
         "hours": 8,
-        "changes": []
+        "changes": [
+          {
+            "key": "system.traits.dm.amount.cold",
+            "type": "add",
+            "value": "-1"
+          }
+        ]
       }
     },
     {
@@ -430,8 +412,8 @@
       "img": "hornhautbalsam.webp",
       "quality": "comfortable",
       "price": {
-        "value": 2,
-        "denomination": "gp"
+        "value": 5,
+        "denomination": "sp"
       },
       "weight": 0.25,
       "properties": [],
@@ -446,18 +428,6 @@
       },
       "activity": {
         "verb": "apply"
-      },
-      "effect": {
-        "name": {
-          "de": "Eisenfüße",
-          "en": "Iron Feet"
-        },
-        "text": {
-          "de": "24 Stunden lang Vorteil bei Konstitutionsrettungswürfen gegen Erschöpfung durch Gewaltmärsche.",
-          "en": "Advantage on Constitution saving throws against exhaustion from forced marches for 24 hours."
-        },
-        "hours": 24,
-        "changes": []
       }
     },
     {
@@ -527,11 +497,17 @@
           "en": "Bitter Ward"
         },
         "text": {
-          "de": "1 Stunde lang +2 auf Rettungswürfe gegen Gift.",
-          "en": "+2 to saving throws against poison for 1 hour."
+          "de": "1 Stunde lang 2 Giftschaden weniger pro Treffer.",
+          "en": "For 1 hour, you take 2 less Poison damage from each hit."
         },
         "hours": 1,
-        "changes": []
+        "changes": [
+          {
+            "key": "system.traits.dm.amount.poison",
+            "type": "add",
+            "value": "-2"
+          }
+        ]
       }
     },
     {
@@ -597,11 +573,17 @@
           "en": "Ray of Hope"
         },
         "text": {
-          "de": "1 Stunde lang Vorteil bei Rettungswürfen gegen den Zustand Verängstigt.",
-          "en": "Advantage on saving throws against being frightened for 1 hour."
+          "de": "1 Stunde lang +1 auf Weisheitsrettungswürfe.",
+          "en": "+1 to Wisdom saving throws for 1 hour."
         },
         "hours": 1,
-        "changes": []
+        "changes": [
+          {
+            "key": "system.abilities.wis.save.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          }
+        ]
       }
     },
     {
@@ -790,19 +772,21 @@
         "en": "Packed into linen by village healers from crushed plantain and chamomile, damp and cool on the skin. A home remedy that works because Grandmother always did it that way."
       },
       "activity": {
-        "verb": "bind"
+        "verb": "bind",
+        "heal": {
+          "number": 1,
+          "denomination": 4
+        }
       },
-      "effect": {
+      "note": {
         "name": {
-          "de": "Schnelle Erholung",
-          "en": "Quick Recovery"
+          "de": "Heilung",
+          "en": "Healing"
         },
         "text": {
-          "de": "Bei der nächsten kurzen Rast (innerhalb von 8 Stunden) heilt jeder ausgegebene Trefferwürfel 2 TP zusätzlich.",
-          "en": "During your next Short Rest (within 8 hours), each Hit Die you spend restores 2 additional Hit Points."
-        },
-        "hours": 8,
-        "changes": []
+          "de": "Heilt 1W4 Trefferpunkte.",
+          "en": "Restores 1d4 Hit Points."
+        }
       }
     },
     {
@@ -827,18 +811,6 @@
       },
       "activity": {
         "verb": "bind"
-      },
-      "effect": {
-        "name": {
-          "de": "Gekühlt",
-          "en": "Cooled"
-        },
-        "text": {
-          "de": "8 Stunden lang Vorteil bei Rettungswürfen gegen extreme Hitze.",
-          "en": "Advantage on saving throws against extreme heat for 8 hours."
-        },
-        "hours": 8,
-        "changes": []
       }
     },
     {
@@ -889,8 +861,8 @@
       "img": "beinwell-schiene.webp",
       "quality": "comfortable",
       "price": {
-        "value": 2,
-        "denomination": "gp"
+        "value": 5,
+        "denomination": "sp"
       },
       "weight": 1,
       "properties": [],
@@ -905,16 +877,6 @@
       },
       "activity": {
         "verb": "bind"
-      },
-      "note": {
-        "name": {
-          "de": "Knochenkraut",
-          "en": "Knitbone"
-        },
-        "text": {
-          "de": "Eine gebrochene Gliedmaße oder eine vergleichbare Verletzung heilt doppelt so schnell (nach SL).",
-          "en": "A broken limb or similar injury heals twice as fast (at the GM's discretion)."
-        }
       }
     },
     {
@@ -977,18 +939,6 @@
       },
       "activity": {
         "verb": "light"
-      },
-      "effect": {
-        "name": {
-          "de": "Insektenfrei",
-          "en": "Bug-Free"
-        },
-        "text": {
-          "de": "8 Stunden lang wird das Lager nicht von Mücken und Ungeziefer geplagt; Vorteil bei Rettungswürfen gegen von Insekten übertragene Krankheiten.",
-          "en": "For 8 hours, the camp is not plagued by midges and vermin; advantage on saving throws against insect-borne diseases."
-        },
-        "hours": 8,
-        "changes": []
       }
     },
     {
@@ -1055,18 +1005,6 @@
       },
       "activity": {
         "verb": "use"
-      },
-      "effect": {
-        "name": {
-          "de": "Sanfter Schlaf",
-          "en": "Gentle Sleep"
-        },
-        "text": {
-          "de": "Während der nächsten langen Rast (innerhalb von 8 Stunden) Vorteil bei Rettungswürfen gegen Effekte, die Schlaf oder Träume stören.",
-          "en": "During your next Long Rest (within 8 hours), advantage on saving throws against effects that disturb sleep or dreams."
-        },
-        "hours": 8,
-        "changes": []
       }
     },
     {
@@ -1098,11 +1036,17 @@
           "en": "Scentless"
         },
         "text": {
-          "de": "8 Stunden lang Vorteil bei Heimlichkeitswürfen gegen Kreaturen, die über den Geruch aufspüren.",
-          "en": "Advantage on Stealth checks against creatures that track by scent for 8 hours."
+          "de": "8 Stunden lang Heimlichkeit +1.",
+          "en": "+1 to Stealth for 8 hours."
         },
         "hours": 8,
-        "changes": []
+        "changes": [
+          {
+            "key": "system.skills.ste.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          }
+        ]
       }
     },
     {
@@ -1132,7 +1076,7 @@
       "img": "wolfsbann-duftbeutel.webp",
       "quality": "wealthy",
       "price": {
-        "value": 5,
+        "value": 1,
         "denomination": "gp"
       },
       "weight": 0.25,
@@ -1148,18 +1092,6 @@
       },
       "activity": {
         "verb": "use"
-      },
-      "effect": {
-        "name": {
-          "de": "Mondschutz",
-          "en": "Moonward"
-        },
-        "text": {
-          "de": "24 Stunden lang Vorteil bei Rettungswürfen gegen den Fluch der Lykanthropie.",
-          "en": "Advantage on saving throws against the curse of lycanthropy for 24 hours."
-        },
-        "hours": 24,
-        "changes": []
       }
     }
   ]
