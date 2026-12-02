@@ -1,4 +1,4 @@
-# Impcraft Goods
+# Impcraft · Waren (impcraft-goods)
 
 Waren und Vorräte für **Foundry VTT V14** und **dnd5e 6.1+**: Speisen, Getränke und später weitere Händlerwaren, auf Deutsch und Englisch.
 
