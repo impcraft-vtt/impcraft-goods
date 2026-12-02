@@ -1,0 +1,404 @@
+{
+  "pack": "general",
+  "label": {
+    "de": "Gemischtwaren",
+    "en": "General Store"
+  },
+  "folders": {
+    "provisions": {
+      "de": "Proviant",
+      "en": "Provisions",
+      "sort": 100
+    },
+    "gear": {
+      "de": "Reiseausrüstung",
+      "en": "Travel Gear",
+      "sort": 200
+    },
+    "daily": {
+      "de": "Alltag",
+      "en": "Everyday",
+      "sort": 300
+    },
+    "curios": {
+      "de": "Kurioses",
+      "en": "Curiosities",
+      "sort": 400
+    }
+  },
+  "items": [
+    {
+      "key": "halblings-reiseproviant",
+      "folder": "provisions",
+      "img": "halblings-reiseproviant.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 1,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "name": {
+        "de": "Halblings-Reiseproviant",
+        "en": "Halfling Travel Rations"
+      },
+      "description": {
+        "de": "Von Halblingsmüttern für lange Wege eingepackt: Schinken, Hartkäse, Apfelringe und ein Stück Rosinenbrot, alles in ein kariertes Tuch geknotet. Wer das isst, fühlt sich wie zu Hause.",
+        "en": "Packed by halfling mothers for long roads: ham, hard cheese, apple rings and a slice of raisin bread, all knotted into a checked cloth. Whoever eats it feels at home."
+      },
+      "properties": [
+        "nutritious"
+      ],
+      "activity": {
+        "verb": "eat",
+        "self": true,
+        "heal": {
+          "number": 1,
+          "denomination": 4,
+          "types": [
+            "temphp"
+          ],
+          "text": {
+            "de": "Beim Essen 1W4 temporäre Trefferpunkte.",
+            "en": "Gain 1d4 temporary hit points when eaten."
+          }
+        }
+      },
+      "note": {
+        "name": {
+          "de": "Gestärkt",
+          "en": "Fortified"
+        },
+        "text": {
+          "de": "Beim Essen 1W4 temporäre Trefferpunkte.",
+          "en": "Gain 1d4 temporary hit points when eaten."
+        }
+      }
+    },
+    {
+      "key": "zwergisches-steinbrot",
+      "folder": "provisions",
+      "img": "zwergisches-steinbrot.webp",
+      "quality": "modest",
+      "price": {
+        "value": 5,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "name": {
+        "de": "Zwergisches Steinbrot",
+        "en": "Dwarven Stonebread"
+      },
+      "description": {
+        "de": "Von zwergischen Bäckern aus Roggen und Gerste doppelt gebacken, hart wie Granit und ein Jahr haltbar. Man bricht es mit dem Axtrücken und weicht es in Bier ein.",
+        "en": "Twice-baked by dwarven bakers from rye and barley, hard as granite and good for a year. You break it with the back of an axe and soak it in beer."
+      },
+      "properties": [
+        "nutritious"
+      ],
+      "activity": {
+        "verb": "eat"
+      }
+    },
+    {
+      "key": "elfischer-honigkuchen",
+      "folder": "provisions",
+      "img": "elfischer-honigkuchen.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 2,
+        "denomination": "gp"
+      },
+      "weight": 0.5,
+      "name": {
+        "de": "Elfischer Honigkuchen",
+        "en": "Elven Honey Cake"
+      },
+      "description": {
+        "de": "Von elfischen Bäckern aus Waldhonig, Mandeln und Quellwasser gebacken und in Ahornblätter gewickelt. Saftig genug, dass man dazu nichts trinken muss.",
+        "en": "Baked by elven bakers from forest honey, almonds and spring water and wrapped in maple leaves. Moist enough that you need nothing to drink with it."
+      },
+      "properties": [
+        "nutritious",
+        "hydrating"
+      ],
+      "activity": {
+        "verb": "eat"
+      }
+    },
+    {
+      "key": "elfisches-seidenseil",
+      "folder": "gear",
+      "img": "elfisches-seidenseil.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 10,
+        "denomination": "gp"
+      },
+      "weight": 2.5,
+      "name": {
+        "de": "Elfisches Seidenseil",
+        "en": "Elven Silk Rope"
+      },
+      "description": {
+        "de": "Von elfischen Seilern aus Spinnenseide und Flachs gedreht, 15 m lang. Halb so schwer wie Hanf, doppelt so geschmeidig.",
+        "en": "Twisted by elven ropemakers from spider silk and flax, 50 feet long. Half as heavy as hemp, twice as supple."
+      },
+      "itemType": "loot",
+      "feature": {
+        "de": "Halbes Gewicht eines normalen Seils.",
+        "en": "Half the weight of a normal rope."
+      }
+    },
+    {
+      "key": "halblings-packsack",
+      "folder": "gear",
+      "img": "halblings-packsack.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 5,
+        "denomination": "gp"
+      },
+      "weight": 5,
+      "name": {
+        "de": "Halblings-Packsack",
+        "en": "Halfling Pack"
+      },
+      "description": {
+        "de": "Von Halblingssattlern mit vielen Seitentaschen, Schlaufen für Pfanne und Schirm und einem Fach nur für Proviant genäht. Fasst erstaunlich viel.",
+        "en": "Sewn by halfling saddlers with many side pockets, loops for pan and umbrella and a compartment just for food. It holds a surprising amount."
+      },
+      "itemType": "container",
+      "capacity": {
+        "weight": 40
+      },
+      "feature": {
+        "de": "Fasst 40 statt 30 Pfund.",
+        "en": "Holds 40 lb instead of 30."
+      }
+    },
+    {
+      "key": "messingkompass",
+      "folder": "gear",
+      "img": "messingkompass.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 25,
+        "denomination": "gp"
+      },
+      "weight": 0.5,
+      "name": {
+        "de": "Messingkompass",
+        "en": "Brass Compass"
+      },
+      "description": {
+        "de": "Von gnomischen Feinmechanikern in ein Messinggehäuse mit Klappdeckel gesetzt, die Nadel aus magnetischem Eisenstein. Zeigt nach Norden, meistens jedenfalls.",
+        "en": "Set by gnomish instrument makers in a brass case with a hinged lid, the needle of lodestone. It points north, most of the time anyway."
+      },
+      "consumableType": "trinket",
+      "reusable": true,
+      "activity": {
+        "verb": "use"
+      },
+      "effect": {
+        "name": {
+          "de": "Kompass",
+          "en": "Compass"
+        },
+        "text": {
+          "de": "1 Stunde lang +2 auf Überlebenskunst.",
+          "en": "+2 to Survival checks for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.skills.sur.roll.bonus",
+            "type": "add",
+            "value": "+2"
+          }
+        ]
+      }
+    },
+    {
+      "key": "zwergische-grubenlampe",
+      "folder": "gear",
+      "img": "zwergische-grubenlampe.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 8,
+        "denomination": "gp"
+      },
+      "weight": 2,
+      "name": {
+        "de": "Zwergische Grubenlampe",
+        "en": "Dwarven Mine Lamp"
+      },
+      "description": {
+        "de": "Von zwergischen Bergleuten aus Eisen geschmiedet, mit Drahtkorb über dem Glas und Haken für den Gürtel. Übersteht einen Sturz in den Schacht, der Bergmann meistens nicht.",
+        "en": "Forged in iron by dwarven miners, with a wire cage over the glass and a belt hook. It survives a fall down the shaft; the miner usually doesn't."
+      },
+      "itemType": "loot"
+    },
+    {
+      "key": "kriegsbemalung",
+      "folder": "daily",
+      "img": "kriegsbemalung.webp",
+      "quality": "modest",
+      "price": {
+        "value": 5,
+        "denomination": "sp"
+      },
+      "weight": 0.1,
+      "name": {
+        "de": "Kriegsbemalung aus Waid",
+        "en": "Woad War Paint"
+      },
+      "description": {
+        "de": "Von Grenzlandstämmen aus Waid und Ruß angerührt, in einem Tontöpfchen. Blaue Streifen im Gesicht sagen mehr als jede Drohung.",
+        "en": "Mixed by borderland tribes from woad and soot, in a little clay pot. Blue stripes on the face say more than any threat."
+      },
+      "activity": {
+        "verb": "apply"
+      },
+      "consumableType": "trinket",
+      "effect": {
+        "name": {
+          "de": "Kriegsbemalung",
+          "en": "War Paint"
+        },
+        "text": {
+          "de": "8 Stunden lang +1 auf Einschüchtern.",
+          "en": "+1 to Intimidation checks for 8 hours."
+        },
+        "hours": 8,
+        "changes": [
+          {
+            "key": "system.skills.itm.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "halblings-pfeifenkraut",
+      "folder": "daily",
+      "img": "halblings-pfeifenkraut.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 1,
+        "denomination": "gp"
+      },
+      "weight": 0.1,
+      "name": {
+        "de": "Pfeifenkraut der Halblinge",
+        "en": "Halfling Pipeweed"
+      },
+      "description": {
+        "de": "Von Halblingsbauern in sonnigen Hanglagen gezogen und mit Apfelholz geräuchert, im Lederbeutel. Ein paar Züge, und die Welt wird ruhiger.",
+        "en": "Grown by halfling farmers on sunny slopes and smoked over applewood, in a leather pouch. A few puffs and the world grows calmer."
+      },
+      "activity": {
+        "verb": "smoke"
+      },
+      "consumableType": "trinket",
+      "effect": {
+        "name": {
+          "de": "Gelassenheit",
+          "en": "Calm"
+        },
+        "text": {
+          "de": "1 Stunde lang +1 auf Weisheitsrettungswürfe.",
+          "en": "+1 to Wisdom saving throws for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.abilities.wis.save.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "hasenpfote",
+      "folder": "curios",
+      "img": "hasenpfote.webp",
+      "quality": "poor",
+      "price": {
+        "value": 1,
+        "denomination": "sp"
+      },
+      "weight": 0,
+      "name": {
+        "de": "Glücks-Hasenpfote",
+        "en": "Lucky Rabbit's Foot"
+      },
+      "description": {
+        "de": "Von einem Wilderer an einen Lederriemen geknotet. Dem Hasen hat sie kein Glück gebracht.",
+        "en": "Knotted to a leather thong by a poacher. It brought the rabbit no luck."
+      },
+      "itemType": "loot"
+    },
+    {
+      "key": "grubenkanarienvogel",
+      "folder": "curios",
+      "img": "grubenkanarienvogel.webp",
+      "quality": "modest",
+      "price": {
+        "value": 5,
+        "denomination": "gp"
+      },
+      "weight": 2,
+      "name": {
+        "de": "Grubenkanarienvogel im Käfig",
+        "en": "Mine Canary in a Cage"
+      },
+      "description": {
+        "de": "Von zwergischen Bergleuten gezüchtet, in einem kleinen Messingkäfig. Singt, solange die Luft gut ist, und hört auf, wenn man laufen sollte.",
+        "en": "Bred by dwarven miners, in a little brass cage. It sings while the air is good and stops when you should run."
+      },
+      "itemType": "loot"
+    },
+    {
+      "key": "gnomisches-taschenwerkzeug",
+      "folder": "curios",
+      "img": "gnomisches-taschenwerkzeug.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 15,
+        "denomination": "gp"
+      },
+      "weight": 0.5,
+      "name": {
+        "de": "Gnomisches Taschenwerkzeug",
+        "en": "Gnomish Pocket Tool"
+      },
+      "description": {
+        "de": "Von gnomischen Tüftlern zusammengeklappt: Messer, Zange, Ahle, Korkenzieher und ein Werkzeug, dessen Zweck niemand kennt.",
+        "en": "Folded together by gnomish tinkerers: knife, pliers, awl, corkscrew and one tool whose purpose nobody knows."
+      },
+      "itemType": "loot"
+    },
+    {
+      "key": "spieluhr",
+      "folder": "curios",
+      "img": "spieluhr.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 30,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "name": {
+        "de": "Spieluhr mit Kurbel",
+        "en": "Music Box"
+      },
+      "description": {
+        "de": "Von einem Uhrmacher aus Nussbaum und Messing gebaut, mit tanzendem Paar auf dem Deckel. Spielt ein altes Wiegenlied, das jeder kennt und keiner benennen kann.",
+        "en": "Built by a clockmaker from walnut and brass, with a dancing couple on the lid. It plays an old lullaby everyone knows and no one can name."
+      },
+      "itemType": "loot"
+    }
+  ]
+}

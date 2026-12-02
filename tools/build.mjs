@@ -34,7 +34,8 @@ const VERBS = {
   light: { de: "Anzünden", en: "Light" },
   use: { de: "Benutzen", en: "Use" },
   read: { de: "Nachschlagen", en: "Consult" },
-  study: { de: "Studieren", en: "Study" }
+  study: { de: "Studieren", en: "Study" },
+  smoke: { de: "Rauchen", en: "Smoke" }
 };
 
 /** Stable 16-char Foundry id derived from a seed, so UUIDs survive rebuilds. */
@@ -133,13 +134,13 @@ function buildActivity(item, lang, effects) {
       ? { concentration: false, value: String(item.effect.hours), units: "hour", special: "", override: false }
       : { concentration: false, value: "", units: isHeal ? "inst" : "", special: "", override: false },
     effects: effects.map(e => ({ _id: e._id })),
-    range: { units: isHeal ? "touch" : "self", special: "", override: false },
+    range: { units: (isHeal && !act.self) ? "touch" : "self", special: "", override: false },
     target: {
       template: { count: "", contiguous: false, type: "", size: "", width: "", height: "", units: "" },
-      affects: isHeal
+      affects: (isHeal && !act.self)
         ? { count: "1", type: "creature", choice: false, special: "" }
         : { count: "", type: "self", choice: false, special: "" },
-      prompt: isHeal,
+      prompt: isHeal && !act.self,
       override: false
     },
     roll: { formula: "", name: "", prompt: false, visible: false },
@@ -149,7 +150,7 @@ function buildActivity(item, lang, effects) {
   if (isHeal) {
     activity.healing = {
       number: act.heal.number ?? null, denomination: act.heal.denomination ?? null, bonus: act.heal.bonus ?? "",
-      types: ["healing"], custom: { enabled: !!act.heal.formula, formula: act.heal.formula ?? "" },
+      types: act.heal.types ?? ["healing"], custom: { enabled: !!act.heal.formula, formula: act.heal.formula ?? "" },
       scaling: { mode: "", number: null, formula: "" }
     };
   }
