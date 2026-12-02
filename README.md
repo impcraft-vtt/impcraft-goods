@@ -6,7 +6,7 @@ Waren und Vorräte für **Foundry VTT V14** und **dnd5e 6.1+**: Speisen, Geträn
 
 | Kompendium | Inhalt |
 |---|---|
-| Taverne (Deutsch) / Tavern (English) | 8 Säfte, 8 Biere, 8 Hauptspeisen, 6 Eintöpfe |
+| Taverne (Deutsch) / Tavern (English) | 78 Waren: Frühstück, Vorspeisen, Suppen, Hauptspeisen, Eintöpfe, Nachspeisen, Abendbrot, Reiseproviant, Säfte, Biere, Weine, Brände (je 6–8) |
 | Kräuterhändler (Deutsch) / Herbalist (English) | je 6 Tees, Salben, Tinkturen, Umschläge, Räucherwerk |
 | Schneiderei (Deutsch) / Tailor (English) | je 6 Gewänder, Mäntel, Kopfbedeckungen, Handschuhe & Gürtel, Schuhwerk, Taschen |
 | Bogenmacher (Deutsch) / Bowyer (English) | je 5 Bögen, Armbrüste, Pfeile, Bolzen, Köcher |

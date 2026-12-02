@@ -24,6 +24,46 @@
       "de": "Eintöpfe",
       "en": "Stews",
       "sort": 400
+    },
+    "breakfast": {
+      "de": "Frühstück",
+      "en": "Breakfast",
+      "sort": 50
+    },
+    "starters": {
+      "de": "Vorspeisen",
+      "en": "Starters",
+      "sort": 250
+    },
+    "soups": {
+      "de": "Suppen",
+      "en": "Soups",
+      "sort": 350
+    },
+    "desserts": {
+      "de": "Nachspeisen",
+      "en": "Desserts",
+      "sort": 450
+    },
+    "travel": {
+      "de": "Wegzehrung",
+      "en": "Travel Fare",
+      "sort": 500
+    },
+    "supper": {
+      "de": "Abendbrot",
+      "en": "Supper",
+      "sort": 550
+    },
+    "wines": {
+      "de": "Weine",
+      "en": "Wines",
+      "sort": 220
+    },
+    "spirits": {
+      "de": "Spirituosen",
+      "en": "Spirits",
+      "sort": 240
     }
   },
   "items": [
@@ -892,6 +932,1369 @@
       "description": {
         "de": "Von den Köchen einer Jagdhütte aus Hirschschulter, Steinpilzen und Pfifferlingen geschmort, mit Wacholder, Thymian und einem großzügigen Schluck Rotwein. Dunkel, würzig und im Kupfertopf serviert, damit es bis zum letzten Löffel heiß bleibt.",
         "en": "Braised by the cooks of a hunting lodge from venison shoulder, porcini and chanterelles with juniper, thyme and a generous splash of red wine. Dark, savoury, served in a copper pot to stay hot to the last spoonful."
+      }
+    },
+    {
+      "key": "hirsebrei",
+      "folder": "breakfast",
+      "img": "hirsebrei.webp",
+      "quality": "poor",
+      "vessel": "wood",
+      "price": {
+        "value": 2,
+        "denomination": "cp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Hirsebrei mit Honig",
+        "en": "Millet Porridge with Honey"
+      },
+      "description": {
+        "de": "Von der Wirtin im großen Kessel über Nacht gequollen und morgens mit einem Löffel Honig gestreckt. Wärmt, füllt, schmeckt nach wenig.",
+        "en": "Left to swell overnight in the big kettle by the innkeeper's wife and stretched with a spoonful of honey in the morning. Warms, fills, tastes of little."
+      }
+    },
+    {
+      "key": "bauernfruehstueck",
+      "folder": "breakfast",
+      "img": "bauernfruehstueck.webp",
+      "quality": "modest",
+      "vessel": "wood",
+      "price": {
+        "value": 3,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Bauernfrühstück",
+        "en": "Farmer's Breakfast"
+      },
+      "description": {
+        "de": "Vom Koch in der Eisenpfanne gebraten: Speck, zwei Eier, Zwiebeln und ein Kanten Brot zum Auftunken. Für Leute, die heute noch ein Feld pflügen.",
+        "en": "Fried by the cook in an iron pan: bacon, two eggs, onions and a heel of bread for mopping up. For folk who still have a field to plough today."
+      }
+    },
+    {
+      "key": "halblings-pfannkuchen",
+      "folder": "breakfast",
+      "img": "halblings-pfannkuchen.webp",
+      "quality": "comfortable",
+      "vessel": "clay",
+      "price": {
+        "value": 5,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Halblings-Pfannkuchen mit Apfelmus",
+        "en": "Halfling Pancakes with Applesauce"
+      },
+      "description": {
+        "de": "Von Halblingsköchinnen dick und fluffig gebacken, dreifach gestapelt, mit warmem Apfelmus und einer Prise Zimt. Das zweite Frühstück gleich mit.",
+        "en": "Baked thick and fluffy by halfling cooks, stacked three high, with warm applesauce and a pinch of cinnamon. Second breakfast included."
+      }
+    },
+    {
+      "key": "grubenfruehstueck",
+      "folder": "breakfast",
+      "img": "grubenfruehstueck.webp",
+      "quality": "modest",
+      "vessel": "iron",
+      "price": {
+        "value": 4,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Zwergisches Grubenfrühstück",
+        "en": "Dwarven Pit Breakfast"
+      },
+      "description": {
+        "de": "Von zwergischen Wirten für die Frühschicht aufgetischt: Blutwurst, gebackene Bohnen, Schwarzbrot und ein Schluck Malzbier. Danach trägt man Erz bis Mittag.",
+        "en": "Served by dwarven innkeepers for the early shift: blood sausage, baked beans, black bread and a swig of malt beer. Afterwards you haul ore till noon."
+      },
+      "effect": {
+        "name": {
+          "de": "Grubenkraft",
+          "en": "Pit Strength"
+        },
+        "text": {
+          "de": "4 Stunden lang +1 auf Athletik.",
+          "en": "+1 to Athletics checks for 4 hours."
+        },
+        "hours": 4,
+        "changes": [
+          {
+            "key": "system.skills.ath.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "elfisches-morgenmahl",
+      "folder": "breakfast",
+      "img": "elfisches-morgenmahl.webp",
+      "quality": "wealthy",
+      "vessel": "silver",
+      "price": {
+        "value": 1,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Elfisches Morgenmahl",
+        "en": "Elven Morning Meal"
+      },
+      "description": {
+        "de": "Von elfischen Gastgebern auf Blättern angerichtet: Waldbeeren, Haselnusscreme, dünne Fladen und ein Becher Tau-Tee. Man steht danach auf, als wäre man nie müde gewesen.",
+        "en": "Arranged on leaves by elven hosts: forest berries, hazelnut cream, thin flatbreads and a cup of dew tea. You rise afterwards as if you had never been tired."
+      },
+      "effect": {
+        "name": {
+          "de": "Morgenfrische",
+          "en": "Morning Freshness"
+        },
+        "text": {
+          "de": "4 Stunden lang +1 auf Initiative.",
+          "en": "+1 to Initiative for 4 hours."
+        },
+        "hours": 4,
+        "changes": [
+          {
+            "key": "system.attributes.init.bonus",
+            "type": "add",
+            "value": "1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "grafenfruehstueck",
+      "folder": "breakfast",
+      "img": "grafenfruehstueck.webp",
+      "quality": "aristocratic",
+      "vessel": "silver",
+      "price": {
+        "value": 3,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Grafenfrühstück mit Räucherlachs",
+        "en": "Count's Breakfast with Smoked Salmon"
+      },
+      "description": {
+        "de": "Vom Hofkoch auf Porzellan serviert: Räucherlachs, pochierte Eier in Kräutersoße, Weißbrot und gesalzene Butter aus dem Gebirge. Gegessen wird mit der kleinen Gabel.",
+        "en": "Served on porcelain by the court cook: smoked salmon, poached eggs in herb sauce, white bread and salted mountain butter. Eaten with the small fork."
+      }
+    },
+    {
+      "key": "brotkorb",
+      "folder": "starters",
+      "img": "brotkorb.webp",
+      "quality": "poor",
+      "vessel": "wood",
+      "price": {
+        "value": 1,
+        "denomination": "cp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Brotkorb mit Schmalz",
+        "en": "Bread Basket with Dripping"
+      },
+      "description": {
+        "de": "Vom Bäcker nebenan vom Vortag geholt, mit einem Topf Schweineschmalz und grobem Salz. Mehr Anfang braucht keiner.",
+        "en": "Yesterday's loaves from the baker next door, with a pot of pork dripping and coarse salt. Nobody needs more of a start."
+      }
+    },
+    {
+      "key": "eingelegtes",
+      "folder": "starters",
+      "img": "eingelegtes.webp",
+      "quality": "modest",
+      "vessel": "clay",
+      "price": {
+        "value": 3,
+        "denomination": "cp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Eingelegte Gurken und Rüben",
+        "en": "Pickled Cucumbers and Beets"
+      },
+      "description": {
+        "de": "Von der Wirtin im Herbst in Essig, Dill und Senfkörnern eingelegt, sauer genug, um einen Kater zu verscheuchen.",
+        "en": "Pickled by the innkeeper's wife in autumn with vinegar, dill and mustard seed, sour enough to chase off a hangover."
+      }
+    },
+    {
+      "key": "gefuellte-pilze",
+      "folder": "starters",
+      "img": "gefuellte-pilze.webp",
+      "quality": "comfortable",
+      "vessel": "clay",
+      "price": {
+        "value": 4,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Gefüllte Pilze",
+        "en": "Stuffed Mushrooms"
+      },
+      "description": {
+        "de": "Vom Koch mit Speck, Zwiebeln und Bergkäse gefüllt und im Ofen überbacken. Die Pilze sammelt der Knecht selbst, sagt er jedenfalls.",
+        "en": "Filled by the cook with bacon, onions and mountain cheese and baked in the oven. The stable hand picks the mushrooms himself, or so he says."
+      }
+    },
+    {
+      "key": "halblings-kaeseplatte",
+      "folder": "starters",
+      "img": "halblings-kaeseplatte.webp",
+      "quality": "comfortable",
+      "vessel": "wood",
+      "price": {
+        "value": 6,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Halblings-Käseplatte",
+        "en": "Halfling Cheese Board"
+      },
+      "description": {
+        "de": "Von Halblingskäsern zusammengestellt: junger Ziegenkäse, alter Bergkäse, Walnüsse und Birnenschnitze. Für zwei gedacht, für einen Halbling gerade richtig.",
+        "en": "Put together by halfling cheesemakers: young goat cheese, aged mountain cheese, walnuts and pear slices. Meant for two, just right for one halfling."
+      }
+    },
+    {
+      "key": "raeucherforelle",
+      "folder": "starters",
+      "img": "raeucherforelle.webp",
+      "quality": "wealthy",
+      "vessel": "silver",
+      "price": {
+        "value": 1,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Räucherforelle auf Meerrettich",
+        "en": "Smoked Trout with Horseradish"
+      },
+      "description": {
+        "de": "Vom Fischer am Bergbach gefangen und über Buchenholz geräuchert, angerichtet auf frisch geriebenem Meerrettich mit Schwarzbrot.",
+        "en": "Caught by the fisherman in the mountain brook and smoked over beechwood, served on freshly grated horseradish with black bread."
+      }
+    },
+    {
+      "key": "kraeutersalat",
+      "folder": "starters",
+      "img": "kraeutersalat.webp",
+      "quality": "wealthy",
+      "vessel": "silver",
+      "price": {
+        "value": 1,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Elfischer Kräutersalat",
+        "en": "Elven Herb Salad"
+      },
+      "description": {
+        "de": "Von elfischen Köchen aus Wildkräutern, Veilchenblüten und jungen Blättern gemischt, mit Haselnussöl beträufelt. Schmeckt nach Wald nach dem Regen.",
+        "en": "Mixed by elven cooks from wild herbs, violets and young leaves, drizzled with hazelnut oil. Tastes like the forest after rain."
+      }
+    },
+    {
+      "key": "zwiebelsuppe",
+      "folder": "soups",
+      "img": "zwiebelsuppe.webp",
+      "quality": "poor",
+      "vessel": "wood",
+      "price": {
+        "value": 3,
+        "denomination": "cp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious",
+        "hydrating"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Zwiebelsuppe",
+        "en": "Onion Soup"
+      },
+      "description": {
+        "de": "Vom Koch aus Zwiebeln, Wasser und einem Rest Bratenfett gekocht, mit hartem Brot darin. Arm, aber heiß.",
+        "en": "Cooked by the cook from onions, water and a scrap of roasting fat, with hard bread soaked in it. Poor, but hot."
+      }
+    },
+    {
+      "key": "erbsensuppe",
+      "folder": "soups",
+      "img": "erbsensuppe.webp",
+      "quality": "modest",
+      "vessel": "wood",
+      "price": {
+        "value": 5,
+        "denomination": "cp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious",
+        "hydrating"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Erbsensuppe mit Speck",
+        "en": "Pea Soup with Bacon"
+      },
+      "description": {
+        "de": "Von der Wirtin den ganzen Tag gerührt, bis der Löffel steht, mit Speckwürfeln und Majoran. Hält bis zum Abend.",
+        "en": "Stirred by the innkeeper's wife all day until the spoon stands up, with diced bacon and marjoram. Lasts till evening."
+      }
+    },
+    {
+      "key": "pilzrahmsuppe",
+      "folder": "soups",
+      "img": "pilzrahmsuppe.webp",
+      "quality": "comfortable",
+      "vessel": "clay",
+      "price": {
+        "value": 3,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious",
+        "hydrating"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Pilzrahmsuppe",
+        "en": "Cream of Mushroom Soup"
+      },
+      "description": {
+        "de": "Vom Koch aus Waldpilzen, Sahne und einem Schuss Weißwein gezogen. Samtig, erdig, mit frischer Petersilie.",
+        "en": "Simmered by the cook from forest mushrooms, cream and a splash of white wine. Velvety, earthy, with fresh parsley."
+      }
+    },
+    {
+      "key": "kuerbissuppe",
+      "folder": "soups",
+      "img": "kuerbissuppe.webp",
+      "quality": "comfortable",
+      "vessel": "clay",
+      "price": {
+        "value": 3,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious",
+        "hydrating"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Kürbissuppe mit Kernöl",
+        "en": "Pumpkin Soup with Seed Oil"
+      },
+      "description": {
+        "de": "Von Halblingsbauern im Herbst gekocht, aus gebackenem Kürbis, Ingwer und einem Faden dunkelgrünem Kernöl.",
+        "en": "Cooked by halfling farmers in autumn from roasted pumpkin, ginger and a thread of dark green seed oil."
+      }
+    },
+    {
+      "key": "fischsuppe",
+      "folder": "soups",
+      "img": "fischsuppe.webp",
+      "quality": "modest",
+      "vessel": "wood",
+      "price": {
+        "value": 4,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious",
+        "hydrating"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Fischsuppe der Hafenkneipe",
+        "en": "Harbour Tavern Fish Soup"
+      },
+      "description": {
+        "de": "Vom Hafenwirt aus dem Fang des Tages gekocht, was eben übrig war: Dorsch, Muscheln, Lauch und viel Pfeffer. Jeden Tag anders, immer gut.",
+        "en": "Cooked by the harbour innkeeper from whatever was left of the day's catch: cod, mussels, leek and plenty of pepper. Different every day, always good."
+      }
+    },
+    {
+      "key": "pfeffersuppe",
+      "folder": "soups",
+      "img": "pfeffersuppe.webp",
+      "quality": "comfortable",
+      "vessel": "iron",
+      "price": {
+        "value": 6,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious",
+        "hydrating"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Gnomische Pfeffersuppe",
+        "en": "Gnomish Pepper Soup"
+      },
+      "description": {
+        "de": "Von gnomischen Köchen mit sieben Sorten Pfeffer und einer geheimen Wurzel gebraut. Man schwitzt, man weint, man friert danach stundenlang nicht mehr.",
+        "en": "Brewed by gnomish cooks with seven kinds of pepper and a secret root. You sweat, you weep, and you don't feel cold for hours afterwards."
+      },
+      "effect": {
+        "name": {
+          "de": "Innere Glut",
+          "en": "Inner Heat"
+        },
+        "text": {
+          "de": "4 Stunden lang 1 Kälteschaden weniger pro Treffer.",
+          "en": "Reduce cold damage by 1 per hit for 4 hours."
+        },
+        "hours": 4,
+        "changes": [
+          {
+            "key": "system.traits.dm.amount.cold",
+            "type": "add",
+            "value": "-1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "griessbrei",
+      "folder": "desserts",
+      "img": "griessbrei.webp",
+      "quality": "modest",
+      "vessel": "clay",
+      "price": {
+        "value": 3,
+        "denomination": "cp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Grießbrei mit Zimt",
+        "en": "Semolina Pudding with Cinnamon"
+      },
+      "description": {
+        "de": "Von der Wirtin in Milch gerührt, mit Zimt und Zucker bestreut. Schmeckt wie bei der Großmutter, auch wenn man keine hatte.",
+        "en": "Stirred in milk by the innkeeper's wife, dusted with cinnamon and sugar. Tastes like grandmother's, even if you never had one."
+      }
+    },
+    {
+      "key": "apfelkuechlein",
+      "folder": "desserts",
+      "img": "apfelkuechlein.webp",
+      "quality": "modest",
+      "vessel": "clay",
+      "price": {
+        "value": 2,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Apfelküchlein",
+        "en": "Apple Fritters"
+      },
+      "description": {
+        "de": "Vom Koch in Bierteig getaucht und in Schmalz ausgebacken, mit Zimtzucker bestreut und noch warm serviert.",
+        "en": "Dipped in beer batter by the cook and fried in lard, dusted with cinnamon sugar and served still warm."
+      }
+    },
+    {
+      "key": "beerenquark",
+      "folder": "desserts",
+      "img": "beerenquark.webp",
+      "quality": "comfortable",
+      "vessel": "clay",
+      "price": {
+        "value": 3,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Beerenquark",
+        "en": "Berry Curd"
+      },
+      "description": {
+        "de": "Von der Milchmagd frisch angerührt, mit Waldbeeren und einem Löffel Honig. Kühl, säuerlich, leicht.",
+        "en": "Freshly whipped by the dairymaid, with forest berries and a spoonful of honey. Cool, tart, light."
+      }
+    },
+    {
+      "key": "schmalzkringel",
+      "folder": "desserts",
+      "img": "schmalzkringel.webp",
+      "quality": "modest",
+      "vessel": "iron",
+      "price": {
+        "value": 2,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Zwergischer Schmalzkringel",
+        "en": "Dwarven Lard Ring"
+      },
+      "description": {
+        "de": "Von zwergischen Bäckern in heißem Schmalz gesotten, faustgroß und mit Rübensirup glasiert. Liegt im Magen wie ein Amboss, und das soll so sein.",
+        "en": "Boiled in hot lard by dwarven bakers, fist-sized and glazed with beet syrup. It sits in the stomach like an anvil, and it's meant to."
+      }
+    },
+    {
+      "key": "halblings-honigtorte",
+      "folder": "desserts",
+      "img": "halblings-honigtorte.webp",
+      "quality": "comfortable",
+      "vessel": "clay",
+      "price": {
+        "value": 6,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Halblings-Honigtorte",
+        "en": "Halfling Honey Tart"
+      },
+      "description": {
+        "de": "Von Halblingsbäckerinnen aus Mürbeteig, Waldhonig und gerösteten Mandeln gebacken. Ein Stück reicht nie.",
+        "en": "Baked by halfling bakers from shortcrust, forest honey and toasted almonds. One slice is never enough."
+      }
+    },
+    {
+      "key": "mondbeerentoertchen",
+      "folder": "desserts",
+      "img": "mondbeerentoertchen.webp",
+      "quality": "aristocratic",
+      "vessel": "silver",
+      "price": {
+        "value": 2,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Elfische Mondbeerentörtchen",
+        "en": "Elven Moonberry Tartlets"
+      },
+      "description": {
+        "de": "Von elfischen Zuckerbäckern mit silbrig schimmernden Mondbeeren belegt, die nur in hellen Nächten gepflückt werden. Wer davon isst, findet die richtigen Worte.",
+        "en": "Topped by elven confectioners with silvery moonberries picked only on bright nights. Whoever eats them finds the right words."
+      },
+      "effect": {
+        "name": {
+          "de": "Süße Zunge",
+          "en": "Sweet Tongue"
+        },
+        "text": {
+          "de": "1 Stunde lang +1 auf Überzeugen.",
+          "en": "+1 to Persuasion checks for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.skills.per.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "trockenfleisch",
+      "folder": "travel",
+      "img": "trockenfleisch.webp",
+      "quality": "poor",
+      "vessel": "none",
+      "price": {
+        "value": 5,
+        "denomination": "cp"
+      },
+      "weight": 0.5,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Trockenfleisch",
+        "en": "Jerky"
+      },
+      "description": {
+        "de": "Vom Metzger in Streifen geschnitten, gesalzen und im Rauch getrocknet. Zäh wie Stiefelleder, hält wochenlang.",
+        "en": "Cut into strips by the butcher, salted and dried in smoke. Tough as boot leather, keeps for weeks."
+      }
+    },
+    {
+      "key": "doerrobst",
+      "folder": "travel",
+      "img": "doerrobst.webp",
+      "quality": "modest",
+      "vessel": "none",
+      "price": {
+        "value": 5,
+        "denomination": "cp"
+      },
+      "weight": 0.5,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Dörrobst im Säckchen",
+        "en": "Dried Fruit Pouch"
+      },
+      "description": {
+        "de": "Von Bauern im Spätsommer auf dem Dach getrocknet: Apfelringe, Pflaumen und Birnen in einem Leinensäckchen.",
+        "en": "Dried on the roof by farmers in late summer: apple rings, plums and pears in a linen pouch."
+      }
+    },
+    {
+      "key": "hartkaese",
+      "folder": "travel",
+      "img": "hartkaese.webp",
+      "quality": "modest",
+      "vessel": "none",
+      "price": {
+        "value": 2,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Hartkäse-Laib",
+        "en": "Hard Cheese Wheel"
+      },
+      "description": {
+        "de": "Von Almsennern ein Jahr lang gereift, in Wachs gehüllt und handtellergroß. Wird mit jedem Tag auf der Straße besser.",
+        "en": "Aged for a year by alpine herdsmen, sealed in wax and the size of a palm. It gets better with every day on the road."
+      }
+    },
+    {
+      "key": "schiffszwieback",
+      "folder": "travel",
+      "img": "schiffszwieback.webp",
+      "quality": "modest",
+      "vessel": "none",
+      "price": {
+        "value": 2,
+        "denomination": "sp"
+      },
+      "weight": 0.5,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Zwergischer Schiffszwieback",
+        "en": "Dwarven Ship's Biscuit"
+      },
+      "description": {
+        "de": "Von zwergischen Bäckern zweimal gebacken und gestempelt, hart genug, um damit Nägel einzuschlagen. Man weicht ihn ein, oder man bricht sich einen Zahn.",
+        "en": "Twice-baked and stamped by dwarven bakers, hard enough to drive nails with. You soak it, or you break a tooth."
+      }
+    },
+    {
+      "key": "nussriegel",
+      "folder": "travel",
+      "img": "nussriegel.webp",
+      "quality": "comfortable",
+      "vessel": "none",
+      "price": {
+        "value": 3,
+        "denomination": "sp"
+      },
+      "weight": 0.5,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Nuss-Honig-Riegel",
+        "en": "Nut and Honey Bar"
+      },
+      "description": {
+        "de": "Von Halblingsköchinnen aus Haselnüssen, Hafer und Honig gepresst und in Wachspapier gewickelt. Klebt an den Fingern und gibt Kraft für den nächsten Hügel.",
+        "en": "Pressed by halfling cooks from hazelnuts, oats and honey and wrapped in wax paper. It sticks to your fingers and gives you strength for the next hill."
+      }
+    },
+    {
+      "key": "halblings-pastetchen",
+      "folder": "travel",
+      "img": "halblings-pastetchen.webp",
+      "quality": "comfortable",
+      "vessel": "none",
+      "price": {
+        "value": 5,
+        "denomination": "sp"
+      },
+      "weight": 0.5,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Halblings-Pastetchen",
+        "en": "Halfling Hand Pies"
+      },
+      "description": {
+        "de": "Von Halblingsmüttern mit Hackfleisch, Lauch und Pilzen gefüllt, im Ofen goldbraun gebacken und kalt fast noch besser.",
+        "en": "Filled by halfling mothers with minced meat, leek and mushrooms, baked golden in the oven and almost better cold."
+      }
+    },
+    {
+      "key": "schmalzbrot",
+      "folder": "supper",
+      "img": "schmalzbrot.webp",
+      "quality": "poor",
+      "vessel": "wood",
+      "price": {
+        "value": 2,
+        "denomination": "cp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Schmalzbrot mit Zwiebeln",
+        "en": "Dripping Bread with Onions"
+      },
+      "description": {
+        "de": "Vom Wirt dick mit Griebenschmalz bestrichen und mit rohen Zwiebelringen belegt. Das Abendbrot der Fuhrknechte.",
+        "en": "Spread thickly with crackling dripping by the innkeeper and topped with raw onion rings. The supper of carters."
+      }
+    },
+    {
+      "key": "kaesebrett",
+      "folder": "supper",
+      "img": "kaesebrett.webp",
+      "quality": "modest",
+      "vessel": "wood",
+      "price": {
+        "value": 3,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Käsebrett mit Senf",
+        "en": "Cheese Board with Mustard"
+      },
+      "description": {
+        "de": "Vom Wirt aufgeschnitten: Bauernkäse, scharfer Senf, Radieschen und ein halber Laib Brot. Ehrlich und satt.",
+        "en": "Sliced by the innkeeper: farmhouse cheese, sharp mustard, radishes and half a loaf. Honest and filling."
+      }
+    },
+    {
+      "key": "ruebenmus",
+      "folder": "supper",
+      "img": "ruebenmus.webp",
+      "quality": "modest",
+      "vessel": "clay",
+      "price": {
+        "value": 3,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Rübenmus mit Speckwürfeln",
+        "en": "Turnip Mash with Bacon"
+      },
+      "description": {
+        "de": "Von der Wirtin aus gelben Rüben und Butter gestampft, mit knusprigen Speckwürfeln obendrauf. Wärmt bis zum Morgen.",
+        "en": "Mashed by the innkeeper's wife from yellow turnips and butter, topped with crispy bacon. Keeps you warm till morning."
+      }
+    },
+    {
+      "key": "wurstplatte",
+      "folder": "supper",
+      "img": "wurstplatte.webp",
+      "quality": "comfortable",
+      "vessel": "wood",
+      "price": {
+        "value": 5,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Wurstplatte des Metzgers",
+        "en": "Butcher's Sausage Platter"
+      },
+      "description": {
+        "de": "Vom Metzger zwei Häuser weiter geliefert: Leberwurst, Schinken, Blutwurst und Gewürzgurken. Für zwei Hungrige oder einen Söldner.",
+        "en": "Delivered by the butcher two doors down: liver sausage, ham, blood sausage and gherkins. For two hungry folk or one mercenary."
+      }
+    },
+    {
+      "key": "halblings-brotzeit",
+      "folder": "supper",
+      "img": "halblings-brotzeit.webp",
+      "quality": "comfortable",
+      "vessel": "wood",
+      "price": {
+        "value": 6,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Halblings-Brotzeit",
+        "en": "Halfling Supper Spread"
+      },
+      "description": {
+        "de": "Von Halblingswirten mit allem aufgetischt, was die Speisekammer hergibt: Käse, kalter Braten, Eier, Äpfel und Kuchen zum Schluss.",
+        "en": "Laid out by halfling innkeepers with everything the larder offers: cheese, cold roast, eggs, apples and cake to finish."
+      }
+    },
+    {
+      "key": "bratenbrett",
+      "folder": "supper",
+      "img": "bratenbrett.webp",
+      "quality": "wealthy",
+      "vessel": "wood",
+      "price": {
+        "value": 1,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "properties": [
+        "nutritious"
+      ],
+      "alcohol": null,
+      "name": {
+        "de": "Kaltes Bratenbrett",
+        "en": "Cold Roast Board"
+      },
+      "description": {
+        "de": "Vom Koch vom Mittagsbraten aufgeschnitten, mit Preiselbeeren, Meerrettich und frischem Weißbrot.",
+        "en": "Sliced by the cook from the midday roast, with lingonberries, horseradish and fresh white bread."
+      }
+    },
+    {
+      "key": "landwein",
+      "folder": "wines",
+      "img": "landwein.webp",
+      "quality": "modest",
+      "vessel": "clay",
+      "price": {
+        "value": 2,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "hydrating"
+      ],
+      "alcohol": "medium",
+      "name": {
+        "de": "Landwein, rot",
+        "en": "Country Red Wine"
+      },
+      "description": {
+        "de": "Von Winzern am Südhang gekeltert, ohne viel Federlesens. Rau, fruchtig, und nach dem zweiten Becher richtig gut.",
+        "en": "Pressed by vintners on the south slope without much fuss. Rough, fruity, and really quite good after the second cup."
+      }
+    },
+    {
+      "key": "apfelmost",
+      "folder": "wines",
+      "img": "apfelmost.webp",
+      "quality": "modest",
+      "vessel": "clay",
+      "price": {
+        "value": 1,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "hydrating"
+      ],
+      "alcohol": "light",
+      "name": {
+        "de": "Apfelmost",
+        "en": "Apple Cider"
+      },
+      "description": {
+        "de": "Von Bauern aus Fallobst gepresst und im Fass vergoren. Sauer, spritzig, und stärker, als man denkt.",
+        "en": "Pressed by farmers from windfalls and fermented in the cask. Sour, sparkling, and stronger than you think."
+      }
+    },
+    {
+      "key": "honigmet",
+      "folder": "wines",
+      "img": "honigmet.webp",
+      "quality": "comfortable",
+      "vessel": "clay",
+      "price": {
+        "value": 3,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "hydrating"
+      ],
+      "alcohol": "medium",
+      "name": {
+        "de": "Honigmet",
+        "en": "Honey Mead"
+      },
+      "description": {
+        "de": "Von Imkern aus Waldhonig und Quellwasser angesetzt und monatelang gereift. Golden, süß und tückisch.",
+        "en": "Set by beekeepers from forest honey and spring water and aged for months. Golden, sweet and treacherous."
+      }
+    },
+    {
+      "key": "gluehwein",
+      "folder": "wines",
+      "img": "gluehwein.webp",
+      "quality": "comfortable",
+      "vessel": "clay",
+      "price": {
+        "value": 3,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "hydrating"
+      ],
+      "alcohol": "medium",
+      "name": {
+        "de": "Glühwein mit Nelken",
+        "en": "Mulled Wine with Cloves"
+      },
+      "description": {
+        "de": "Vom Wirt im Kupferkessel mit Nelken, Zimt und Orangenschale erhitzt. Für kalte Nächte und kalte Hände.",
+        "en": "Heated by the innkeeper in a copper kettle with cloves, cinnamon and orange peel. For cold nights and cold hands."
+      }
+    },
+    {
+      "key": "feuerwein",
+      "folder": "wines",
+      "img": "feuerwein.webp",
+      "quality": "comfortable",
+      "vessel": "iron",
+      "price": {
+        "value": 6,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "properties": [
+        "hydrating"
+      ],
+      "alcohol": "strong",
+      "name": {
+        "de": "Zwergischer Feuerwein",
+        "en": "Dwarven Firewine"
+      },
+      "description": {
+        "de": "Von zwergischen Kellermeistern mit Chili und Branntwein verstärkt. Brennt in der Kehle und wärmt bis in die Zehen, nur die Finger werden unruhig.",
+        "en": "Fortified by dwarven cellarmasters with chilli and brandy. It burns in the throat and warms to the toes; only the fingers grow restless."
+      },
+      "effect": {
+        "name": {
+          "de": "Feuer im Bauch",
+          "en": "Fire in the Belly"
+        },
+        "text": {
+          "de": "1 Stunde lang 1 Kälteschaden weniger pro Treffer und −1 auf Geschicklichkeitsproben.",
+          "en": "For 1 hour, reduce cold damage by 1 per hit and −1 to Dexterity checks."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.traits.dm.amount.cold",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.dex.check.roll.bonus",
+            "type": "add",
+            "value": "-1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "mondwein",
+      "folder": "wines",
+      "img": "mondwein.webp",
+      "quality": "aristocratic",
+      "vessel": "silver",
+      "price": {
+        "value": 2,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "properties": [
+        "hydrating"
+      ],
+      "alcohol": "medium",
+      "name": {
+        "de": "Elfischer Mondwein",
+        "en": "Elven Moonwine"
+      },
+      "description": {
+        "de": "Von elfischen Winzern aus Trauben gekeltert, die nur im Mondlicht geerntet werden, hell wie Silber im Glas. Man wird beredt, aber die Welt verschwimmt ein wenig.",
+        "en": "Pressed by elven vintners from grapes harvested only by moonlight, pale as silver in the glass. You grow eloquent, but the world blurs a little."
+      },
+      "effect": {
+        "name": {
+          "de": "Mondglanz",
+          "en": "Moonglow"
+        },
+        "text": {
+          "de": "1 Stunde lang +1 auf Auftreten und −1 auf Wahrnehmung.",
+          "en": "+1 to Performance and −1 to Perception checks for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.skills.prf.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          },
+          {
+            "key": "system.skills.prc.roll.bonus",
+            "type": "add",
+            "value": "-1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "kornbrand",
+      "folder": "spirits",
+      "img": "kornbrand.webp",
+      "quality": "poor",
+      "vessel": "clay",
+      "price": {
+        "value": 1,
+        "denomination": "sp"
+      },
+      "weight": 0.2,
+      "properties": [
+        "hydrating"
+      ],
+      "alcohol": "strong",
+      "name": {
+        "de": "Kornbrand",
+        "en": "Grain Spirit"
+      },
+      "description": {
+        "de": "Vom Bauern hinter der Scheune gebrannt, klar wie Wasser und scharf wie ein Messer. Kein Etikett, keine Fragen.",
+        "en": "Distilled by the farmer behind the barn, clear as water and sharp as a knife. No label, no questions."
+      }
+    },
+    {
+      "key": "birnenbrand",
+      "folder": "spirits",
+      "img": "birnenbrand.webp",
+      "quality": "comfortable",
+      "vessel": "glass",
+      "price": {
+        "value": 4,
+        "denomination": "sp"
+      },
+      "weight": 0.2,
+      "properties": [
+        "hydrating"
+      ],
+      "alcohol": "strong",
+      "name": {
+        "de": "Halblings-Birnenbrand",
+        "en": "Halfling Pear Brandy"
+      },
+      "description": {
+        "de": "Von Halblingsbrennern aus Spätbirnen gebrannt und im Eichenfass gelagert. Duftet nach Herbst, wärmt wie ein Kamin.",
+        "en": "Distilled by halfling distillers from late pears and aged in oak. Smells of autumn, warms like a hearth."
+      }
+    },
+    {
+      "key": "kraeuterlikoer",
+      "folder": "spirits",
+      "img": "kraeuterlikoer.webp",
+      "quality": "comfortable",
+      "vessel": "glass",
+      "price": {
+        "value": 5,
+        "denomination": "sp"
+      },
+      "weight": 0.2,
+      "properties": [
+        "hydrating"
+      ],
+      "alcohol": "strong",
+      "name": {
+        "de": "Kräuterlikör der Klosterbrüder",
+        "en": "Monastery Herbal Liqueur"
+      },
+      "description": {
+        "de": "Von Klosterbrüdern aus vierzig Kräutern angesetzt, das Rezept kennt nur der Abt. Bitter, grün und gut für den Magen.",
+        "en": "Steeped by monastery brothers from forty herbs, the recipe known only to the abbot. Bitter, green and good for the stomach."
+      },
+      "effect": {
+        "name": {
+          "de": "Klosterbitter",
+          "en": "Monk's Bitters"
+        },
+        "text": {
+          "de": "1 Stunde lang 1 Giftschaden weniger pro Treffer.",
+          "en": "Reduce poison damage by 1 per hit for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.traits.dm.amount.poison",
+            "type": "add",
+            "value": "-1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "grubenbrand",
+      "folder": "spirits",
+      "img": "grubenbrand.webp",
+      "quality": "modest",
+      "vessel": "iron",
+      "price": {
+        "value": 5,
+        "denomination": "sp"
+      },
+      "weight": 0.2,
+      "properties": [
+        "hydrating"
+      ],
+      "alcohol": "strong",
+      "name": {
+        "de": "Zwergischer Grubenbrand",
+        "en": "Dwarven Pit Spirit"
+      },
+      "description": {
+        "de": "Von zwergischen Brennern aus Gerste und Wacholder tief im Berg gebrannt. Hält Kälte und Krankheit fern, aber die Hände zittern danach ein wenig.",
+        "en": "Distilled by dwarven distillers from barley and juniper deep in the mountain. Keeps cold and sickness away, but your hands shake a little afterwards."
+      },
+      "effect": {
+        "name": {
+          "de": "Grubenmut",
+          "en": "Pit Courage"
+        },
+        "text": {
+          "de": "1 Stunde lang +1 auf Konstitutionsrettungswürfe und −1 auf Geschicklichkeitsproben.",
+          "en": "+1 to Constitution saving throws and −1 to Dexterity checks for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.abilities.con.save.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          },
+          {
+            "key": "system.abilities.dex.check.roll.bonus",
+            "type": "add",
+            "value": "-1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "seemannsrum",
+      "folder": "spirits",
+      "img": "seemannsrum.webp",
+      "quality": "modest",
+      "vessel": "glass",
+      "price": {
+        "value": 4,
+        "denomination": "sp"
+      },
+      "weight": 0.2,
+      "properties": [
+        "hydrating"
+      ],
+      "alcohol": "strong",
+      "name": {
+        "de": "Seemannsrum",
+        "en": "Sailor's Rum"
+      },
+      "description": {
+        "de": "Von Händlern aus den Südmeeren in Fässern gebracht, dunkel, süß und schwer. Macht laut, macht mutig, macht unvorsichtig.",
+        "en": "Brought in casks by traders from the southern seas, dark, sweet and heavy. Makes you loud, makes you bold, makes you careless."
+      },
+      "effect": {
+        "name": {
+          "de": "Rumgebrüll",
+          "en": "Rum Roar"
+        },
+        "text": {
+          "de": "1 Stunde lang +1 auf Einschüchtern und −1 auf Weisheitsrettungswürfe.",
+          "en": "+1 to Intimidation and −1 to Wisdom saving throws for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.skills.itm.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          },
+          {
+            "key": "system.abilities.wis.save.roll.bonus",
+            "type": "add",
+            "value": "-1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "sternenbrand",
+      "folder": "spirits",
+      "img": "sternenbrand.webp",
+      "quality": "aristocratic",
+      "vessel": "crystal",
+      "price": {
+        "value": 3,
+        "denomination": "gp"
+      },
+      "weight": 0.2,
+      "properties": [
+        "hydrating"
+      ],
+      "alcohol": "strong",
+      "name": {
+        "de": "Elfischer Sternenbrand",
+        "en": "Elven Starfire Brandy"
+      },
+      "description": {
+        "de": "Von elfischen Brennmeistern aus Nachtblüten destilliert, schimmert wie Sternenlicht im Kristallglas. Die Zunge wird golden, der Blick ein wenig trüb.",
+        "en": "Distilled by elven master distillers from night blossoms, it shimmers like starlight in crystal. The tongue turns golden, the eyes a little dim."
+      },
+      "effect": {
+        "name": {
+          "de": "Sternenzunge",
+          "en": "Star Tongue"
+        },
+        "text": {
+          "de": "1 Stunde lang +1 auf Überzeugen und −1 auf Wahrnehmung.",
+          "en": "+1 to Persuasion and −1 to Perception checks for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.skills.per.roll.bonus",
+            "type": "add",
+            "value": "+1"
+          },
+          {
+            "key": "system.skills.prc.roll.bonus",
+            "type": "add",
+            "value": "-1"
+          }
+        ]
       }
     }
   ]
