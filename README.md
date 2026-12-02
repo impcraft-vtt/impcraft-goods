@@ -15,6 +15,7 @@ Waren und Vorräte für **Foundry VTT V14** und **dnd5e 6.1+**: Speisen, Geträn
 | Waffen- und Rüstungshändler (Deutsch) / Arms and Armor (English) | 9 Klingen, 6 Äxte/Hämmer/Speere, 7 Rüstungen, 3 Schilde |
 | Gemischtwaren (Deutsch) / General Store (English) | Ergänzungen zur dnd5e-Ausrüstung: 3 Proviant, 4 Reiseausrüstung, 2 Alltag, 4 Kurioses |
 | Schmiede (Deutsch) / Smithy (English) | Auftragsarbeiten: 7 Waffen, 5 Rüstungen und Schilde, 2 Meisterwerkzeuge (Flag `commission`) |
+| Magieladen (Deutsch) / Magic Shop (English) | eigene Zaubergegenstände: 5 gewöhnlich, 9 ungewöhnlich, 3 selten |
 
 Jedes Kompendium gibt es einmal pro Sprache. Nimm einfach das, das zu deiner Runde passt.
 

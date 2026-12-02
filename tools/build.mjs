@@ -173,7 +173,7 @@ function buildItem(item, lang, folderId) {
     quantity: item.quantity ?? 1,
     weight: { value: item.weight, units: "lb" },
     price: { value: item.price.value, denomination: item.price.denomination },
-    rarity: "",
+    rarity: item.rarity ?? "",
     identified: true,
     unidentified: { description: "" },
     container: null,

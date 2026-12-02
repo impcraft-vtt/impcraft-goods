@@ -1,0 +1,1366 @@
+{
+  "pack": "magic",
+  "label": {
+    "de": "Magieladen",
+    "en": "Magic Shop"
+  },
+  "folders": {
+    "common": {
+      "de": "Gewöhnlich",
+      "en": "Common",
+      "sort": 100
+    },
+    "uncommon": {
+      "de": "Ungewöhnlich",
+      "en": "Uncommon",
+      "sort": 200
+    },
+    "rare": {
+      "de": "Selten",
+      "en": "Rare",
+      "sort": 300
+    }
+  },
+  "items": [
+    {
+      "key": "kerze-der-wachsamkeit",
+      "folder": "common",
+      "img": "kerze-der-wachsamkeit.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 50,
+        "denomination": "gp"
+      },
+      "weight": 0.5,
+      "consumableType": "trinket",
+      "activity": {
+        "verb": "light"
+      },
+      "name": {
+        "de": "Kerze der Wachsamkeit",
+        "en": "Candle of Vigilance"
+      },
+      "description": {
+        "de": "Von Tempelmagiern aus Bienenwachs und Eulenfedern gegossen. Solange ihre blaue Flamme brennt, entgeht dem Wachhabenden kein Geräusch und kein Schatten.",
+        "en": "Cast by temple mages from beeswax and owl feathers. While its blue flame burns, no sound and no shadow escapes the one on watch."
+      },
+      "effect": {
+        "name": {
+          "de": "Wachsamkeit",
+          "en": "Vigilance"
+        },
+        "text": {
+          "de": "1 Stunde lang Vorteil auf Wahrnehmung.",
+          "en": "Advantage on Perception checks for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.skills.prc.roll.mode",
+            "type": "add",
+            "value": "1"
+          }
+        ]
+      },
+      "rarity": "common",
+      "properties": [
+        "mgc"
+      ]
+    },
+    {
+      "key": "daunenfeder",
+      "folder": "common",
+      "img": "daunenfeder.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 75,
+        "denomination": "gp"
+      },
+      "weight": 0,
+      "docType": "consumable",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [],
+          "autoDestroy": true
+        },
+        "type": {
+          "value": "trinket",
+          "subtype": ""
+        },
+        "magicalBonus": null,
+        "properties": [
+          "mgc"
+        ],
+        "rarity": "common",
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": 0,
+            "bonus": "",
+            "types": []
+          },
+          "replace": false
+        }
+      },
+      "activities": {
+        "zxIk7wY2YwqdZjwO": {
+          "_id": "zxIk7wY2YwqdZjwO",
+          "type": "cast",
+          "name": {
+            "de": "Federfall",
+            "en": "Feather Fall"
+          },
+          "img": "",
+          "sort": 0,
+          "consumption": {
+            "targets": [
+              {
+                "type": "itemUses",
+                "value": "1",
+                "target": "",
+                "scaling": {}
+              }
+            ],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": false
+          },
+          "spell": {
+            "uuid": "Compendium.dnd5e.spells24.Item.phbsplFeatherFal",
+            "properties": [],
+            "spellbook": false,
+            "challenge": {
+              "override": false
+            }
+          },
+          "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+          }
+        }
+      },
+      "name": {
+        "de": "Daunenfeder",
+        "en": "Down Feather"
+      },
+      "description": {
+        "de": "Von Luftmagiern aus der Brustfeder eines Sturmvogels gebunden. Wirft man sie im Fallen in die Luft, sinkt man sanft wie sie selbst.",
+        "en": "Bound by air mages from the breast feather of a storm petrel. Toss it into the air while falling, and you drift down as gently as it does."
+      },
+      "feature": {
+        "de": "Wirkt einmal den Zauber Federfall, danach ist die Feder verbraucht.",
+        "en": "Casts Feather Fall once, then the feather is used up."
+      }
+    },
+    {
+      "key": "waermestein",
+      "folder": "common",
+      "img": "waermestein.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 100,
+        "denomination": "gp"
+      },
+      "weight": 0.1,
+      "docType": "equipment",
+      "system": {
+        "type": {
+          "value": "trinket",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null,
+          "dex": null,
+          "magicalBonus": null
+        },
+        "equipped": false,
+        "proficient": null,
+        "strength": null,
+        "attunement": "",
+        "attuned": false,
+        "rarity": "common",
+        "properties": [
+          "mgc"
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      },
+      "activities": {},
+      "rawEffects": [
+        {
+          "_id": "YAzmcAjpAZ43TtHD",
+          "type": "base",
+          "transfer": true,
+          "name": {
+            "de": "Wärmestein",
+            "en": "Warmstone"
+          },
+          "system": {
+            "changes": [
+              {
+                "key": "system.traits.dm.amount.cold",
+                "type": "add",
+                "value": "-2",
+                "phase": "initial",
+                "priority": null
+              }
+            ],
+            "magical": true,
+            "rider": {
+              "statuses": []
+            }
+          },
+          "description": {
+            "de": "Ausgerüstet: 2 Kälteschaden weniger pro Treffer.",
+            "en": "Equipped: reduce cold damage by 2 per hit."
+          }
+        }
+      ],
+      "name": {
+        "de": "Wärmestein",
+        "en": "Warmstone"
+      },
+      "description": {
+        "de": "Von Feuermagiern in einen glatten Flusskiesel gebannt, der immer handwarm bleibt. Wer ihn in der Tasche trägt, friert auch im Schneesturm nicht.",
+        "en": "Bound by fire mages into a smooth river pebble that always stays hand-warm. Whoever carries it in a pocket won't freeze even in a blizzard."
+      },
+      "feature": {
+        "de": "Ausgerüstet: 2 Kälteschaden weniger pro Treffer.",
+        "en": "Equipped: reduce cold damage by 2 per hit."
+      }
+    },
+    {
+      "key": "kuehlstein",
+      "folder": "common",
+      "img": "kuehlstein.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 100,
+        "denomination": "gp"
+      },
+      "weight": 0.1,
+      "docType": "equipment",
+      "system": {
+        "type": {
+          "value": "trinket",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null,
+          "dex": null,
+          "magicalBonus": null
+        },
+        "equipped": false,
+        "proficient": null,
+        "strength": null,
+        "attunement": "",
+        "attuned": false,
+        "rarity": "common",
+        "properties": [
+          "mgc"
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      },
+      "activities": {},
+      "rawEffects": [
+        {
+          "_id": "vCPcOAAXOLZAUoUi",
+          "type": "base",
+          "transfer": true,
+          "name": {
+            "de": "Kühlstein",
+            "en": "Coolstone"
+          },
+          "system": {
+            "changes": [
+              {
+                "key": "system.traits.dm.amount.fire",
+                "type": "add",
+                "value": "-2",
+                "phase": "initial",
+                "priority": null
+              }
+            ],
+            "magical": true,
+            "rider": {
+              "statuses": []
+            }
+          },
+          "description": {
+            "de": "Ausgerüstet: 2 Feuerschaden weniger pro Treffer.",
+            "en": "Equipped: reduce fire damage by 2 per hit."
+          }
+        }
+      ],
+      "name": {
+        "de": "Kühlstein",
+        "en": "Coolstone"
+      },
+      "description": {
+        "de": "Von Wassermagiern in einen blauen Bachkiesel gebannt, der immer kühl wie Quellwasser bleibt. Flammen lecken an ihm vorbei.",
+        "en": "Bound by water mages into a blue brook pebble that always stays cool as spring water. Flames lick past it."
+      },
+      "feature": {
+        "de": "Ausgerüstet: 2 Feuerschaden weniger pro Treffer.",
+        "en": "Equipped: reduce fire damage by 2 per hit."
+      }
+    },
+    {
+      "key": "weckgloeckchen",
+      "folder": "common",
+      "img": "weckgloeckchen.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 100,
+        "denomination": "gp"
+      },
+      "weight": 0.1,
+      "docType": "equipment",
+      "system": {
+        "type": {
+          "value": "trinket",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null,
+          "dex": null,
+          "magicalBonus": null
+        },
+        "equipped": false,
+        "proficient": null,
+        "strength": null,
+        "attunement": "",
+        "attuned": false,
+        "rarity": "common",
+        "properties": [
+          "mgc"
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      },
+      "activities": {},
+      "rawEffects": [
+        {
+          "_id": "N5nDkqQGAOfTlk56",
+          "type": "base",
+          "transfer": true,
+          "name": {
+            "de": "Weckglöckchen",
+            "en": "Waking Bell"
+          },
+          "system": {
+            "changes": [
+              {
+                "key": "system.attributes.init.bonus",
+                "type": "add",
+                "value": "1",
+                "phase": "initial",
+                "priority": null
+              }
+            ],
+            "magical": true,
+            "rider": {
+              "statuses": []
+            }
+          },
+          "description": {
+            "de": "Ausgerüstet: +1 auf Initiative.",
+            "en": "Equipped: +1 to Initiative."
+          }
+        }
+      ],
+      "name": {
+        "de": "Weckglöckchen",
+        "en": "Waking Bell"
+      },
+      "description": {
+        "de": "Von einem Gnomenmagier aus Silber gegossen, klingt es nur für seinen Träger, kurz bevor Gefahr naht. Lautlos für alle anderen.",
+        "en": "Cast from silver by a gnome mage, it rings only for its bearer, moments before danger comes. Silent to everyone else."
+      },
+      "feature": {
+        "de": "Ausgerüstet: +1 auf Initiative.",
+        "en": "Equipped: +1 to Initiative."
+      }
+    },
+    {
+      "key": "ring-der-frostwacht",
+      "folder": "uncommon",
+      "img": "ring-der-frostwacht.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 300,
+        "denomination": "gp"
+      },
+      "weight": 0.1,
+      "docType": "equipment",
+      "system": {
+        "type": {
+          "value": "ring",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null,
+          "dex": null,
+          "magicalBonus": null
+        },
+        "equipped": false,
+        "proficient": null,
+        "strength": null,
+        "attunement": "required",
+        "attuned": false,
+        "rarity": "uncommon",
+        "properties": [
+          "mgc"
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      },
+      "activities": {},
+      "rawEffects": [
+        {
+          "_id": "cWAsDhHUzhhxr4JJ",
+          "type": "base",
+          "transfer": true,
+          "name": {
+            "de": "Ring der Frostwacht",
+            "en": "Ring of Frostward"
+          },
+          "system": {
+            "changes": [
+              {
+                "key": "system.traits.dm.amount.cold",
+                "type": "add",
+                "value": "-3",
+                "phase": "initial",
+                "priority": null
+              }
+            ],
+            "magical": true,
+            "rider": {
+              "statuses": []
+            }
+          },
+          "description": {
+            "de": "3 Kälteschaden weniger pro Treffer.",
+            "en": "Reduce cold damage by 3 per hit."
+          }
+        }
+      ],
+      "name": {
+        "de": "Ring der Frostwacht",
+        "en": "Ring of Frostward"
+      },
+      "description": {
+        "de": "Von Zwergenrunenschmieden aus Weißgold geschmiedet, mit einem eisblauen Stein. Der Ring ist immer kalt, damit sein Träger es nicht ist.",
+        "en": "Forged from white gold by dwarven runesmiths, set with an ice-blue stone. The ring is always cold so that its wearer isn't."
+      },
+      "feature": {
+        "de": "3 Kälteschaden weniger pro Treffer. Erfordert Einstimmung.",
+        "en": "Reduce cold damage by 3 per hit. Requires attunement."
+      }
+    },
+    {
+      "key": "ring-der-glutwacht",
+      "folder": "uncommon",
+      "img": "ring-der-glutwacht.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 300,
+        "denomination": "gp"
+      },
+      "weight": 0.1,
+      "docType": "equipment",
+      "system": {
+        "type": {
+          "value": "ring",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null,
+          "dex": null,
+          "magicalBonus": null
+        },
+        "equipped": false,
+        "proficient": null,
+        "strength": null,
+        "attunement": "required",
+        "attuned": false,
+        "rarity": "uncommon",
+        "properties": [
+          "mgc"
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      },
+      "activities": {},
+      "rawEffects": [
+        {
+          "_id": "KkBMCDShfSsM6nNM",
+          "type": "base",
+          "transfer": true,
+          "name": {
+            "de": "Ring der Glutwacht",
+            "en": "Ring of Emberward"
+          },
+          "system": {
+            "changes": [
+              {
+                "key": "system.traits.dm.amount.fire",
+                "type": "add",
+                "value": "-3",
+                "phase": "initial",
+                "priority": null
+              }
+            ],
+            "magical": true,
+            "rider": {
+              "statuses": []
+            }
+          },
+          "description": {
+            "de": "3 Feuerschaden weniger pro Treffer.",
+            "en": "Reduce fire damage by 3 per hit."
+          }
+        }
+      ],
+      "name": {
+        "de": "Ring der Glutwacht",
+        "en": "Ring of Emberward"
+      },
+      "description": {
+        "de": "Von Zwergenrunenschmieden aus Rotgold geschmiedet, mit einem glimmenden Karneol. Er schluckt die Hitze, bevor sie die Haut erreicht.",
+        "en": "Forged from red gold by dwarven runesmiths, set with a glowing carnelian. It swallows the heat before it reaches the skin."
+      },
+      "feature": {
+        "de": "3 Feuerschaden weniger pro Treffer. Erfordert Einstimmung.",
+        "en": "Reduce fire damage by 3 per hit. Requires attunement."
+      }
+    },
+    {
+      "key": "amulett-der-standhaftigkeit",
+      "folder": "uncommon",
+      "img": "amulett-der-standhaftigkeit.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 400,
+        "denomination": "gp"
+      },
+      "weight": 0.1,
+      "docType": "equipment",
+      "system": {
+        "type": {
+          "value": "wondrous",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null,
+          "dex": null,
+          "magicalBonus": null
+        },
+        "equipped": false,
+        "proficient": null,
+        "strength": null,
+        "attunement": "required",
+        "attuned": false,
+        "rarity": "uncommon",
+        "properties": [
+          "mgc"
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      },
+      "activities": {},
+      "rawEffects": [
+        {
+          "_id": "gfG3NyIHfd8A72F1",
+          "type": "base",
+          "transfer": true,
+          "name": {
+            "de": "Amulett der Standhaftigkeit",
+            "en": "Amulet of Steadfastness"
+          },
+          "system": {
+            "changes": [
+              {
+                "key": "system.abilities.wis.save.roll.bonus",
+                "type": "add",
+                "value": "+1",
+                "phase": "initial",
+                "priority": null
+              }
+            ],
+            "magical": true,
+            "rider": {
+              "statuses": []
+            }
+          },
+          "description": {
+            "de": "+1 auf Weisheitsrettungswürfe.",
+            "en": "+1 to Wisdom saving throws."
+          }
+        }
+      ],
+      "name": {
+        "de": "Amulett der Standhaftigkeit",
+        "en": "Amulet of Steadfastness"
+      },
+      "description": {
+        "de": "Von Klerikern einer Bergfeste aus grauem Stein geschnitten und an einer Eisenkette geweiht. Fremde Stimmen im Kopf prallen daran ab wie Regen am Fels.",
+        "en": "Carved from grey stone by clerics of a mountain hold and consecrated on an iron chain. Foreign voices in the mind break on it like rain on rock."
+      },
+      "feature": {
+        "de": "+1 auf Weisheitsrettungswürfe. Erfordert Einstimmung.",
+        "en": "+1 to Wisdom saving throws. Requires attunement."
+      }
+    },
+    {
+      "key": "talisman-der-zaehigkeit",
+      "folder": "uncommon",
+      "img": "talisman-der-zaehigkeit.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 400,
+        "denomination": "gp"
+      },
+      "weight": 0.1,
+      "docType": "equipment",
+      "system": {
+        "type": {
+          "value": "wondrous",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null,
+          "dex": null,
+          "magicalBonus": null
+        },
+        "equipped": false,
+        "proficient": null,
+        "strength": null,
+        "attunement": "required",
+        "attuned": false,
+        "rarity": "uncommon",
+        "properties": [
+          "mgc"
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      },
+      "activities": {},
+      "rawEffects": [
+        {
+          "_id": "B1E4qxMVOOxl9p3h",
+          "type": "base",
+          "transfer": true,
+          "name": {
+            "de": "Talisman der Zähigkeit",
+            "en": "Talisman of Endurance"
+          },
+          "system": {
+            "changes": [
+              {
+                "key": "system.abilities.con.save.roll.bonus",
+                "type": "add",
+                "value": "+1",
+                "phase": "initial",
+                "priority": null
+              }
+            ],
+            "magical": true,
+            "rider": {
+              "statuses": []
+            }
+          },
+          "description": {
+            "de": "+1 auf Konstitutionsrettungswürfe.",
+            "en": "+1 to Constitution saving throws."
+          }
+        }
+      ],
+      "name": {
+        "de": "Talisman der Zähigkeit",
+        "en": "Talisman of Endurance"
+      },
+      "description": {
+        "de": "Von Steppenschamanen aus einem Bärenzahn geschnitzt und mit roter Schnur umwickelt. Gift und Krankheit finden bei seinem Träger wenig Halt.",
+        "en": "Carved from a bear's tooth by steppe shamans and wrapped in red cord. Poison and sickness find little hold on its wearer."
+      },
+      "feature": {
+        "de": "+1 auf Konstitutionsrettungswürfe. Erfordert Einstimmung.",
+        "en": "+1 to Constitution saving throws. Requires attunement."
+      }
+    },
+    {
+      "key": "kristall-der-sammlung",
+      "folder": "uncommon",
+      "img": "kristall-der-sammlung.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 400,
+        "denomination": "gp"
+      },
+      "weight": 0.1,
+      "docType": "equipment",
+      "system": {
+        "type": {
+          "value": "wondrous",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null,
+          "dex": null,
+          "magicalBonus": null
+        },
+        "equipped": false,
+        "proficient": null,
+        "strength": null,
+        "attunement": "required",
+        "attuned": false,
+        "rarity": "uncommon",
+        "properties": [
+          "mgc"
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      },
+      "activities": {},
+      "rawEffects": [
+        {
+          "_id": "DlY5iBnkaHJOmDNV",
+          "type": "base",
+          "transfer": true,
+          "name": {
+            "de": "Kristall der Sammlung",
+            "en": "Crystal of Focus"
+          },
+          "system": {
+            "changes": [
+              {
+                "key": "system.attributes.concentration.roll.bonus",
+                "type": "add",
+                "value": "+2",
+                "phase": "initial",
+                "priority": null
+              }
+            ],
+            "magical": true,
+            "rider": {
+              "statuses": []
+            }
+          },
+          "description": {
+            "de": "+2 auf Konzentration.",
+            "en": "+2 to Concentration checks."
+          }
+        }
+      ],
+      "name": {
+        "de": "Kristall der Sammlung",
+        "en": "Crystal of Focus"
+      },
+      "description": {
+        "de": "Von Akademiemagiern aus einem klaren Bergkristall geschliffen, der leise summt, solange ein Zauber gehalten wird. Ein Ruhepunkt im Getümmel.",
+        "en": "Cut by academy mages from clear rock crystal that hums softly while a spell is held. A point of calm amid the chaos."
+      },
+      "feature": {
+        "de": "+2 auf Konzentration. Erfordert Einstimmung.",
+        "en": "+2 to Concentration checks. Requires attunement."
+      }
+    },
+    {
+      "key": "talisman-des-fruehwachen",
+      "folder": "uncommon",
+      "img": "talisman-des-fruehwachen.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 400,
+        "denomination": "gp"
+      },
+      "weight": 0.1,
+      "docType": "equipment",
+      "system": {
+        "type": {
+          "value": "wondrous",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null,
+          "dex": null,
+          "magicalBonus": null
+        },
+        "equipped": false,
+        "proficient": null,
+        "strength": null,
+        "attunement": "required",
+        "attuned": false,
+        "rarity": "uncommon",
+        "properties": [
+          "mgc"
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      },
+      "activities": {},
+      "rawEffects": [
+        {
+          "_id": "VEhcVCm4vJUxWhxF",
+          "type": "base",
+          "transfer": true,
+          "name": {
+            "de": "Talisman des Frühwachen",
+            "en": "Talisman of the Early Riser"
+          },
+          "system": {
+            "changes": [
+              {
+                "key": "system.attributes.init.bonus",
+                "type": "add",
+                "value": "2",
+                "phase": "initial",
+                "priority": null
+              }
+            ],
+            "magical": true,
+            "rider": {
+              "statuses": []
+            }
+          },
+          "description": {
+            "de": "+2 auf Initiative.",
+            "en": "+2 to Initiative."
+          }
+        }
+      ],
+      "name": {
+        "de": "Talisman des Frühwachen",
+        "en": "Talisman of the Early Riser"
+      },
+      "description": {
+        "de": "Von Waldläufern aus einer Hahnenfeder und Bernstein gebunden. Wer ihn trägt, ist wach, bevor der Feind es merkt.",
+        "en": "Bound by rangers from a rooster's feather and amber. Whoever wears it is awake before the enemy knows it."
+      },
+      "feature": {
+        "de": "+2 auf Initiative. Erfordert Einstimmung.",
+        "en": "+2 to Initiative. Requires attunement."
+      }
+    },
+    {
+      "key": "stiefel-des-leisetritts",
+      "folder": "uncommon",
+      "img": "stiefel-des-leisetritts.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 300,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "docType": "equipment",
+      "system": {
+        "type": {
+          "value": "clothing",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null,
+          "dex": null,
+          "magicalBonus": null
+        },
+        "equipped": false,
+        "proficient": null,
+        "strength": null,
+        "attunement": "",
+        "attuned": false,
+        "rarity": "uncommon",
+        "properties": [
+          "mgc"
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      },
+      "activities": {},
+      "rawEffects": [
+        {
+          "_id": "fLFc7Jx13TcMxZ1j",
+          "type": "base",
+          "transfer": true,
+          "name": {
+            "de": "Stiefel des Leisetritts",
+            "en": "Boots of the Soft Step"
+          },
+          "system": {
+            "changes": [
+              {
+                "key": "system.skills.ste.roll.bonus",
+                "type": "add",
+                "value": "+2",
+                "phase": "initial",
+                "priority": null
+              }
+            ],
+            "magical": true,
+            "rider": {
+              "statuses": []
+            }
+          },
+          "description": {
+            "de": "Angezogen: +2 auf Heimlichkeit.",
+            "en": "Worn: +2 to Stealth checks."
+          }
+        }
+      ],
+      "name": {
+        "de": "Stiefel des Leisetritts",
+        "en": "Boots of the Soft Step"
+      },
+      "description": {
+        "de": "Von elfischen Schustern aus Mondmottenseide und Wildleder genäht und mit einem Schweigezauber versehen. Nicht einmal trockenes Laub verrät ihren Träger.",
+        "en": "Sewn by elven cobblers from moonmoth silk and suede and given a silencing charm. Not even dry leaves betray their wearer."
+      },
+      "feature": {
+        "de": "Angezogen: +2 auf Heimlichkeit.",
+        "en": "Worn: +2 to Stealth checks."
+      },
+      "slot": "feet"
+    },
+    {
+      "key": "brille-des-spurenlesers",
+      "folder": "uncommon",
+      "img": "brille-des-spurenlesers.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 300,
+        "denomination": "gp"
+      },
+      "weight": 0.1,
+      "docType": "equipment",
+      "system": {
+        "type": {
+          "value": "wondrous",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null,
+          "dex": null,
+          "magicalBonus": null
+        },
+        "equipped": false,
+        "proficient": null,
+        "strength": null,
+        "attunement": "",
+        "attuned": false,
+        "rarity": "uncommon",
+        "properties": [
+          "mgc"
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      },
+      "activities": {},
+      "rawEffects": [
+        {
+          "_id": "B8jiCmr0WEYfVdKB",
+          "type": "base",
+          "transfer": true,
+          "name": {
+            "de": "Brille des Spurenlesers",
+            "en": "Spectacles of the Tracker"
+          },
+          "system": {
+            "changes": [
+              {
+                "key": "system.skills.inv.roll.bonus",
+                "type": "add",
+                "value": "+2",
+                "phase": "initial",
+                "priority": null
+              }
+            ],
+            "magical": true,
+            "rider": {
+              "statuses": []
+            }
+          },
+          "description": {
+            "de": "Ausgerüstet: +2 auf Nachforschungen.",
+            "en": "Equipped: +2 to Investigation checks."
+          }
+        }
+      ],
+      "name": {
+        "de": "Brille des Spurenlesers",
+        "en": "Spectacles of the Tracker"
+      },
+      "description": {
+        "de": "Von einem gnomischen Optiker mit Gläsern aus geschliffenem Mondstein gefertigt. Fingerabdrücke, Kratzer, Haarspitzen: alles leuchtet ein wenig.",
+        "en": "Made by a gnomish optician with lenses of ground moonstone. Fingerprints, scratches, the tips of hairs: everything glows a little."
+      },
+      "feature": {
+        "de": "Ausgerüstet: +2 auf Nachforschungen.",
+        "en": "Equipped: +2 to Investigation checks."
+      }
+    },
+    {
+      "key": "handschuhe-des-kletterers",
+      "folder": "uncommon",
+      "img": "handschuhe-des-kletterers.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 300,
+        "denomination": "gp"
+      },
+      "weight": 0.1,
+      "docType": "equipment",
+      "system": {
+        "type": {
+          "value": "clothing",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null,
+          "dex": null,
+          "magicalBonus": null
+        },
+        "equipped": false,
+        "proficient": null,
+        "strength": null,
+        "attunement": "",
+        "attuned": false,
+        "rarity": "uncommon",
+        "properties": [
+          "mgc"
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      },
+      "activities": {},
+      "rawEffects": [
+        {
+          "_id": "URY6PHKoZHsXTvoc",
+          "type": "base",
+          "transfer": true,
+          "name": {
+            "de": "Handschuhe des Kletterers",
+            "en": "Gloves of the Climber"
+          },
+          "system": {
+            "changes": [
+              {
+                "key": "system.skills.ath.roll.bonus",
+                "type": "add",
+                "value": "+2",
+                "phase": "initial",
+                "priority": null
+              }
+            ],
+            "magical": true,
+            "rider": {
+              "statuses": []
+            }
+          },
+          "description": {
+            "de": "Angezogen: +2 auf Athletik.",
+            "en": "Worn: +2 to Athletics checks."
+          }
+        }
+      ],
+      "name": {
+        "de": "Handschuhe des Kletterers",
+        "en": "Gloves of the Climber"
+      },
+      "description": {
+        "de": "Von Bergführern aus Gemsleder genäht und mit einem Haftzauber auf den Fingerkuppen versehen. Halten an nassem Fels wie an trockenem.",
+        "en": "Sewn by mountain guides from chamois leather and given a gripping charm on the fingertips. They hold on wet rock as on dry."
+      },
+      "feature": {
+        "de": "Angezogen: +2 auf Athletik.",
+        "en": "Worn: +2 to Athletics checks."
+      },
+      "slot": "hands"
+    },
+    {
+      "key": "ring-des-bollwerks",
+      "folder": "rare",
+      "img": "ring-des-bollwerks.webp",
+      "quality": "aristocratic",
+      "price": {
+        "value": 2000,
+        "denomination": "gp"
+      },
+      "weight": 0.1,
+      "docType": "equipment",
+      "system": {
+        "type": {
+          "value": "ring",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null,
+          "dex": null,
+          "magicalBonus": null
+        },
+        "equipped": false,
+        "proficient": null,
+        "strength": null,
+        "attunement": "required",
+        "attuned": false,
+        "rarity": "rare",
+        "properties": [
+          "mgc"
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      },
+      "activities": {},
+      "rawEffects": [
+        {
+          "_id": "pEOWwlcwnYQ3Ba63",
+          "type": "base",
+          "transfer": true,
+          "name": {
+            "de": "Ring des Bollwerks",
+            "en": "Ring of the Bulwark"
+          },
+          "system": {
+            "changes": [
+              {
+                "key": "system.attributes.ac.bonus",
+                "type": "add",
+                "value": "+1",
+                "phase": "initial",
+                "priority": null
+              }
+            ],
+            "magical": true,
+            "rider": {
+              "statuses": []
+            }
+          },
+          "description": {
+            "de": "+1 Rüstungsklasse.",
+            "en": "+1 to Armor Class."
+          }
+        }
+      ],
+      "name": {
+        "de": "Ring des Bollwerks",
+        "en": "Ring of the Bulwark"
+      },
+      "description": {
+        "de": "Von einem Kriegsmagier aus Stahl und Silber geschmiedet, mit eingraviertem Turm. Hiebe und Pfeile gleiten an einer unsichtbaren Mauer ab.",
+        "en": "Forged from steel and silver by a war mage, engraved with a tower. Blows and arrows glance off an invisible wall."
+      },
+      "feature": {
+        "de": "+1 Rüstungsklasse. Erfordert Einstimmung.",
+        "en": "+1 to Armor Class. Requires attunement."
+      }
+    },
+    {
+      "key": "amulett-der-lebenskraft",
+      "folder": "rare",
+      "img": "amulett-der-lebenskraft.webp",
+      "quality": "aristocratic",
+      "price": {
+        "value": 2500,
+        "denomination": "gp"
+      },
+      "weight": 0.1,
+      "docType": "equipment",
+      "system": {
+        "type": {
+          "value": "wondrous",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null,
+          "dex": null,
+          "magicalBonus": null
+        },
+        "equipped": false,
+        "proficient": null,
+        "strength": null,
+        "attunement": "required",
+        "attuned": false,
+        "rarity": "rare",
+        "properties": [
+          "mgc"
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      },
+      "activities": {},
+      "rawEffects": [
+        {
+          "_id": "Oe8KNTmrpx7BNo4s",
+          "type": "base",
+          "transfer": true,
+          "name": {
+            "de": "Amulett der Lebenskraft",
+            "en": "Amulet of Vitality"
+          },
+          "system": {
+            "changes": [
+              {
+                "key": "system.attributes.hp.bonuses.level",
+                "type": "add",
+                "value": "1",
+                "phase": "initial",
+                "priority": null
+              }
+            ],
+            "magical": true,
+            "rider": {
+              "statuses": []
+            }
+          },
+          "description": {
+            "de": "+1 maximaler Trefferpunkt pro Stufe.",
+            "en": "+1 maximum hit point per level."
+          }
+        }
+      ],
+      "name": {
+        "de": "Amulett der Lebenskraft",
+        "en": "Amulet of Vitality"
+      },
+      "description": {
+        "de": "Von Heilerpriestern aus einem rot pulsierenden Granat geschaffen, der im Takt des Herzens schlägt. Wer es trägt, hält mehr aus, als er sollte.",
+        "en": "Created by healer priests from a red-pulsing garnet that beats in time with the heart. Whoever wears it endures more than they should."
+      },
+      "feature": {
+        "de": "+1 maximaler Trefferpunkt pro Stufe. Erfordert Einstimmung.",
+        "en": "+1 maximum hit point per level. Requires attunement."
+      }
+    },
+    {
+      "key": "guertel-der-baerenkraft",
+      "folder": "rare",
+      "img": "guertel-der-baerenkraft.webp",
+      "quality": "aristocratic",
+      "price": {
+        "value": 3000,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "docType": "equipment",
+      "system": {
+        "type": {
+          "value": "wondrous",
+          "baseItem": ""
+        },
+        "armor": {
+          "value": null,
+          "dex": null,
+          "magicalBonus": null
+        },
+        "equipped": false,
+        "proficient": null,
+        "strength": null,
+        "attunement": "required",
+        "attuned": false,
+        "rarity": "rare",
+        "properties": [
+          "mgc"
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      },
+      "activities": {},
+      "rawEffects": [
+        {
+          "_id": "M9YYaR5QJAkVslPw",
+          "type": "base",
+          "transfer": true,
+          "name": {
+            "de": "Gürtel der Bärenkraft",
+            "en": "Belt of Bear Strength"
+          },
+          "system": {
+            "changes": [
+              {
+                "key": "system.abilities.str.value",
+                "type": "upgrade",
+                "value": "17",
+                "phase": "initial",
+                "priority": null
+              }
+            ],
+            "magical": true,
+            "rider": {
+              "statuses": []
+            }
+          },
+          "description": {
+            "de": "Stärke wird auf 17 angehoben; bei höherer Stärke keine Wirkung.",
+            "en": "Strength becomes 17; no effect if already higher."
+          }
+        }
+      ],
+      "name": {
+        "de": "Gürtel der Bärenkraft",
+        "en": "Belt of Bear Strength"
+      },
+      "description": {
+        "de": "Von nordischen Runenwebern aus Bärenfell und Eisenschnallen gefertigt. Wer ihn umlegt, packt zu wie ein Höhlenbär.",
+        "en": "Made by northern runeweavers from bear fur and iron buckles. Whoever buckles it on grips like a cave bear."
+      },
+      "feature": {
+        "de": "Stärke wird auf 17 angehoben; bei höherer Stärke keine Wirkung. Erfordert Einstimmung.",
+        "en": "Strength becomes 17; no effect if already higher. Requires attunement."
+      },
+      "slot": "belt"
+    }
+  ]
+}
