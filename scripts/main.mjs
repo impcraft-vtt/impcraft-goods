@@ -23,6 +23,9 @@ Hooks.on("dnd5e.postUseActivity", (activity, usageConfig, results) => {
   if ( !game.settings.get(MODULE_ID, "autoApplyEffects") ) return;
   const item = activity?.item;
   if ( !item?.flags?.[MODULE_ID]?.key ) return;
+  // Only self-targeted uses (drinking, reading). Thrown vials, oils and healing
+  // keep dnd5e's normal chat flow so the effect lands on the chosen target.
+  if ( activity.type !== "utility" ) return;
   const actor = activity.actor;
   if ( !actor?.isOwner ) return;
   const effects = (activity.effects ?? []).map(e => e.effect).filter(Boolean);

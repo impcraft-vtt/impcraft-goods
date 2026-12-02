@@ -2,7 +2,7 @@
   "id": "impcraft-goods",
   "title": "Impcraft · Waren",
   "description": "Waren und Vorräte für dnd5e: Speisen, Getränke und mehr für Tavernen und Händler, auf Deutsch und Englisch. / Goods and provisions for dnd5e: food, drink and more for taverns and merchants, in German and English.",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "authors": [
     {
       "name": "Impcraft"
@@ -10,7 +10,7 @@
   ],
   "url": "https://github.com/impcraft-vtt/impcraft-goods",
   "manifest": "https://github.com/impcraft-vtt/impcraft-goods/releases/latest/download/module.json",
-  "download": "https://github.com/impcraft-vtt/impcraft-goods/releases/download/v0.7.0/impcraft-goods.zip",
+  "download": "https://github.com/impcraft-vtt/impcraft-goods/releases/download/v0.8.0/impcraft-goods.zip",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -161,6 +161,30 @@
         "ASSISTANT": "OWNER"
       },
       "flags": {}
+    },
+    {
+      "name": "alchemist-de",
+      "label": "Alchemist (Deutsch)",
+      "path": "packs/alchemist-de",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "alchemist-en",
+      "label": "Alchemist (English)",
+      "path": "packs/alchemist-en",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
     }
   ],
   "packFolders": [
@@ -178,7 +202,9 @@
         "bowyer-de",
         "bowyer-en",
         "bookseller-de",
-        "bookseller-en"
+        "bookseller-en",
+        "alchemist-de",
+        "alchemist-en"
       ]
     }
   ]

@@ -1,0 +1,1881 @@
+{
+  "pack": "alchemist",
+  "label": {
+    "de": "Alchemist",
+    "en": "Alchemist"
+  },
+  "folders": {
+    "vials": {
+      "de": "Wurfphiolen",
+      "en": "Throwing Vials",
+      "sort": 100
+    },
+    "elixirs": {
+      "de": "Elixiere und Öle",
+      "en": "Elixirs and Oils",
+      "sort": 200
+    },
+    "everyday": {
+      "de": "Alltagschemie",
+      "en": "Everyday Chemistry",
+      "sort": 300
+    },
+    "lab": {
+      "de": "Laborbedarf",
+      "en": "Laboratory",
+      "sort": 400
+    }
+  },
+  "items": [
+    {
+      "key": "saeurephiole",
+      "folder": "vials",
+      "img": "saeurephiole.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 25,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "docType": "consumable",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [],
+          "autoDestroy": true
+        },
+        "type": {
+          "value": "trinket",
+          "subtype": ""
+        },
+        "magicalBonus": null,
+        "properties": [],
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": 0,
+            "bonus": "",
+            "types": []
+          },
+          "replace": false
+        }
+      },
+      "activities": {
+        "4W6T07tQrIVgcEQu": {
+          "_id": "4W6T07tQrIVgcEQu",
+          "type": "save",
+          "name": {
+            "de": "Werfen",
+            "en": "Throw"
+          },
+          "img": "",
+          "sort": 0,
+          "activation": {
+            "type": "action",
+            "value": 1,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [
+              {
+                "type": "itemUses",
+                "value": "1",
+                "target": "",
+                "scaling": {}
+              }
+            ],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "inst",
+            "special": "",
+            "override": false
+          },
+          "range": {
+            "value": "20",
+            "units": "ft",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": "ft"
+            },
+            "affects": {
+              "count": "1",
+              "type": "creature",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "save": {
+            "ability": [
+              "dex"
+            ],
+            "dc": {
+              "calculation": "dex",
+              "formula": ""
+            }
+          },
+          "damage": {
+            "onSave": "none",
+            "parts": [
+              {
+                "number": 2,
+                "denomination": 6,
+                "bonus": "",
+                "types": [
+                  "acid"
+                ],
+                "custom": {
+                  "enabled": false,
+                  "formula": ""
+                },
+                "scaling": {
+                  "mode": "",
+                  "number": null,
+                  "formula": ""
+                }
+              }
+            ]
+          },
+          "effects": [],
+          "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+          }
+        }
+      },
+      "rawEffects": [],
+      "name": {
+        "de": "Säurephiole",
+        "en": "Vial of Acid"
+      },
+      "description": {
+        "de": "Von Alchemisten aus Vitriol und Salzlauge angesetzt und in dickwandiges Glas gefüllt. Der Korken ist mit Wachs versiegelt, weil er sich sonst selbst auflöst.",
+        "en": "Mixed by alchemists from vitriol and brine and poured into thick-walled glass. The cork is sealed with wax, because otherwise it would dissolve itself."
+      },
+      "feature": {
+        "de": "Wurf bis 6 m, Geschicklichkeitsrettungswurf (SG 8 + Geschicklichkeitsmodifikator + Übungsbonus). Bei Misserfolg 2W6 Säureschaden.",
+        "en": "Thrown up to 20 ft, Dexterity saving throw (DC 8 + Dexterity modifier + proficiency bonus). On a failure, 2d6 acid damage."
+      }
+    },
+    {
+      "key": "alchemistenfeuer",
+      "folder": "vials",
+      "img": "alchemistenfeuer.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 50,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "docType": "consumable",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [],
+          "autoDestroy": true
+        },
+        "type": {
+          "value": "trinket",
+          "subtype": ""
+        },
+        "magicalBonus": null,
+        "properties": [],
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": 0,
+            "bonus": "",
+            "types": []
+          },
+          "replace": false
+        }
+      },
+      "activities": {
+        "JJFJS3h6BdsiYDGF": {
+          "_id": "JJFJS3h6BdsiYDGF",
+          "type": "save",
+          "name": {
+            "de": "Werfen",
+            "en": "Throw"
+          },
+          "img": "",
+          "sort": 0,
+          "activation": {
+            "type": "action",
+            "value": 1,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [
+              {
+                "type": "itemUses",
+                "value": "1",
+                "target": "",
+                "scaling": {}
+              }
+            ],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "inst",
+            "special": "",
+            "override": false
+          },
+          "range": {
+            "value": "20",
+            "units": "ft",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": "ft"
+            },
+            "affects": {
+              "count": "1",
+              "type": "creature",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "save": {
+            "ability": [
+              "dex"
+            ],
+            "dc": {
+              "calculation": "dex",
+              "formula": ""
+            }
+          },
+          "damage": {
+            "onSave": "none",
+            "parts": [
+              {
+                "number": 1,
+                "denomination": 4,
+                "bonus": "",
+                "types": [
+                  "fire"
+                ],
+                "custom": {
+                  "enabled": false,
+                  "formula": ""
+                },
+                "scaling": {
+                  "mode": "",
+                  "number": null,
+                  "formula": ""
+                }
+              }
+            ]
+          },
+          "effects": [
+            {
+              "_id": "yw04u7bc7iDdOreG",
+              "onSave": false
+            }
+          ],
+          "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+          }
+        }
+      },
+      "rawEffects": [
+        {
+          "name": {
+            "de": "Brennend",
+            "en": "Burning"
+          },
+          "statuses": [
+            "burning"
+          ],
+          "img": "systems/dnd5e/icons/svg/statuses/burning.svg",
+          "_id": "yw04u7bc7iDdOreG"
+        }
+      ],
+      "name": {
+        "de": "Alchemistenfeuer",
+        "en": "Alchemist's Fire"
+      },
+      "description": {
+        "de": "Von Feuerkundigen aus Steinöl, Schwefel und Kalk gemischt. Die zähe Flüssigkeit entzündet sich an der Luft und klebt, wo sie trifft.",
+        "en": "Mixed by fire-wise alchemists from rock oil, sulphur and quicklime. The sticky liquid ignites on contact with air and clings wherever it lands."
+      },
+      "feature": {
+        "de": "Wurf bis 6 m, Geschicklichkeitsrettungswurf (SG 8 + Geschicklichkeitsmodifikator + Übungsbonus). Bei Misserfolg 1W4 Feuerschaden, und das Ziel brennt.",
+        "en": "Thrown up to 20 ft, Dexterity saving throw (DC 8 + Dexterity modifier + proficiency bonus). On a failure, 1d4 fire damage and the target starts burning."
+      }
+    },
+    {
+      "key": "frostphiole",
+      "folder": "vials",
+      "img": "frostphiole.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 40,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "docType": "consumable",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [],
+          "autoDestroy": true
+        },
+        "type": {
+          "value": "trinket",
+          "subtype": ""
+        },
+        "magicalBonus": null,
+        "properties": [],
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": 0,
+            "bonus": "",
+            "types": []
+          },
+          "replace": false
+        }
+      },
+      "activities": {
+        "pZ7JTCgDonrFXM4e": {
+          "_id": "pZ7JTCgDonrFXM4e",
+          "type": "save",
+          "name": {
+            "de": "Werfen",
+            "en": "Throw"
+          },
+          "img": "",
+          "sort": 0,
+          "activation": {
+            "type": "action",
+            "value": 1,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [
+              {
+                "type": "itemUses",
+                "value": "1",
+                "target": "",
+                "scaling": {}
+              }
+            ],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "inst",
+            "special": "",
+            "override": false
+          },
+          "range": {
+            "value": "20",
+            "units": "ft",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": "ft"
+            },
+            "affects": {
+              "count": "1",
+              "type": "creature",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "save": {
+            "ability": [
+              "con"
+            ],
+            "dc": {
+              "calculation": "dex",
+              "formula": ""
+            }
+          },
+          "damage": {
+            "onSave": "half",
+            "parts": [
+              {
+                "number": 2,
+                "denomination": 6,
+                "bonus": "",
+                "types": [
+                  "cold"
+                ],
+                "custom": {
+                  "enabled": false,
+                  "formula": ""
+                },
+                "scaling": {
+                  "mode": "",
+                  "number": null,
+                  "formula": ""
+                }
+              }
+            ]
+          },
+          "effects": [
+            {
+              "_id": "GyRYXIlWvBmWfne7",
+              "onSave": false
+            }
+          ],
+          "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+          }
+        }
+      },
+      "rawEffects": [
+        {
+          "name": {
+            "de": "Eisstarre",
+            "en": "Frost-Stiffened"
+          },
+          "duration": {
+            "value": 1,
+            "units": "rounds",
+            "expiry": "turnEnd",
+            "expired": false
+          },
+          "system": {
+            "changes": [
+              {
+                "key": "system.attributes.movement.walk",
+                "type": "add",
+                "value": "-10",
+                "phase": "initial",
+                "priority": null
+              }
+            ],
+            "magical": false,
+            "rider": {
+              "statuses": []
+            }
+          },
+          "description": {
+            "de": "Bis zum Ende des nächsten Zuges 3 m weniger Bewegung.",
+            "en": "Speed reduced by 10 feet until the end of the next turn."
+          },
+          "_id": "GyRYXIlWvBmWfne7"
+        }
+      ],
+      "name": {
+        "de": "Frostphiole",
+        "en": "Frost Vial"
+      },
+      "description": {
+        "de": "Von zwergischen Alchemisten aus Gletscherwasser und Salpeter gebraut. Das Glas ist so kalt, dass es nur mit Handschuhen angefasst werden sollte.",
+        "en": "Brewed by dwarven alchemists from glacier water and saltpetre. The glass is so cold it should only be handled with gloves."
+      },
+      "feature": {
+        "de": "Wurf bis 6 m, Konstitutionsrettungswurf (SG 8 + Geschicklichkeitsmodifikator + Übungsbonus). Bei Misserfolg 2W6 Kälteschaden und 1 Runde lang 3 m weniger Bewegung, bei Erfolg der halbe Schaden.",
+        "en": "Thrown up to 20 ft, Constitution saving throw (DC 8 + Dexterity modifier + proficiency bonus). On a failure, 2d6 cold damage and speed reduced by 10 feet for 1 round; on a success, half damage."
+      }
+    },
+    {
+      "key": "donnerkugel",
+      "folder": "vials",
+      "img": "donnerkugel.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 40,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "docType": "consumable",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [],
+          "autoDestroy": true
+        },
+        "type": {
+          "value": "trinket",
+          "subtype": ""
+        },
+        "magicalBonus": null,
+        "properties": [],
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": 0,
+            "bonus": "",
+            "types": []
+          },
+          "replace": false
+        }
+      },
+      "activities": {
+        "KfGLaYnHYOUDBHI0": {
+          "_id": "KfGLaYnHYOUDBHI0",
+          "type": "save",
+          "name": {
+            "de": "Werfen",
+            "en": "Throw"
+          },
+          "img": "",
+          "sort": 0,
+          "activation": {
+            "type": "action",
+            "value": 1,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [
+              {
+                "type": "itemUses",
+                "value": "1",
+                "target": "",
+                "scaling": {}
+              }
+            ],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "inst",
+            "special": "",
+            "override": false
+          },
+          "range": {
+            "value": "20",
+            "units": "ft",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": "ft"
+            },
+            "affects": {
+              "count": "1",
+              "type": "creature",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "save": {
+            "ability": [
+              "str"
+            ],
+            "dc": {
+              "calculation": "dex",
+              "formula": ""
+            }
+          },
+          "damage": {
+            "onSave": "half",
+            "parts": [
+              {
+                "number": 2,
+                "denomination": 6,
+                "bonus": "",
+                "types": [
+                  "thunder"
+                ],
+                "custom": {
+                  "enabled": false,
+                  "formula": ""
+                },
+                "scaling": {
+                  "mode": "",
+                  "number": null,
+                  "formula": ""
+                }
+              }
+            ]
+          },
+          "effects": [
+            {
+              "_id": "xmsEmslXqwW7WtgV",
+              "onSave": false
+            }
+          ],
+          "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+          }
+        }
+      },
+      "rawEffects": [
+        {
+          "name": {
+            "de": "Umgeworfen",
+            "en": "Knocked Down"
+          },
+          "statuses": [
+            "prone"
+          ],
+          "_id": "xmsEmslXqwW7WtgV"
+        }
+      ],
+      "name": {
+        "de": "Donnerkugel",
+        "en": "Thunder Orb"
+      },
+      "description": {
+        "de": "Von gnomischen Tüftlern aus Blitzpulver und Eisenspänen in eine Tonkugel gepresst. Knallt so laut, dass im Nachbardorf die Hühner aufhören zu legen.",
+        "en": "Packed by gnomish tinkerers from flash powder and iron filings into a clay sphere. It bangs so loudly that the hens in the next village stop laying."
+      },
+      "feature": {
+        "de": "Wurf bis 6 m, Stärkerettungswurf (SG 8 + Geschicklichkeitsmodifikator + Übungsbonus). Bei Misserfolg 2W6 Schallschaden und das Ziel liegt am Boden, bei Erfolg der halbe Schaden.",
+        "en": "Thrown up to 20 ft, Strength saving throw (DC 8 + Dexterity modifier + proficiency bonus). On a failure, 2d6 thunder damage and the target is knocked prone; on a success, half damage."
+      }
+    },
+    {
+      "key": "blendpulver",
+      "folder": "vials",
+      "img": "blendpulver.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 30,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "docType": "consumable",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [],
+          "autoDestroy": true
+        },
+        "type": {
+          "value": "trinket",
+          "subtype": ""
+        },
+        "magicalBonus": null,
+        "properties": [],
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": 0,
+            "bonus": "",
+            "types": []
+          },
+          "replace": false
+        }
+      },
+      "activities": {
+        "C0RTrCACAsFaz81T": {
+          "_id": "C0RTrCACAsFaz81T",
+          "type": "save",
+          "name": {
+            "de": "Werfen",
+            "en": "Throw"
+          },
+          "img": "",
+          "sort": 0,
+          "activation": {
+            "type": "action",
+            "value": 1,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [
+              {
+                "type": "itemUses",
+                "value": "1",
+                "target": "",
+                "scaling": {}
+              }
+            ],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "inst",
+            "special": "",
+            "override": false
+          },
+          "range": {
+            "value": "20",
+            "units": "ft",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": "ft"
+            },
+            "affects": {
+              "count": "1",
+              "type": "creature",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "save": {
+            "ability": [
+              "con"
+            ],
+            "dc": {
+              "calculation": "dex",
+              "formula": ""
+            }
+          },
+          "damage": {
+            "onSave": "none",
+            "parts": []
+          },
+          "effects": [
+            {
+              "_id": "0tPEIscWt0G6yq8r",
+              "onSave": false
+            }
+          ],
+          "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+          }
+        }
+      },
+      "rawEffects": [
+        {
+          "name": {
+            "de": "Geblendet",
+            "en": "Blinded"
+          },
+          "statuses": [
+            "blinded"
+          ],
+          "duration": {
+            "value": 1,
+            "units": "rounds",
+            "expiry": "turnEnd",
+            "expired": false
+          },
+          "_id": "0tPEIscWt0G6yq8r"
+        }
+      ],
+      "name": {
+        "de": "Blendpulver",
+        "en": "Blinding Powder"
+      },
+      "description": {
+        "de": "Von Alchemisten aus Magnesiumspänen und Pfeffer in ein dünnes Glasei gefüllt. Ein greller Blitz, danach sieht man eine Weile nur Sterne.",
+        "en": "Filled into a thin glass egg by alchemists from magnesium shavings and pepper. A searing flash, and then nothing but stars for a while."
+      },
+      "feature": {
+        "de": "Wurf bis 6 m, Konstitutionsrettungswurf (SG 8 + Geschicklichkeitsmodifikator + Übungsbonus). Bei Misserfolg 1 Runde lang blind.",
+        "en": "Thrown up to 20 ft, Constitution saving throw (DC 8 + Dexterity modifier + proficiency bonus). On a failure, blinded for 1 round."
+      }
+    },
+    {
+      "key": "klebschaum",
+      "folder": "vials",
+      "img": "klebschaum.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 30,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "docType": "consumable",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [],
+          "autoDestroy": true
+        },
+        "type": {
+          "value": "trinket",
+          "subtype": ""
+        },
+        "magicalBonus": null,
+        "properties": [],
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": 0,
+            "bonus": "",
+            "types": []
+          },
+          "replace": false
+        }
+      },
+      "activities": {
+        "eUVoczf5M1MJlyK6": {
+          "_id": "eUVoczf5M1MJlyK6",
+          "type": "save",
+          "name": {
+            "de": "Werfen",
+            "en": "Throw"
+          },
+          "img": "",
+          "sort": 0,
+          "activation": {
+            "type": "action",
+            "value": 1,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [
+              {
+                "type": "itemUses",
+                "value": "1",
+                "target": "",
+                "scaling": {}
+              }
+            ],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "inst",
+            "special": "",
+            "override": false
+          },
+          "range": {
+            "value": "20",
+            "units": "ft",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": "ft"
+            },
+            "affects": {
+              "count": "1",
+              "type": "creature",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "save": {
+            "ability": [
+              "dex"
+            ],
+            "dc": {
+              "calculation": "dex",
+              "formula": ""
+            }
+          },
+          "damage": {
+            "onSave": "none",
+            "parts": []
+          },
+          "effects": [
+            {
+              "_id": "IwmHXduke57VoUd7",
+              "onSave": false
+            }
+          ],
+          "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+          }
+        }
+      },
+      "rawEffects": [
+        {
+          "name": {
+            "de": "Festgeklebt",
+            "en": "Stuck"
+          },
+          "statuses": [
+            "restrained"
+          ],
+          "duration": {
+            "value": 1,
+            "units": "rounds",
+            "expiry": "turnEnd",
+            "expired": false
+          },
+          "_id": "IwmHXduke57VoUd7"
+        }
+      ],
+      "name": {
+        "de": "Klebschaum",
+        "en": "Sticky Foam"
+      },
+      "description": {
+        "de": "Von Alchemisten aus Baumharz und Leim in eine bauchige Phiole gefüllt. Quillt beim Zerspringen zu einem zähen Schaum auf, der Stiefel am Boden festhält.",
+        "en": "Filled into a bulbous vial by alchemists from tree resin and glue. On breaking it swells into a tough foam that holds boots fast to the ground."
+      },
+      "feature": {
+        "de": "Wurf bis 6 m, Geschicklichkeitsrettungswurf (SG 8 + Geschicklichkeitsmodifikator + Übungsbonus). Bei Misserfolg 1 Runde lang festgesetzt.",
+        "en": "Thrown up to 20 ft, Dexterity saving throw (DC 8 + Dexterity modifier + proficiency bonus). On a failure, restrained for 1 round."
+      }
+    },
+    {
+      "key": "stinkbombe",
+      "folder": "vials",
+      "img": "stinkbombe.webp",
+      "quality": "modest",
+      "price": {
+        "value": 15,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "docType": "consumable",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [],
+          "autoDestroy": true
+        },
+        "type": {
+          "value": "trinket",
+          "subtype": ""
+        },
+        "magicalBonus": null,
+        "properties": [],
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": 0,
+            "bonus": "",
+            "types": []
+          },
+          "replace": false
+        }
+      },
+      "activities": {
+        "8dfOrEaWoSl0FYSx": {
+          "_id": "8dfOrEaWoSl0FYSx",
+          "type": "save",
+          "name": {
+            "de": "Werfen",
+            "en": "Throw"
+          },
+          "img": "",
+          "sort": 0,
+          "activation": {
+            "type": "action",
+            "value": 1,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [
+              {
+                "type": "itemUses",
+                "value": "1",
+                "target": "",
+                "scaling": {}
+              }
+            ],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "inst",
+            "special": "",
+            "override": false
+          },
+          "range": {
+            "value": "20",
+            "units": "ft",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": "ft"
+            },
+            "affects": {
+              "count": "1",
+              "type": "creature",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "save": {
+            "ability": [
+              "con"
+            ],
+            "dc": {
+              "calculation": "dex",
+              "formula": ""
+            }
+          },
+          "damage": {
+            "onSave": "none",
+            "parts": []
+          },
+          "effects": [
+            {
+              "_id": "kFyoOFUfwy5niHI9",
+              "onSave": false
+            }
+          ],
+          "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+          }
+        }
+      },
+      "rawEffects": [
+        {
+          "name": {
+            "de": "Übel",
+            "en": "Nauseated"
+          },
+          "statuses": [
+            "poisoned"
+          ],
+          "duration": {
+            "value": 1,
+            "units": "rounds",
+            "expiry": "turnEnd",
+            "expired": false
+          },
+          "_id": "kFyoOFUfwy5niHI9"
+        }
+      ],
+      "name": {
+        "de": "Stinkbombe",
+        "en": "Stink Bomb"
+      },
+      "description": {
+        "de": "Von Lehrlingen aus faulen Eiern, Schwefel und Kohlsud angesetzt. Wer sie öffnet, bereut es. Wer sie abbekommt, noch mehr.",
+        "en": "Brewed by apprentices from rotten eggs, sulphur and cabbage broth. Whoever opens it regrets it. Whoever gets hit regrets it more."
+      },
+      "feature": {
+        "de": "Wurf bis 6 m, Konstitutionsrettungswurf (SG 8 + Geschicklichkeitsmodifikator + Übungsbonus). Bei Misserfolg 1 Runde lang vergiftet.",
+        "en": "Thrown up to 20 ft, Constitution saving throw (DC 8 + Dexterity modifier + proficiency bonus). On a failure, poisoned for 1 round."
+      }
+    },
+    {
+      "key": "katzenaugentropfen",
+      "folder": "elixirs",
+      "img": "katzenaugentropfen.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 30,
+        "denomination": "gp"
+      },
+      "weight": 0.1,
+      "consumableType": "potion",
+      "activity": {
+        "verb": "take"
+      },
+      "name": {
+        "de": "Katzenaugentropfen",
+        "en": "Cat's Eye Drops"
+      },
+      "description": {
+        "de": "Von Dunkelelfen-Überläufern nach altem Rezept aus Nachtschattensaft destilliert. Brennt beim Einträufeln, danach leuchten die Pupillen schwach grün.",
+        "en": "Distilled from nightshade sap by defected drow to an old recipe. It stings going in; afterwards the pupils glow faintly green."
+      },
+      "effect": {
+        "name": {
+          "de": "Katzenaugen",
+          "en": "Cat's Eyes"
+        },
+        "text": {
+          "de": "1 Stunde lang Dunkelsicht 18 m.",
+          "en": "Darkvision 60 feet for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.attributes.senses.ranges.darkvision",
+            "type": "upgrade",
+            "value": "60"
+          }
+        ]
+      }
+    },
+    {
+      "key": "gegengift",
+      "folder": "elixirs",
+      "img": "gegengift.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 50,
+        "denomination": "gp"
+      },
+      "weight": 0.1,
+      "consumableType": "potion",
+      "activity": {
+        "verb": "drink"
+      },
+      "name": {
+        "de": "Gegengift",
+        "en": "Antitoxin"
+      },
+      "description": {
+        "de": "Von Alchemisten aus Holzkohle, Milchdistel und Schlangengalle gebraut. Schmeckt nach Asche und Reue.",
+        "en": "Brewed by alchemists from charcoal, milk thistle and snake bile. Tastes of ash and regret."
+      },
+      "effect": {
+        "name": {
+          "de": "Gegengift",
+          "en": "Antitoxin"
+        },
+        "text": {
+          "de": "1 Stunde lang Vorteil auf Konstitutionsrettungswürfe.",
+          "en": "Advantage on Constitution saving throws for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.abilities.con.save.roll.mode",
+            "type": "add",
+            "value": "1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "feuerschutzsalbe",
+      "folder": "elixirs",
+      "img": "feuerschutzsalbe.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 20,
+        "denomination": "gp"
+      },
+      "weight": 0.1,
+      "consumableType": "potion",
+      "activity": {
+        "verb": "apply"
+      },
+      "name": {
+        "de": "Feuerschutzsalbe",
+        "en": "Fireward Salve"
+      },
+      "description": {
+        "de": "Von Schmiedealchemisten aus Talg, Alaun und Asbeststaub gerührt. Riecht nach kalter Esse und hält die Haut kühl.",
+        "en": "Stirred by forge alchemists from tallow, alum and asbestos dust. Smells of a cold forge and keeps the skin cool."
+      },
+      "effect": {
+        "name": {
+          "de": "Feuerschutz",
+          "en": "Fireward"
+        },
+        "text": {
+          "de": "1 Stunde lang 2 Feuerschaden weniger pro Treffer.",
+          "en": "Reduce fire damage by 2 per hit for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.traits.dm.amount.fire",
+            "type": "add",
+            "value": "-2"
+          }
+        ]
+      }
+    },
+    {
+      "key": "frostschutzsalbe",
+      "folder": "elixirs",
+      "img": "frostschutzsalbe.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 20,
+        "denomination": "gp"
+      },
+      "weight": 0.1,
+      "consumableType": "potion",
+      "activity": {
+        "verb": "apply"
+      },
+      "name": {
+        "de": "Frostschutzsalbe",
+        "en": "Frostward Salve"
+      },
+      "description": {
+        "de": "Von Bergalchemisten aus Bärenfett, Pfefferöl und Kampfer gerührt. Wärmt wie ein Kaminfeuer unter der Haut.",
+        "en": "Stirred by mountain alchemists from bear fat, pepper oil and camphor. Warms like a hearth fire beneath the skin."
+      },
+      "effect": {
+        "name": {
+          "de": "Frostschutz",
+          "en": "Frostward"
+        },
+        "text": {
+          "de": "1 Stunde lang 2 Kälteschaden weniger pro Treffer.",
+          "en": "Reduce cold damage by 2 per hit for 1 hour."
+        },
+        "hours": 1,
+        "changes": [
+          {
+            "key": "system.traits.dm.amount.cold",
+            "type": "add",
+            "value": "-2"
+          }
+        ]
+      }
+    },
+    {
+      "key": "riechsalz",
+      "folder": "elixirs",
+      "img": "riechsalz.webp",
+      "quality": "modest",
+      "price": {
+        "value": 10,
+        "denomination": "gp"
+      },
+      "weight": 0.1,
+      "consumableType": "potion",
+      "activity": {
+        "verb": "use",
+        "heal": {
+          "formula": "1",
+          "text": {
+            "de": "Eine Kreatur in Reichweite erhält 1 Trefferpunkt zurück und kommt so wieder zu sich.",
+            "en": "A creature within reach regains 1 hit point and comes to."
+          }
+        }
+      },
+      "name": {
+        "de": "Riechsalz",
+        "en": "Smelling Salts"
+      },
+      "description": {
+        "de": "Von Feldscheren aus Hirschhornsalz und Lavendelöl in ein Döschen gefüllt. Ein Zug davon holt selbst Tote fast zurück.",
+        "en": "Filled into a little tin by field surgeons from hartshorn salt and lavender oil. One whiff almost brings back the dead."
+      },
+      "note": {
+        "name": {
+          "de": "Riechsalz",
+          "en": "Smelling Salts"
+        },
+        "text": {
+          "de": "Eine Kreatur in Reichweite erhält 1 Trefferpunkt zurück und kommt so wieder zu sich.",
+          "en": "A creature within reach regains 1 hit point and comes to."
+        }
+      }
+    },
+    {
+      "key": "silberoel",
+      "folder": "elixirs",
+      "img": "silberoel.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 25,
+        "denomination": "gp"
+      },
+      "weight": 0.1,
+      "docType": "consumable",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [],
+          "autoDestroy": true
+        },
+        "type": {
+          "value": "potion",
+          "subtype": ""
+        },
+        "magicalBonus": null,
+        "properties": [],
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": 0,
+            "bonus": "",
+            "types": []
+          },
+          "replace": false
+        }
+      },
+      "activities": {
+        "17paTTNuCTXYFZ19": {
+          "_id": "17paTTNuCTXYFZ19",
+          "type": "enchant",
+          "name": {
+            "de": "Auftragen",
+            "en": "Apply"
+          },
+          "img": "",
+          "sort": 0,
+          "activation": {
+            "type": "minute",
+            "value": 1,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [
+              {
+                "type": "itemUses",
+                "value": "1",
+                "target": "",
+                "scaling": {}
+              }
+            ],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "duration": {
+            "concentration": false,
+            "value": "1",
+            "units": "hour",
+            "special": "",
+            "override": false
+          },
+          "range": {
+            "units": "touch",
+            "special": "",
+            "override": false
+          },
+          "restrictions": {
+            "type": "weapon",
+            "allowMagical": true,
+            "categories": [],
+            "properties": []
+          },
+          "enchant": {
+            "self": false
+          },
+          "effects": [
+            {
+              "_id": "qKlYupr3V4FDVLJA"
+            }
+          ],
+          "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+          }
+        }
+      },
+      "rawEffects": [
+        {
+          "_id": "qKlYupr3V4FDVLJA",
+          "type": "enchantment",
+          "name": {
+            "de": "Versilbert (Silberöl)",
+            "en": "Silvered (Silver Oil)"
+          },
+          "duration": {
+            "value": 1,
+            "units": "hours",
+            "expiry": "turnStart",
+            "expired": false
+          },
+          "system": {
+            "changes": [
+              {
+                "key": "system.properties",
+                "type": "add",
+                "value": "sil",
+                "phase": "initial",
+                "priority": null
+              }
+            ],
+            "magical": false,
+            "rider": {
+              "statuses": []
+            }
+          },
+          "description": {
+            "de": "Die Waffe gilt 1 Stunde lang als versilbert.",
+            "en": "The weapon counts as silvered for 1 hour."
+          }
+        }
+      ],
+      "name": {
+        "de": "Silberöl",
+        "en": "Silver Oil"
+      },
+      "description": {
+        "de": "Von Silberschmieden aus feinstem Silberstaub und Mandelöl angerührt. Auf die Klinge gestrichen, schimmert sie wie Mondlicht.",
+        "en": "Mixed by silversmiths from the finest silver dust and almond oil. Spread on a blade, it gleams like moonlight."
+      },
+      "feature": {
+        "de": "1 Minute zum Auftragen. Danach gilt die Waffe 1 Stunde lang als versilbert. Im Chat die Waffe auf die Karte ziehen.",
+        "en": "Takes 1 minute to apply. The weapon then counts as silvered for 1 hour. Drag the weapon onto the chat card."
+      }
+    },
+    {
+      "key": "lampenoel",
+      "folder": "everyday",
+      "img": "lampenoel.webp",
+      "quality": "modest",
+      "price": {
+        "value": 1,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "itemType": "loot",
+      "name": {
+        "de": "Lampenöl",
+        "en": "Lamp Oil"
+      },
+      "description": {
+        "de": "Vom Ölmüller aus Rübsamen gepresst und in eine Tonflasche gefüllt. Brennt ruhig und rußt kaum.",
+        "en": "Pressed from rapeseed by the oil miller and poured into a clay flask. Burns steadily and barely soots."
+      }
+    },
+    {
+      "key": "zunderbuechse",
+      "folder": "everyday",
+      "img": "zunderbuechse.webp",
+      "quality": "modest",
+      "price": {
+        "value": 5,
+        "denomination": "sp"
+      },
+      "weight": 1,
+      "itemType": "loot",
+      "name": {
+        "de": "Zunderbüchse",
+        "en": "Tinderbox"
+      },
+      "description": {
+        "de": "Vom Kesselflicker aus Blech gefalzt, mit Feuerstein, Stahl und trockenem Zunderschwamm.",
+        "en": "Folded from tin by the tinker, with flint, steel and dry tinder fungus."
+      }
+    },
+    {
+      "key": "seife",
+      "folder": "everyday",
+      "img": "seife.webp",
+      "quality": "poor",
+      "price": {
+        "value": 2,
+        "denomination": "cp"
+      },
+      "weight": 0,
+      "itemType": "loot",
+      "name": {
+        "de": "Seife",
+        "en": "Soap"
+      },
+      "description": {
+        "de": "Von der Seifensiederin aus Talg und Holzasche gesotten. Riecht nach nichts, macht aber sauber.",
+        "en": "Boiled by the soap-maker from tallow and wood ash. Smells of nothing, but gets things clean."
+      }
+    },
+    {
+      "key": "bienenwachskerzen",
+      "folder": "everyday",
+      "img": "bienenwachskerzen.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 1,
+        "denomination": "sp"
+      },
+      "weight": 0.5,
+      "itemType": "loot",
+      "name": {
+        "de": "Bienenwachskerzen",
+        "en": "Beeswax Candles"
+      },
+      "description": {
+        "de": "Vom Imker aus Wabenwachs gezogen, im Dreierbund. Brennen hell und duften nach Honig.",
+        "en": "Dipped by the beekeeper from comb wax, in bundles of three. They burn bright and smell of honey."
+      }
+    },
+    {
+      "key": "parfuem",
+      "folder": "everyday",
+      "img": "parfuem.webp",
+      "quality": "wealthy",
+      "price": {
+        "value": 5,
+        "denomination": "gp"
+      },
+      "weight": 0,
+      "itemType": "loot",
+      "name": {
+        "de": "Parfüm",
+        "en": "Perfume"
+      },
+      "description": {
+        "de": "Von elfischen Duftmischern aus Rosenöl, Ambra und Zedernholz destilliert, in einem geschliffenen Flakon.",
+        "en": "Distilled by elven perfumers from rose oil, ambergris and cedarwood, in a cut-glass flacon."
+      }
+    },
+    {
+      "key": "leuchtkreide",
+      "folder": "everyday",
+      "img": "leuchtkreide.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 1,
+        "denomination": "gp"
+      },
+      "weight": 0,
+      "itemType": "loot",
+      "name": {
+        "de": "Leuchtkreide",
+        "en": "Glow Chalk"
+      },
+      "description": {
+        "de": "Von gnomischen Alchemisten mit Phosphor versetzt. Striche damit schimmern im Dunkeln eine Nacht lang schwach grün.",
+        "en": "Laced with phosphorus by gnomish alchemists. Marks made with it glow faintly green in the dark for a night."
+      }
+    },
+    {
+      "key": "alchemistenausruestung",
+      "folder": "lab",
+      "img": "alchemistenausruestung.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 50,
+        "denomination": "gp"
+      },
+      "weight": 8,
+      "docType": "tool",
+      "system": {
+        "attunement": "",
+        "equipped": false,
+        "rarity": "",
+        "identified": true,
+        "ability": "int",
+        "chatFlavor": "",
+        "proficient": null,
+        "bonus": "",
+        "type": {
+          "value": "art",
+          "baseItem": "alchemist"
+        },
+        "properties": [],
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "spent": 0
+        },
+        "attuned": false
+      },
+      "activities": {
+        "JYiIYjfC4CdDixTE": {
+          "type": "check",
+          "activation": {
+            "type": "",
+            "value": null,
+            "condition": "",
+            "override": false
+          },
+          "consumption": {
+            "targets": [],
+            "scaling": {
+              "allowed": false,
+              "max": ""
+            },
+            "spellSlot": true
+          },
+          "description": {
+            "chatFlavor": "",
+            "value": ""
+          },
+          "duration": {
+            "concentration": false,
+            "value": "",
+            "units": "inst",
+            "special": "",
+            "override": false
+          },
+          "effects": [],
+          "range": {
+            "units": "self",
+            "special": "",
+            "override": false
+          },
+          "target": {
+            "template": {
+              "count": "",
+              "contiguous": false,
+              "type": "",
+              "size": "",
+              "width": "",
+              "height": "",
+              "units": "ft",
+              "stationary": false
+            },
+            "affects": {
+              "count": "",
+              "type": "",
+              "choice": false,
+              "special": ""
+            },
+            "prompt": true,
+            "override": false
+          },
+          "check": {
+            "ability": "int",
+            "dc": {
+              "calculation": "",
+              "formula": ""
+            },
+            "associated": [],
+            "visible": true,
+            "bonus": ""
+          },
+          "uses": {
+            "spent": 0,
+            "recovery": [],
+            "max": ""
+          },
+          "sort": 100000,
+          "img": "",
+          "behaviors": [],
+          "flags": {},
+          "visibility": {
+            "level": {
+              "min": null,
+              "max": null
+            },
+            "requireAttunement": false,
+            "requireIdentification": false,
+            "requireMagic": false,
+            "identifier": ""
+          },
+          "_id": "JYiIYjfC4CdDixTE",
+          "name": {
+            "de": "Werkzeug benutzen",
+            "en": "Use Tools"
+          }
+        }
+      },
+      "name": {
+        "de": "Alchemistenausrüstung",
+        "en": "Alchemist's Supplies"
+      },
+      "description": {
+        "de": "Von einem Glasbläser und einem Kupferschmied gemeinsam zusammengestellt: Kolben, Röhrchen, Zange, Trichter und ein kleiner Kupferkessel, alles in einer gepolsterten Holzkiste.",
+        "en": "Assembled by a glassblower and a coppersmith together: flasks, tubes, tongs, funnel and a small copper kettle, all in a padded wooden case."
+      }
+    },
+    {
+      "key": "leere-phiolen",
+      "folder": "lab",
+      "img": "leere-phiolen.webp",
+      "quality": "modest",
+      "price": {
+        "value": 5,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "itemType": "loot",
+      "name": {
+        "de": "Leere Phiolen (5 Stück)",
+        "en": "Empty Vials (5)"
+      },
+      "description": {
+        "de": "Vom Glasbläser mundgeblasen, mit Korken, in Stroh verpackt.",
+        "en": "Mouth-blown by the glassblower, with corks, packed in straw."
+      }
+    },
+    {
+      "key": "moerser",
+      "folder": "lab",
+      "img": "moerser.webp",
+      "quality": "modest",
+      "price": {
+        "value": 2,
+        "denomination": "gp"
+      },
+      "weight": 3,
+      "itemType": "loot",
+      "name": {
+        "de": "Mörser und Stößel",
+        "en": "Mortar and Pestle"
+      },
+      "description": {
+        "de": "Vom Steinmetz aus grauem Granit gehauen. Zermahlt alles, was nicht schnell genug wegläuft.",
+        "en": "Carved from grey granite by the stonemason. It grinds anything that doesn't run away fast enough."
+      }
+    },
+    {
+      "key": "destillierkolben",
+      "folder": "lab",
+      "img": "destillierkolben.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 20,
+        "denomination": "gp"
+      },
+      "weight": 2,
+      "itemType": "loot",
+      "name": {
+        "de": "Destillierkolben",
+        "en": "Alembic"
+      },
+      "description": {
+        "de": "Vom Glasbläser in einem Stück gezogen, mit geschwungenem Schnabel und Kupferhalterung.",
+        "en": "Drawn in one piece by the glassblower, with a curving spout and a copper stand."
+      }
+    },
+    {
+      "key": "feinwaage",
+      "folder": "lab",
+      "img": "feinwaage.webp",
+      "quality": "comfortable",
+      "price": {
+        "value": 5,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "itemType": "loot",
+      "name": {
+        "de": "Feinwaage",
+        "en": "Precision Scale"
+      },
+      "description": {
+        "de": "Vom Feinmechaniker aus Messing gebaut, mit Gewichten bis hinunter zum Gerstenkorn.",
+        "en": "Built in brass by the instrument maker, with weights down to a single barleycorn."
+      }
+    },
+    {
+      "key": "spiritusbrenner",
+      "folder": "lab",
+      "img": "spiritusbrenner.webp",
+      "quality": "modest",
+      "price": {
+        "value": 3,
+        "denomination": "gp"
+      },
+      "weight": 1,
+      "itemType": "loot",
+      "name": {
+        "de": "Spiritusbrenner",
+        "en": "Spirit Burner"
+      },
+      "description": {
+        "de": "Vom Kupferschmied gebogen, mit Docht und Schraubdeckel. Gibt eine kleine, saubere blaue Flamme.",
+        "en": "Bent by the coppersmith, with a wick and a screw cap. Gives a small, clean blue flame."
+      }
+    }
+  ]
+}

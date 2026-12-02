@@ -91,6 +91,22 @@ function buildEffect(item, lang, itemId) {
   };
 }
 
+/** Hand-authored effect (status riders, enchantments) with localized name. */
+function buildRawEffect(item, e, lang, itemId) {
+  const data = structuredClone(e);
+  return {
+    type: "base", transfer: false, disabled: false, start: null, statuses: [], tint: "#ffffff",
+    showIcon: 1, origin: null, folder: null, sort: 0,
+    duration: { value: null, units: "", expiry: null, expired: false },
+    ...data,
+    _key: `!items.effects!${itemId}.${e._id}`,
+    name: e.name[lang],
+    description: e.description ? `<p>${esc(e.description[lang])}</p>` : "",
+    img: e.img ?? `modules/${MODULE_ID}/assets/icons/${item.pack}/${item.img}`,
+    flags: { [MODULE_ID]: { key: item.key } }
+  };
+}
+
 function buildActivity(item, lang, effects) {
   const act = item.activity ?? {};
   const props = item.properties ?? [];
@@ -132,8 +148,8 @@ function buildActivity(item, lang, effects) {
   };
   if (isHeal) {
     activity.healing = {
-      number: act.heal.number, denomination: act.heal.denomination, bonus: act.heal.bonus ?? "",
-      types: ["healing"], custom: { enabled: false, formula: "" },
+      number: act.heal.number ?? null, denomination: act.heal.denomination ?? null, bonus: act.heal.bonus ?? "",
+      types: ["healing"], custom: { enabled: !!act.heal.formula, formula: act.heal.formula ?? "" },
       scaling: { mode: "", number: null, formula: "" }
     };
   }
@@ -146,7 +162,7 @@ function buildItem(item, lang, folderId) {
   const isEquipment = item.itemType === "equipment";
   const isContainer = item.itemType === "container";
   const isRaw = !!item.docType;
-  const effects = item.effect ? [buildEffect(item, lang, id)] : [];
+  const effects = item.effect ? [buildEffect(item, lang, id)] : (item.rawEffects ?? []).map(e => buildRawEffect(item, e, lang, id));
   const system = {
     description: { value: buildDescription(item, lang), chat: "" },
     source: { custom: "Impcraft Goods", book: "", page: "", license: "", rules: "2024" },
@@ -162,7 +178,9 @@ function buildItem(item, lang, folderId) {
   };
   if (isRaw) {
     // Weapon/ammo built on top of the dnd5e base item data (copied in src).
-    Object.assign(system, structuredClone(item.system), { activities: structuredClone(item.activities ?? {}) });
+    const activities = structuredClone(item.activities ?? {});
+    for (const a of Object.values(activities)) if (a.name && typeof a.name === "object") a.name = a.name[lang];
+    Object.assign(system, structuredClone(item.system), { activities });
     system.source = { custom: "Impcraft Goods", book: "", page: "", license: "", rules: "2024" };
   } else if (isLoot) {
     system.type = { value: item.lootType ?? "gear", subtype: "" };

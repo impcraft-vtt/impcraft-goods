@@ -11,6 +11,7 @@ Waren und Vorräte für **Foundry VTT V14** und **dnd5e 6.1+**: Speisen, Geträn
 | Schneiderei (Deutsch) / Tailor (English) | je 6 Gewänder, Mäntel, Kopfbedeckungen, Handschuhe & Gürtel, Schuhwerk, Taschen |
 | Bogenmacher (Deutsch) / Bowyer (English) | je 5 Bögen, Armbrüste, Pfeile, Bolzen, Köcher |
 | Buchhandlung (Deutsch) / Bookseller (English) | 9 Fachbücher, 5 Lesebücher, 5 Karten, 5 Schreibwaren |
+| Alchemist (Deutsch) / Alchemist (English) | 7 Wurfphiolen, 6 Elixiere und Öle, 6 Alltagschemie, 6 Laborbedarf |
 
 Jedes Kompendium gibt es einmal pro Sprache. Nimm einfach das, das zu deiner Runde passt.
 
@@ -28,6 +29,8 @@ Alle Effekte rechnet Foundry selbst aus (Boni, Abzüge, weniger Schaden). Es gib
 - **Speisen, Getränke, Kräuterwaren:** wirken beim Benutzen sofort auf den Charakter, mit Laufzeit. Der gleiche Effekt erneuert sich statt zu stapeln.
 - **Waffen und Munition:** echte dnd5e-Waffen auf Basis der Grundwaffen (Kurzbogen, Langbogen, Armbrüste) mit Waffenmeisterschaft. Besonderheiten stehen in der Beschreibung und sind eingebaut: größere Reichweite, halbes Gewicht, +1 Schaden bei den Meisterwaffen. Stumpfmunition ersetzt den Waffenschaden durch Wuchtschaden, Brandmunition gibt +1 Feuerschaden, Silbermunition ist versilbert. Köcher sind Behälter mit Platz für 20 bzw. 40 Geschosse.
 - **Fachbücher und Karten:** „Nachschlagen“ bzw. „Studieren“ dauert 10 Minuten und gibt danach 1 Stunde lang +2 oder Vorteil auf eine Fertigkeit oder ein Werkzeug. Das Buch bleibt erhalten.
+- **Wurfphiolen:** Rettungswurf gegen SG 8 + Geschicklichkeitsmodifikator + Übungsbonus (Regeln 2024). Schaden und Zustand gehen wie in dnd5e üblich über die Chat-Karte auf das Ziel.
+- **Silberöl:** Verzauberungs-Aktivität; die Waffe auf die Chat-Karte ziehen, sie gilt dann 1 Stunde lang als versilbert.
 - **Kleidung:** wirkt, solange sie angezogen ist. Pro Platz (Körper, Mantel, Kopf, Hände, Gürtel, Füße) kann nur ein Stück getragen werden; zieht man ein zweites an, wird das erste ausgezogen.
 
 ## Rast-Module
